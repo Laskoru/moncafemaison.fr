@@ -8,7 +8,6 @@ pinHook: "Le geste *qui dessine* ton latte"
 pinSub: "Le bon pichet à lait pour un latte art réussi à la maison."
 keywords: ["pichet à lait", "pichet à lait latte art", "meilleur pichet à lait", "pichet lait inox", "bec verseur latte art"]
 category: "accessoires"
-coverImage: "https://images.unsplash.com/photo-1762657440574-d2d0e45fe03a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600"
 coverAlt: "Pichet à lait en inox posé sur un plan de travail, gobelet en papier flou à l'arrière-plan"
 draft: false
 sources:
