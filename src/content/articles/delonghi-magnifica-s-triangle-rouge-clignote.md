@@ -6,7 +6,6 @@ updatedDate: 2026-12-07
 author: "Hugo B."
 keywords: ["delonghi magnifica s triangle rouge", "magnifica s triangle rouge clignote", "delonghi magnifica s voyant bac à marc", "infuseur magnifica s non réinséré", "delonghi magnifica s reservoir clignote"]
 category: "machines"
-coverImage: "https://images.unsplash.com/photo-1461988366670-48e401bafb0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600"
 coverAlt: "Vue rapprochée d'une machine à café expresso grise, avec ses boutons et son panneau de commande"
 pinHook: "Le *triangle rouge* de ta Magnifica S clignote sans arrêt ?"
 pinSub: "Réservoir, bac à marc, infuseur : l'icône à regarder et le geste qui l'éteint."
