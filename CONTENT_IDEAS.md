@@ -18,7 +18,7 @@ Format : `- [ ] Sujet : angle ; catégorie : <catégorie>`.
 
 Les pages qui tiennent après la mise à jour Google de novembre sont les pannes précises (Senseo qui clignote, Magnifica S, Nespresso qui clignote). Les guides d'achat génériques chutent : ils sont gelés plus bas. Sources : notice ou page d'aide officielle de la marque ; un seul symptôme par article ; lien vers la fiche /codes-erreur/ de quellegarantie.fr quand elle existe (sans recopier le tableau de codes).
 
-- [ ] De'Longhi Magnifica S : triangle rouge qui clignote, que faire : bac à marc, groupe infuseur, réservoir ; requête « delonghi magnifica s triangle rouge » ; catégorie : machines (conseil)
+- [x] De'Longhi Magnifica S : triangle rouge qui clignote, que faire : bac à marc, groupe infuseur, réservoir ; requête « delonghi magnifica s triangle rouge » ; catégorie : machines (conseil)
 - [ ] Nespresso qui clignote après un détartrage : sortir du mode détartrage ; requête « nespresso clignote après détartrage » ; catégorie : machines (conseil)
 - [ ] Dolce Gusto qui ne coule plus et clignote rouge : causes et gestes ; requête « dolce gusto ne coule plus clignote rouge » ; catégorie : machines (conseil)
 - [ ] Senseo qui ne chauffe plus : ce qu'on vérifie soi-même avant le SAV ; requête « senseo ne chauffe plus » ; catégorie : machines (conseil)

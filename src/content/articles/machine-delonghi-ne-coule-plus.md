@@ -93,3 +93,4 @@ Si l'eau ne coule plus du tout au rinçage, si le moulin reste bloqué malgré l
 - [Pastilles pour machine à café Krups : où les trouver ?](/articles/nettoyer-machine-cafe-grain-pastilles/)
 - [Machine à café qui fuit par le bas : que faire ?](/articles/machine-cafe-qui-fuit-par-le-bas/)
 - [Meilleur détartrant pour machine à café](/articles/meilleur-detartrant-machine-a-cafe/)
+- [DeLonghi Magnifica S triangle rouge qui clignote : que faire](/articles/delonghi-magnifica-s-triangle-rouge-clignote/)
