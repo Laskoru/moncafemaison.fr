@@ -6,7 +6,6 @@ updatedDate: 2026-12-14
 author: "Hugo B."
 keywords: ["vertuo ne reconnait pas la capsule", "nespresso vertuo capsule non reconnue", "nettoyer lecteur code barres vertuo", "vertuo next clignote orange", "reinitialiser nespresso vertuo"]
 category: "machines"
-coverImage: "https://images.unsplash.com/photo-1781038679533-7a5921ddb812?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600"
 coverAlt: "Main tenant une capsule de café au-dessus du réceptacle ouvert d'une machine à expresso"
 pinHook: "Ta *Nespresso Vertuo* refuse la capsule et clignote ?"
 pinSub: "Code-barres, tête mal verrouillée, capsule abîmée : le bon geste à chaque fois."
