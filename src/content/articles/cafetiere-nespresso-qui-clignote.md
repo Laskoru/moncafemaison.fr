@@ -78,3 +78,4 @@ Un voyant qui clignote n'est dans l'immense majorité des cas ni grave ni défin
 - [Café trop clair DeLonghi Magnifica S : le bon réglage](/articles/delonghi-magnifica-s-cafe-trop-clair-amer/)
 - [Senseo qui clignote : pourquoi les deux boutons clignotent](/articles/senseo-qui-clignote-voyants/)
 - [Nespresso Vertuo ne reconnaît pas la capsule : solutions](/articles/nespresso-vertuo-capsule-non-reconnue/)
+- [Nespresso clignote après détartrage : comment en sortir](/articles/nespresso-clignote-apres-detartrage/)
