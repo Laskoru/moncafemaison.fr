@@ -1,70 +1,70 @@
 {
   "B0000AN3QI": {
     "available": true,
-    "checked": "2026-08-17"
+    "checked": "2026-12-21"
   },
   "B0000YWF5E": {
     "available": false,
-    "checked": "2026-10-08"
+    "checked": "2026-12-21"
   },
   "B0002H2IOM": {
-    "available": true,
-    "checked": ""
+    "available": false,
+    "checked": "2026-12-21"
   },
   "B000VJ8H7I": {
     "available": true,
-    "checked": "2026-08-17"
+    "checked": "2026-12-21"
   },
   "B00400OMU0": {
-    "available": false,
-    "checked": "2026-10-08"
+    "available": true,
+    "checked": "2026-12-21"
   },
   "B00BCQI5PI": {
     "available": true,
-    "checked": ""
+    "checked": "2026-12-21"
   },
   "B00CS2DAEG": {
     "available": true,
-    "checked": ""
+    "checked": "2026-12-21"
   },
   "B00W506FIY": {
     "available": false,
-    "checked": "2026-10-08"
+    "checked": "2026-12-21"
   },
   "B01MXJI90S": {
     "available": true,
-    "checked": "2026-08-17"
+    "checked": "2026-12-21"
   },
   "B07B2X1VXZ": {
     "available": false,
-    "checked": "2026-11-03"
+    "checked": "2026-12-21"
   },
   "B07BB68PTW": {
     "available": false,
-    "checked": "2026-11-03"
+    "checked": "2026-12-21"
   },
   "B07MMSHC4R": {
-    "available": true,
-    "checked": "2026-08-17"
+    "available": false,
+    "checked": "2026-12-21"
   },
   "B07ZTWV6XK": {
     "available": true,
-    "checked": ""
+    "checked": "2026-12-21"
   },
   "B08CBJ8W9W": {
-    "available": true,
-    "checked": ""
+    "available": false,
+    "checked": "2026-12-21"
   },
   "B08VRSZVN4": {
     "available": true,
-    "checked": ""
+    "checked": "2026-12-21"
   },
   "B0DK5W4T4G": {
     "available": true,
-    "checked": ""
+    "checked": "2026-12-21"
   },
   "B0FJGF5M8H": {
-    "available": true,
-    "checked": "2026-08-17"
+    "available": false,
+    "checked": "2026-12-21"
   }
 }
