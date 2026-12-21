@@ -6,7 +6,6 @@ updatedDate: 2026-12-21
 author: "Hugo B."
 keywords: ["nespresso clignote après détartrage", "sortir du mode détartrage nespresso", "nespresso bloqué en mode détartrage", "vertuoplus voyant détartrage reste allumé", "nespresso essenza mini clignote après détartrage"]
 category: "machines"
-coverImage: "https://images.unsplash.com/photo-1758786791061-c20cdaa47711?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600"
 coverAlt: "Main qui tient une capsule de café turquoise, prête à être glissée dans une machine à café"
 pinHook: "Ta *Nespresso clignote après détartrage* et refuse de s'arrêter ?"
 pinSub: "Le geste exact selon ton modèle pour sortir du mode détartrage, bouton par bouton."
