@@ -5,8 +5,17 @@
     <link>https://www.moncafemaison.fr/</link>
     <description>Épingles du tableau Pinterest « Café à la maison »</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:00:00 GMT</lastBuildDate>
     <atom:link href="https://www.moncafemaison.fr/pinterest/cafe-a-la-maison.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Machine à café qui fuit par le bas : que faire ?</title>
+      <link>https://www.moncafemaison.fr/articles/machine-cafe-qui-fuit-par-le-bas/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=epingles-v3&amp;utm_content=v4</link>
+      <guid isPermaLink="false">moncafemaison-machine-cafe-qui-fuit-par-le-bas-v4</guid>
+      <pubDate>Sun, 27 Dec 2026 04:00:00 GMT</pubDate>
+      <description>Machine à café qui fuit par le bas : diagnostic selon le type (grain, filtre, capsules), réservoir, bac d'égouttage, calcaire, et comment la stopper. 👉 Le guide complet sur Mon Café Maison.</description>
+      <enclosure url="https://www.moncafemaison.fr/pins/machine-cafe-qui-fuit-par-le-bas-v4.jpg" length="137217" type="image/jpeg" />
+      <media:content url="https://www.moncafemaison.fr/pins/machine-cafe-qui-fuit-par-le-bas-v4.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+    </item>
     <item>
       <title>Nespresso clignote après détartrage : comment en sortir</title>
       <link>https://www.moncafemaison.fr/articles/nespresso-clignote-apres-detartrage/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=epingles-v3&amp;utm_content=v4</link>
@@ -78,15 +87,6 @@
       <description>Quel pichet à lait choisir pour un latte art réussi à la maison ? Bec verseur, contenance et matière : nos critères et notre sélection Amazon. 👉 Le guide complet sur Mon Café Maison.</description>
       <enclosure url="https://www.moncafemaison.fr/pins/pichet-lait-latte-art-v4.jpg" length="85434" type="image/jpeg" />
       <media:content url="https://www.moncafemaison.fr/pins/pichet-lait-latte-art-v4.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
-    </item>
-    <item>
-      <title>Senseo qui clignote : pourquoi les deux boutons clignotent</title>
-      <link>https://www.moncafemaison.fr/articles/senseo-qui-clignote-voyants/?utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=epingles-v3&amp;utm_content=v6</link>
-      <guid isPermaLink="false">moncafemaison-senseo-qui-clignote-voyants-v6</guid>
-      <pubDate>Thu, 26 Nov 2026 04:00:00 GMT</pubDate>
-      <description>Senseo : pourquoi les deux boutons clignotent, voyant rapide, lent ou CALC allumé. Ce que signale chaque voyant selon Philips et comment le faire cesser. 👉 Le guide complet sur Mon Café Maison.</description>
-      <enclosure url="https://www.moncafemaison.fr/pins/senseo-qui-clignote-voyants-v6.jpg" length="115447" type="image/jpeg" />
-      <media:content url="https://www.moncafemaison.fr/pins/senseo-qui-clignote-voyants-v6.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
   </channel>
 </rss>
