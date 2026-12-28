@@ -97,7 +97,7 @@ Sans machine expresso, la balance sert à doser la mouture puis à suivre l'eau 
 1. Pose la carafe (ou la tasse) et le cône avec son filtre rincé sur la balance, puis fais la **tare**.
 2. Verse la mouture jusqu'à **15 g** et refais la tare : l'écran repart de zéro et n'affichera plus que l'eau.
 3. Lance le chrono et verse une trentaine de grammes d'eau, soit environ le double du poids de café, pour la pré-infusion (le « bloom »). Attends 30 à 45 secondes.
-4. Verse le reste en plusieurs fois jusqu'à **240 g**, en visant une fin d'écoulement autour de 3 minutes. Le détail du versement est dans [réussir son café filtre](/articles/reussir-cafe-filtre-v60/).
+4. Verse le reste en plusieurs fois jusqu'à **240 g**, en visant une fin d'écoulement autour de 3 minutes. Le détail du versement est dans [réussir son café filtre](/articles/reussir-cafe-filtre-v60/), et le reste du matériel à réunir (dripper, filtres, bouilloire) est listé dans notre [kit pour débuter le pour-over](/articles/kit-v60-pour-over-debuter/).
 
 En French press, c'est encore plus simple : tare la carafe, pèse **30 g** de mouture grossière, refais la tare, verse **450 g** d'eau et lance les 4 minutes. La marche à suivre complète est dans [réussir sa French press](/articles/reussir-french-press-piston/).
 

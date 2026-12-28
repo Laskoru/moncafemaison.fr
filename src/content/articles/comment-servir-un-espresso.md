@@ -30,7 +30,7 @@ Ce sont des gestes simples, mais qui changent beaucoup le résultat en tasse : u
 
 ## La tasse : petite, et surtout chaude
 
-Un espresso se sert dans une demi-tasse, pas dans un mug. La National Coffee Association définit une dose simple comme « one ounce », soit environ 30 ml : inutile de la verser dans un grand contenant, le café s'y étalerait en une fine pellicule et perdrait sa chaleur en quelques secondes.
+Un espresso se sert dans une demi-tasse, pas dans un mug. La National Coffee Association définit une dose simple comme « one ounce », soit environ 30 ml : inutile de la verser dans un grand contenant, le café s'y étalerait en une fine pellicule et perdrait sa chaleur en quelques secondes. Un ristretto se sert dans la même tasse, pour un volume encore plus réduit : voir notre repère sur [la quantité d'eau et de café pour un ristretto](/articles/ristretto-quantite-eau-cafe/).
 
 Le vrai point qui compte, c'est le préchauffage. La NCA le formule sans détour : chauffer sa tasse avant de servir évite qu'elle ne refroidisse l'espresso qu'on vient d'extraire. Une tasse froide absorbe une partie de la chaleur du café au contact, ce qui fait baisser sa température dès les premières secondes. Pour préchauffer, deux méthodes suffisent : rincer la tasse avec l'eau chaude de la machine avant d'extraire, ou la passer sous l'eau très chaude du robinet puis bien l'essuyer.
 

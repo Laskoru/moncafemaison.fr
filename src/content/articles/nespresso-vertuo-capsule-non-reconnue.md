@@ -56,7 +56,7 @@ Ce geste simple suffit dans la majorité des cas où la machine refusait déjà 
 
 Sur la Vertuo Next, ce blocage de lecture s'accompagne en général d'un bouton café qui clignote en orange ou en rouge au lieu de rester fixe, et la machine refuse de démarrer l'infusion. Nespresso associe ce voyant aux mêmes vérifications que ci-dessus : capsule fraîche et intacte, lecteur et rotor propres, réservoir rempli, bac vide, et tête complètement verrouillée.
 
-Un voyant qui clignote sur une Nespresso ne signale pas toujours ce même problème : un clignotement blanc après une mise à jour logicielle, ou un clignotement lié au réservoir ou au mode détartrage, correspond à d'autres causes. Notre article sur la [cafetière Nespresso qui clignote](/articles/cafetiere-nespresso-qui-clignote/) détaille chaque cas selon le modèle.
+Un voyant qui clignote sur une Nespresso ne signale pas toujours ce même problème : un clignotement blanc après une mise à jour logicielle, ou un clignotement lié au réservoir ou au mode détartrage, correspond à d'autres causes. Notre article sur la [cafetière Nespresso qui clignote](/articles/cafetiere-nespresso-qui-clignote/) détaille chaque cas selon le modèle, et si le clignotement persiste précisément après un détartrage, [ce guide dédié](/articles/nespresso-clignote-apres-detartrage/) donne le geste de sortie exact.
 
 ## Si le problème persiste après le nettoyage
 

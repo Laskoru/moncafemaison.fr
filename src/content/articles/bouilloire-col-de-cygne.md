@@ -72,7 +72,7 @@ Une fois la bonne bouilloire en main, le geste se travaille : commence par un **
 
 C'est exactement la méthode détaillée dans notre guide pour [réussir son café filtre V60](/articles/reussir-cafe-filtre-v60/), où le col de cygne joue un rôle central du début à la fin de l'extraction. La technique s'applique tout aussi bien à la [Chemex](/articles/chemex-cafetiere-filtre-design/), avec un versement en spirale légèrement plus généreux compte tenu du lit de café plus large.
 
-Pour aller plus loin dans la régularité, associer la bouilloire à une [balance de précision avec minuterie](/articles/balance-cafe-precision/) permet de suivre en même temps la masse d'eau versée et le temps écoulé : les deux autres variables clés d'un pour-over reproductible.
+Pour aller plus loin dans la régularité, associer la bouilloire à une [balance de précision avec minuterie](/articles/balance-cafe-precision/) permet de suivre en même temps la masse d'eau versée et le temps écoulé : les deux autres variables clés d'un pour-over reproductible. Si tu pars de zéro, notre [kit complet pour débuter le pour-over](/articles/kit-v60-pour-over-debuter/) liste le dripper, les filtres, la bouilloire et la balance à réunir avant de se lancer.
 
 > 🛒 **Pour compléter ton matériel**
 > Voir aussi les bouilloires électriques à col de cygne avec réglage de température : [comparer les modèles sur Amazon](https://www.amazon.fr/s?k=bouilloire+electrique+col+de+cygne+temperature+reglable&tag=moncafemaison04-21).

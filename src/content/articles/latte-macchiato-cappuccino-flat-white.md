@@ -20,7 +20,7 @@ faq:
   - question: "Lequel est le plus fort en café : cappuccino, latte ou flat white ?"
     answer: "Le flat white, parce qu'il associe un double espresso à peu de lait : De'Longhi le décrit comme plus concentré qu'un latte. Le café latte et le latte macchiato sont les plus doux, puisque le lait y domine. À espresso égal, la quantité de caféine ne change pas : c'est la dilution qui change l'impression de force."
   - question: "Peut-on faire un latte macchiato sans machine à vapeur ?"
-    answer: "Oui. Il faut du lait chaud et une mousse assez ferme pour former la couche du milieu, ce qu'un mousseur électrique ou manuel donne très bien. Le flat white est plus exigeant : sa micro-mousse fine et lisse se réussit mieux avec une buse vapeur."
+    answer: "Oui. Il faut du lait chaud et une mousse assez ferme pour former la couche du milieu, ce qu'un mousseur électrique ou manuel donne très bien. Le flat white est plus exigeant : sa micro-mousse fine et lisse se réussit mieux avec une buse vapeur et un [pichet à lait adapté au latte art](/articles/pichet-lait-latte-art/)."
   - question: "Pourquoi l'expresso traverse-t-il la mousse dans un latte macchiato ?"
     answer: "Parce qu'il est versé en dernier, lentement, au centre du verre : il descend à travers la mousse et vient se loger au-dessus du lait chaud. C'est cet ordre de versement, lait d'abord, café ensuite, qui crée les trois couches visibles."
 draft: false

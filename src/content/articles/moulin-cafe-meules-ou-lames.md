@@ -55,7 +55,7 @@ Le moulin à meules écrase le grain entre deux meules (coniques ou plates) dont
 
 Deux avantages concrets en découlent. Le premier, c'est **le réglage précis** : on choisit une mouture grossière pour un piston, moyenne pour un filtre, fine pour un espresso, et on la retrouve à l'identique la fois suivante. Le second, c'est **la régularité dans le temps** : une fois le bon cran trouvé pour ton café, tu le reproduis sans tâtonner.
 
-Meules coniques ou meules plates ? Pour un usage domestique, la différence est mineure : les deux surclassent largement une lame. Les meules coniques, courantes sur les modèles accessibles, chauffent peu et conviennent très bien du filtre à l'espresso.
+Meules coniques ou meules plates ? Pour un usage domestique, la différence est mineure : les deux surclassent largement une lame. Les meules coniques, courantes sur les modèles accessibles, chauffent peu et conviennent très bien du filtre à l'espresso. Le détail des deux options est dans notre comparatif [meule plate ou conique, laquelle choisir](/articles/moulin-cafe-meule-plate-ou-conique/).
 
 ## Les critères qui comptent vraiment
 

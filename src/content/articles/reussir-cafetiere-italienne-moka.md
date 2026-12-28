@@ -40,7 +40,7 @@ Le principe : la vapeur formée dans la base pousse l'**eau chaude** à travers 
 
 ## 1. La bonne mouture (et surtout pas tassée)
 
-Vise une **mouture moyenne-fine**, entre le sel de table de l'espresso et le gros sel fin (type sel casher) du filtre : un peu plus grossière que l'espresso. Trop fine, elle bouche le filtre, la pression grimpe et le café surchauffe ; trop grossière, la tasse est fade. Comme toujours, une **mouture fraîche et régulière** améliore nettement la tasse (voir [comment choisir son moulin](/articles/meilleur-moulin-cafe-electrique/)).
+Vise une **mouture moyenne-fine**, entre le sel de table de l'espresso et le gros sel fin (type sel casher) du filtre : un peu plus grossière que l'espresso. Trop fine, elle bouche le filtre, la pression grimpe et le café surchauffe ; trop grossière, la tasse est fade. Comme toujours, une **mouture fraîche et régulière** améliore nettement la tasse (voir [quel moulin pour cafetière italienne](/articles/moulin-cafe-pour-cafetiere-italienne/) ou, plus largement, [comment choisir son moulin](/articles/meilleur-moulin-cafe-electrique/)).
 
 Remplis le filtre **en petit dôme** et égalise du doigt, **sans jamais tasser**. Contrairement à l'espresso, ici l'eau doit traverser librement : tasser ne fait qu'augmenter la surchauffe.
 

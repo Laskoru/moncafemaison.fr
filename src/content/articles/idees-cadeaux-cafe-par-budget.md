@@ -50,13 +50,13 @@ Autre avantage à ne pas négliger : contrairement à un vêtement ou un objet d
 
 ### Moins de 20 € : l'objet utile qui fait toujours plaisir
 
-À ce niveau de budget, viser l'utile plutôt que le décoratif reste la meilleure stratégie. Des [filtres réutilisables](/articles/filtres-reutilisables-cafe/) pour cafetière filtre, une boîte hermétique pour préserver la fraîcheur des grains (l'air, l'humidité, la chaleur et la lumière sont leurs ennemis), ou un petit doseur de précision sont des objets que personne ne s'achète spontanément, mais que tout le monde utilise dès qu'il les reçoit.
+À ce niveau de budget, viser l'utile plutôt que le décoratif reste la meilleure stratégie. Des [filtres réutilisables](/articles/filtres-reutilisables-cafe/) pour cafetière filtre, une [boîte hermétique](/articles/boite-cafe-hermetique/) pour préserver la fraîcheur des grains (l'air, l'humidité, la chaleur et la lumière sont leurs ennemis), ou un petit doseur de précision sont des objets que personne ne s'achète spontanément, mais que tout le monde utilise dès qu'il les reçoit.
 
 Ce type de cadeau fonctionne particulièrement bien pour un buveur de café déjà bien équipé, à qui il serait difficile d'offrir un appareil sans faire doublon avec son matériel existant.
 
 ### 20 à 60 € : l'accessoire qui améliore vraiment la tasse
 
-C'est la fourchette la plus intéressante pour un cadeau qui change réellement le résultat en tasse sans nécessiter un gros investissement. Un [mousseur à lait](/articles/meilleur-mousseur-lait/) électrique permet de préparer un cappuccino ou un latte maison en quelques secondes, quel que soit le type de machine déjà en place. Une [bouilloire à col de cygne](/articles/bouilloire-col-de-cygne/) est une excellente option pour qui pratique déjà le café filtre manuel : le contrôle du débit d'eau change directement la régularité de l'extraction.
+C'est la fourchette la plus intéressante pour un cadeau qui change réellement le résultat en tasse sans nécessiter un gros investissement. Un [mousseur à lait](/articles/meilleur-mousseur-lait/) électrique permet de préparer un cappuccino ou un latte maison en quelques secondes, quel que soit le type de machine déjà en place. Une [bouilloire à col de cygne](/articles/bouilloire-col-de-cygne/) est une excellente option pour qui pratique déjà le café filtre manuel : le contrôle du débit d'eau change directement la régularité de l'extraction. À ce budget, un [moulin à café électrique d'entrée de gamme qui vaut vraiment le coup](/articles/moulin-cafe-pas-cher-qui-vaut-le-coup/) est aussi une option solide pour qui mout encore à l'avance ou achète du café déjà moulu.
 
 > 🛒 **Notre sélection du moment**
 > Pour comparer les mousseurs à lait électriques disponibles en ce moment : [voir les mousseurs à lait sur Amazon](https://www.amazon.fr/s?k=mousseur+a+lait+electrique&tag=moncafemaison04-21).

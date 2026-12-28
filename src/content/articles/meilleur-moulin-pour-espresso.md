@@ -45,7 +45,7 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3140933/"
 faq:
   - question: "Un moulin à meules coniques suffit-il pour l'espresso, ou faut-il des meules plates ?"
-    answer: "Les deux peuvent convenir en usage domestique. Les meules plates sont réputées légèrement plus régulières à mouture très fine, ce qui est un atout pour l'espresso, mais un bon moulin à meules coniques avec suffisamment de crans fins fait très bien l'affaire pour un usage maison. Le vrai clivage reste meules contre lames, pas conique contre plat."
+    answer: "Les deux peuvent convenir en usage domestique. Les meules plates sont réputées légèrement plus régulières à mouture très fine, ce qui est un atout pour l'espresso, mais un bon moulin à meules coniques avec suffisamment de crans fins fait très bien l'affaire pour un usage maison. Le vrai clivage reste meules contre lames, pas conique contre plat ; le détail des deux types de meules est dans notre guide [meule plate ou conique, laquelle choisir](/articles/moulin-cafe-meule-plate-ou-conique/)."
   - question: "Pourquoi mon espresso coule trop vite même avec un moulin à meules ?"
     answer: "Le plus souvent, la mouture n'est pas assez fine ou pas assez régulière pour ta machine. Si le moulin n'a que quelques crans grossiers, il peut ne pas descendre assez bas pour créer la résistance nécessaire. Affine cran par cran jusqu'à obtenir un écoulement en 25 à 30 secondes environ, et vérifie que le moulin garde cette finesse de façon stable d'une mouture à l'autre."
   - question: "Faut-il un moulin dédié à l'espresso ou un modèle qui fait tout ?"

@@ -37,7 +37,7 @@ faq:
   - question: "Quel lait mousse le mieux ?"
     answer: "Le lait entier donne la mousse la plus onctueuse grâce à sa teneur en matières grasses et en protéines. Les laits demi-écrémés moussent aussi, un peu moins riche. Côté végétal, les boissons « barista » (avoine, soja) sont formulées pour bien mousser, contrairement aux versions classiques."
   - question: "Peut-on faire du latte art avec un mousseur automatique ?"
-    answer: "Difficilement : le latte art demande une mousse très fine (microfoam) obtenue à la buse vapeur d'une machine espresso. Un mousseur automatique donne une belle mousse pour cappuccino et latte « maison », mais pas la texture idéale pour dessiner. Pour le latte art, il faut un pichet et une buse vapeur."
+    answer: "Difficilement : le latte art demande une mousse très fine (microfoam) obtenue à la buse vapeur d'une machine espresso. Un mousseur automatique donne une belle mousse pour cappuccino et latte « maison », mais pas la texture idéale pour dessiner. Pour le latte art, il faut un pichet et une buse vapeur : voir notre guide pour [bien choisir un pichet à lait pour latte art](/articles/pichet-lait-latte-art/)."
 ---
 
 ## Pourquoi un mousseur change tes boissons

@@ -121,7 +121,7 @@ Il existe des mokas à base chauffante intégrée, qui se branchent sur secteur 
 
 - **Un disque adaptateur induction** si tu as une moka aluminium et une plaque induction : il chauffe la base par conduction. Ça fonctionne, plus lentement qu'un modèle inox.
 - **Un réducteur de flamme** sur une plaque gaz, pour que la flamme ne déborde pas de la base et ne surchauffe pas la poignée.
-- **Un moulin** : la moka gagne beaucoup avec une mouture fraîche, sans avoir besoin de descendre aussi fin que l'espresso. Un [moulin manuel](/articles/meilleur-moulin-cafe-manuel/) suffit largement.
+- **Un moulin** : la moka gagne beaucoup avec une mouture fraîche, sans avoir besoin de descendre aussi fin que l'espresso. Un [moulin manuel](/articles/meilleur-moulin-cafe-manuel/) suffit largement ; voir aussi notre sélection [spécifique au moulin pour cafetière italienne](/articles/moulin-cafe-pour-cafetiere-italienne/).
 - Une balance, en revanche, n'est pas nécessaire : le filtre plein donne le bon dosage.
 
 ## Les repères pour choisir ta moka

@@ -77,7 +77,7 @@ La Chemex se prépare comme un V60, avec quelques particularités liées à son 
 5. **Verse en spirale**, en trois ou quatre ajouts, jusqu'à 500 ml d'eau au total, sans jamais dépasser la moitié de la hauteur du filtre.
 6. Le filtre épais ralentit l'écoulement : compte un peu plus de temps qu'avec un V60. Retire le filtre, fais tourner la carafe pour homogénéiser, sers.
 
-Si l'écoulement s'éternise et que le café est amer, grossis la mouture ; s'il file très vite et que le café est fade, affine-la. Le détail des repères de versement est dans notre guide du [café filtre et du V60](/articles/reussir-cafe-filtre-v60/).
+Si l'écoulement s'éternise et que le café est amer, grossis la mouture ; s'il file très vite et que le café est fade, affine-la. Le détail des repères de versement est dans notre guide du [café filtre et du V60](/articles/reussir-cafe-filtre-v60/), et notre check-list des [6 réglages à vérifier pour un café filtre pas assez fort](/articles/cafe-filtre-pas-assez-fort/) couvre les autres causes d'un café trop clair.
 
 ## Les erreurs typiques avec une Chemex
 

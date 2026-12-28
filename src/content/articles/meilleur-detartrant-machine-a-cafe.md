@@ -89,6 +89,8 @@ Cette logique de prévention rejoint celle déjà évoquée pour la [bouilloire 
 
 **Ignorer le voyant de détartrage sous prétexte qu'il « se déclenche trop souvent ».** Sur certaines machines, ce voyant se base sur un compteur de cycles plutôt que sur une mesure réelle du tartre ; mais le désactiver durablement, plutôt que simplement décaler le détartrage de quelques jours, revient à naviguer à l'aveugle sur l'état interne de la machine.
 
+**Débrancher la machine pour sortir du mode détartrage.** Sur une Nespresso, cela ne suffit pas : la machine reste bloquée dans ce mode au rebranchement. La manipulation de sortie exacte selon le modèle (Inissia, Pixie, Citiz, VertuoPlus) est détaillée dans notre guide [Nespresso clignote après détartrage](/articles/nespresso-clignote-apres-detartrage/).
+
 ## Pastilles, liquide ou vinaigre blanc ?
 
 Le détartrant n'a rien d'un accessoire secondaire : c'est l'entretien qui conditionne à la fois le goût du café et la longévité réelle de la machine, expresso comme filtre. Selon ton usage :
