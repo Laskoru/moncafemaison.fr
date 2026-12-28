@@ -53,6 +53,8 @@ faq:
 | Enveloppe | Papier filtre | Papier filtre | Selon la marque, souvent à recycler dans une filière dédiée |
 | Choix de marques | Nombreuses, au format Senseo | Standard ESE commun à plusieurs marques | Selon le système, voir [capsules ou grains](/articles/machine-capsules-vs-machine-grains/) |
 
+Si tu confonds dosette et capsule pour une machine Krups Nespresso ou Dolce Gusto, notre guide [quelles capsules pour une machine à café Krups ?](/articles/quelles-capsules-machine-krups/) distingue les systèmes modèle par modèle.
+
 ## Pourquoi la dosette reste une valeur sûre
 
 Entre les machines à grains sophistiquées et les capsules propriétaires qui enferment chaque marque dans son propre système, la cafetière à dosette occupe une place à part : celle de la simplicité sans contrainte. Une dosette souple ou ESE se glisse dans le porte-filtre, l'eau chauffe, le café coule, sans calibrer une mouture, sans acheter de capsules compatibles uniquement avec une seule marque.

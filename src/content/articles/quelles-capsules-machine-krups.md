@@ -2,7 +2,7 @@
 title: "Quelles capsules pour une machine à café Krups ?"
 description: "Quelles capsules pour machine à café Krups : Nespresso Original, Vertuo ou Dolce Gusto selon le modèle. Comment identifier ton système avec la référence."
 pubDate: 2026-10-15
-updatedDate: 2026-10-27
+updatedDate: 2026-12-28
 author: "Hugo B."
 keywords: ["quelle capsules pour machine à café krups", "quelles capsules pour krups", "cafetière nespresso krups", "machine à café nespresso krups", "krups dolce gusto capsules"]
 category: "machines"
@@ -25,6 +25,8 @@ faq:
     answer: "Non. Krups l'écrit sur sa page Nespresso : chaque système est dédié afin de garantir une extraction optimale, et il faut choisir entre l'univers Nespresso et l'univers Dolce Gusto. Une machine Krups ne lit qu'un seul format de capsule."
   - question: "Les capsules compatibles marchent-elles dans une Krups Nespresso ?"
     answer: "Sur les machines Original (Pixie, Inissia, Essenza, Citiz...), de nombreuses marques de café vendent des capsules compatibles, et elles fonctionnent en général. Sur Vertuo, le format et le code-barres sont propres à Nespresso : le choix se limite aux capsules Vertuo de la marque. Garde à l'esprit qu'une capsule mal ajustée peut fuir ou se coincer dans la tête d'infusion."
+  - question: "« Dosette » et « capsule » pour une Krups, est-ce la même chose ?"
+    answer: "Dans le langage courant, oui : beaucoup de monde dit « dosette » pour une capsule Nespresso ou Dolce Gusto. Ne confonds pas ce sens avec la dosette souple ou la dosette ESE, un tout autre format de café préconditionné pour des machines à filtre sous pression, qui n'a rien à voir avec les capsules des Krups Nespresso ou Dolce Gusto."
 draft: false
 ---
 
@@ -40,6 +42,10 @@ Quelles capsules pour machine à café Krups ? Tout dépend du système : Krups 
 | Evidence, Intuition, Essential, Sensation... | Aucune (café en grains) | Trémie à grains sur le dessus |
 
 Krups le confirme sur sa propre page : il n'existe pas de machine multi-capsule dans la gamme, chaque système est dédié et il faut choisir entre Nespresso et Dolce Gusto.
+
+## Quelle dosette pour une machine Krups : capsule ou dosette, le mot qui prête à confusion
+
+Beaucoup tapent « dosette » pour chercher une capsule Krups, et c'est sans gravité : dans l'usage courant, « dosette » désigne souvent une capsule Nespresso ou Dolce Gusto, au même titre que « capsule ». Le terme technique de dosette (dosette souple au format Senseo, ou dosette ESE) désigne en réalité un tout autre produit, une galette de café préconditionnée pour une machine à filtre sous pression, pas pour un système à capsules comme ceux de Krups. Si ta machine prend ce format, le détail est dans [quelle dosette souple ou ESE choisir](/articles/cafetiere-dosette-souple-ese/) : aucune des deux dosettes ne va dans une Krups Nespresso ou Dolce Gusto, et inversement.
 
 ## Cafetière Nespresso Krups : Original ou Vertuo ?
 

@@ -60,7 +60,7 @@ Avant de relancer un détartrage complet pour faire cesser un clignotement, vér
 
 Si le clignotement persiste après avoir vérifié le réservoir, le bac à capsules et la procédure de sortie de mode spécial, Nespresso propose un diagnostic téléphonique gratuit. En France, le numéro est le 0800 55 52 53, accessible du lundi au samedi de 9 h à 20 h, gratuit depuis un poste fixe. Ce service couvre l'utilisation, l'entretien et les pannes. Si une réparation est nécessaire, Nespresso organise l'enlèvement de la machine à l'adresse de ton choix et fournit une machine de remplacement pendant l'intervention, garantie six mois à son retour.
 
-Avant d'appeler, garde la référence du modèle à portée de main : elle figure généralement sur une étiquette amovible sous le bac d'égouttage ou sous la base de la machine, et elle accélère beaucoup le diagnostic. Si la question porte plutôt sur le choix entre deux systèmes de préparation, notre comparatif [machine à capsules ou machine à grains](/articles/machine-capsules-vs-machine-grains/) peut aussi éclairer une décision de remplacement.
+Avant d'appeler, garde la référence du modèle à portée de main : elle figure généralement sur une étiquette amovible sous le bac d'égouttage ou sous la base de la machine, et elle accélère beaucoup le diagnostic (pour une Krups, notre guide explique comment lire cette référence et identifier au passage [quelles capsules acheter pour ta machine](/articles/quelles-capsules-machine-krups/)). Si la question porte plutôt sur le choix entre deux systèmes de préparation, notre comparatif [machine à capsules ou machine à grains](/articles/machine-capsules-vs-machine-grains/) peut aussi éclairer une décision de remplacement.
 
 ## Une panne qui persiste : que couvre la garantie
 
