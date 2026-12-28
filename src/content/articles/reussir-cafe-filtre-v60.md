@@ -45,7 +45,7 @@ Si tu veux du café filtre sans te compliquer la vie, la **cafetière filtre pro
 
 ## Le V60 (pour-over) : la méthode manuelle
 
-Le V60 (ou la [Chemex](/articles/chemex-cafetiere-filtre-design/)) demande un peu plus de gestes, mais offre un contrôle total. La trame :
+Le V60 (ou la [Chemex](/articles/chemex-cafetiere-filtre-design/)) demande un peu plus de gestes, mais offre un contrôle total. L'[AeroPress](/articles/aeropress-test-alternatives/) suit une logique proche, en plus rapide et plus tolérant aux erreurs de mouture. La trame :
 
 1. **Rince le filtre** à l'eau chaude, jette cette eau, dépose la mouture et fais un petit puits au centre.
 2. **Le bloom** : verse un peu d'eau (~le double du poids de café), juste de quoi tout humidifier. Le café frais **gonfle et mousse** : il dégaze. Attends **30 à 45 secondes**.
@@ -87,7 +87,7 @@ Le V60 s'adapte bien aux quantités moyennes, à condition d'ajuster la méthode
 
 ## Le café glacé « flash », la variante d'été
 
-Le V60 permet un café glacé bien plus aromatique que le cold brew : le **flash brew**. Remplace **une partie de l'eau prévue par des glaçons** posés dans la carafe (selon les recettes, d'un tiers à la moitié du poids total), et ne verse que le reste en eau chaude, avec la dose de café habituelle et une mouture un cran plus fine. Le café chaud coule directement sur la glace, refroidit instantanément et garde tout le fruité que le froid aurait figé. Sers sur des glaçons frais : c'est prêt en trois minutes, sans attendre douze heures.
+Le V60 permet un café glacé bien plus aromatique que le [cold brew](/articles/reussir-cold-brew-maison/) : le **flash brew**. Remplace **une partie de l'eau prévue par des glaçons** posés dans la carafe (selon les recettes, d'un tiers à la moitié du poids total), et ne verse que le reste en eau chaude, avec la dose de café habituelle et une mouture un cran plus fine. Le café chaud coule directement sur la glace, refroidit instantanément et garde tout le fruité que le froid aurait figé. Sers sur des glaçons frais : c'est prêt en trois minutes, sans attendre douze heures.
 
 > **L'essentiel à retenir**
 > Le café filtre réussi, c'est une mouture **moyenne**, un ratio **pesé** (60 à 65 g/L), une eau **à 92-94 °C** et un **filtre rincé**. En V60, on ajoute le **bloom** (30-45 s) et un **versement en spirale** régulier, pour un total de ~3 minutes. Une tasse acide se corrige en affinant la mouture ; une tasse amère, en la grossissant.

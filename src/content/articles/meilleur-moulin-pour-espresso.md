@@ -106,6 +106,7 @@ Un moulin espresso ne se règle pas une fois pour toutes :
 - **Les grains vieillissent** : au fil des semaines, ils dégazent et s'assèchent, et il faut progressivement **affiner** la mouture pour garder le même temps d'extraction.
 - **L'humidité et la température** de la pièce jouent aussi, surtout l'été.
 - Après chaque changement, **purge** deux ou trois grammes : la mouture restée dans le mécanisme est encore à l'ancien réglage.
+- Le [tamping](/articles/tamper-espresso-bien-choisir/) compte autant que le réglage du moulin : une pression irrégulière fausse le diagnostic d'une mouture pourtant correcte.
 
 La méthode est toujours la même : un seul paramètre à la fois, le chronomètre et la balance comme juges, et le goût en dernier mot. On la détaille dans [réussir son espresso à la maison](/articles/reussir-espresso-maison/).
 
