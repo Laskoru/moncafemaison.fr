@@ -2,7 +2,7 @@
 title: "Moulin à café manuel : lequel choisir ?"
 description: "Précis, silencieux et sans fil : notre guide pour choisir un moulin à café manuel adapté à ton usage quotidien ou en voyage."
 pubDate: 2026-08-16
-updatedDate: 2026-10-07
+updatedDate: 2026-12-29
 author: "Hugo B."
 pinHook: "Un café *plus précis*, même en voyage"
 pinSub: "Le moulin manuel, silencieux et fin."
@@ -37,7 +37,7 @@ faq:
   - question: "Meules en acier ou en céramique : quelle différence ?"
     answer: "Les meules en acier sont généralement plus précises, avec une meilleure régularité sur les moutures fines pour l'espresso, et elles encaissent mieux les chocs. Les meules en céramique restent plus fraîches pendant la mouture, s'émoussent lentement et coûtent souvent moins cher, mais s'ébrèchent plus facilement si un petit caillou se glisse parmi les grains."
   - question: "Combien de temps faut-il pour moudre une tasse à la main ?"
-    answer: "Peu de temps pour une mouture filtre sur un moulin correct, nettement plus pour une mouture fine espresso, qui demande davantage de tours de manivelle. Les grandes meules (47 à 48 mm sur la série J de 1Zpresso) raccourcissent beaucoup l'effort. C'est plus long qu'un moulin électrique, mais le geste fait partie du rituel pour beaucoup d'utilisateurs, et le moulin ne fait aucun bruit tôt le matin."
+    answer: "Peu de temps pour une mouture filtre sur un moulin correct, nettement plus pour une mouture fine espresso, qui demande davantage de tours de manivelle. Les grandes meules (48 mm sur la série J de 1Zpresso) raccourcissent beaucoup l'effort. C'est plus long qu'un moulin électrique, mais le geste fait partie du rituel pour beaucoup d'utilisateurs, et le moulin ne fait aucun bruit tôt le matin."
 ---
 
 ## Pourquoi choisir un moulin à café manuel
@@ -56,7 +56,7 @@ Les lames, elles, hachent les grains de façon aléatoire : certains morceaux re
 
 - **Le matériau des meules** : acier pour la précision et la résistance aux chocs, céramique pour un prix plus doux, un tranchant qui dure et une bonne résistance à la chaleur de friction
 - **La plage de réglage** : vérifie que le moulin descend assez fin pour l'espresso si c'est ton usage, ou reste large pour couvrir filtre et French press
-- **La capacité du réservoir** : une trentaine de grammes suffisent pour une à deux tasses (la série J de 1Zpresso prend 30 à 40 g) ; au-delà, l'effort de mouture augmente sensiblement
+- **La capacité du réservoir** : une trentaine de grammes suffisent pour une à deux tasses (la série J de 1Zpresso prend 30 à 35 g) ; au-delà, l'effort de mouture augmente sensiblement
 - **La poignée et la prise en main** : une poignée pliable facilite le rangement et le transport, un corps antidérapant évite que le moulin bouge pendant l'effort
 - **Le bruit** : un moulin manuel reste nettement plus silencieux qu'un moulin électrique, un vrai argument pour les lève-tôt
 
@@ -75,7 +75,7 @@ Verse les grains progressivement plutôt que de remplir le réservoir à ras bor
 C'est la question que tout le monde se pose avant d'acheter, et la réponse dépend surtout de la **taille des meules** et de la finesse visée :
 
 - **Filtre ou French press** : une mouture moyenne à grossière passe vite et sans forcer sur n'importe quel moulin correct.
-- **Espresso** : la mouture fine demande beaucoup plus de tours. Sur un moulin d'entrée de gamme à petites meules, l'effort se sent nettement ; sur un moulin à grandes meules (47 à 48 mm sur la série J de 1Zpresso, par exemple), chaque tour moud davantage et c'est bien plus fluide.
+- **Espresso** : la mouture fine demande beaucoup plus de tours. Sur un moulin d'entrée de gamme à petites meules, l'effort se sent nettement ; sur un moulin à grandes meules (48 mm sur la série J de 1Zpresso, par exemple), chaque tour moud davantage et c'est bien plus fluide.
 
 Pour une ou deux tasses par jour, c'est un rituel agréable. Pour quatre espressos chaque matin, ça devient une corvée : c'est là que le [moulin électrique](/articles/meilleur-moulin-cafe-electrique/) se justifie. Un truc pour réduire l'effort : mouds par petites quantités (10-15 g) plutôt que le réservoir plein, et tourne à vitesse constante plutôt que par à-coups.
 

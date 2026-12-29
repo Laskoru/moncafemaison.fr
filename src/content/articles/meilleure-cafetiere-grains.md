@@ -2,7 +2,7 @@
 title: "Quelle machine à café à grains choisir ?"
 description: "Quelle machine à café à grains choisir pour un bon café maison sans se ruiner ? Nos critères et notre sélection de modèles fiables."
 pubDate: 2026-08-16
-updatedDate: 2026-10-07
+updatedDate: 2026-12-29
 author: "Hugo B."
 pinHook: "Du grain à la tasse, *sans effort*"
 pinSub: "La machine à grains, comparée."
@@ -25,8 +25,8 @@ products:
 sources:
   - label: "Philips, « Série 2200 Expresso broyeur Philips - machine à café 2 boissons, noir + mousseur »"
     url: "https://www.home-appliances.philips/fr/fr/p/EP2220_10"
-  - label: "Philips, « Je n'arrive pas à régler le broyeur de ma machine espresso Philips »"
-    url: "https://www.philips.fr/c-t/XC000004121/je-n-arrive-pas-%C3%A0-r%C3%A9gler-le-broyeur-de-ma-machine-espresso-philips"
+  - label: "De'Longhi, « Problèmes avec le moulin à café de ma machine à café De'Longhi »"
+    url: "https://www.delonghi.com/fr-fr/faqs/Probl%C3%A8mes-avec-le-moulin-%C3%A0-caf%C3%A9-de-ma-machine-%C3%A0-caf%C3%A9-De'Longhi/a/570488"
   - label: "Illy et Navarini, Food Biophysics (2011), « Neglected Food Bubbles: The Espresso Coffee Foam »"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3140933/"
   - label: "National Coffee Association, « Storage and shelf life »"

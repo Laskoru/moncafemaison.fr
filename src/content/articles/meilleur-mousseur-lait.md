@@ -2,7 +2,7 @@
 title: "Mousseur à lait : réussir cappuccino et latte maison"
 description: "Quel mousseur à lait choisir pour une mousse onctueuse à la maison ? Pichet chauffant ou fouet portable : nos critères et notre sélection."
 pubDate: 2026-08-16
-updatedDate: 2026-10-07
+updatedDate: 2026-12-29
 author: "Hugo B."
 pinHook: "Cappuccino et latte *maison*"
 pinSub: "La mousse de lait parfaite, bien choisie."
@@ -23,7 +23,7 @@ products:
       - "Un seul bouton, donc pas de choix de texture ni de température"
       - "Mousse moins fine qu'une buse vapeur pour le latte art"
 sources:
-  - label: "De'Longhi, « Expresso broyeurs Cappuccino De'Longhi »"
+  - label: "De'Longhi, « Machines à cappuccino »"
     url: "https://www.delonghi.com/fr-fr/c/pages-thematiques/expresso-broyeurs-cappuccino-de-longhi"
   - label: "Siemens, « Comment préparer un cappuccino »"
     url: "https://www.siemens-home.bsh-group.com/fr/inspiration-siemens/decouverte/culture-cafe/types-de-cafe/cappuccino"
