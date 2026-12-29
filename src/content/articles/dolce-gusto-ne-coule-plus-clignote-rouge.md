@@ -20,7 +20,7 @@ faq:
     answer: "Non, la notice l'interdit explicitement et demande d'utiliser uniquement le détartrant liquide de la marque. Un détartrage mal fait ou avec un produit inadapté n'est en plus pas couvert par la garantie commerciale du fabricant."
   - question: "Tous les combien de temps faut-il détartrer une Dolce Gusto ?"
     answer: "Le fabricant fixe un minimum de tous les 3 à 4 mois, et recommande de détartrer plus tôt dès que le témoin orange de détartrage s'allume ou que le café sort plus lentement ou plus froid que d'habitude. Une eau très calcaire raccourcit ce délai."
-draft: true
+draft: false
 ---
 
 Une Dolce Gusto qui ne coule plus et qui clignote rouge a, dans l'immense majorité des cas, l'une de ces trois causes : une capsule restée sous pression dans le porte-capsule, un injecteur bouché par le calcaire, ou un réservoir d'eau vide ou mal enclenché. Le détartrage arrive en quatrième position, mais il revient si souvent qu'il vaut mieux le garder en tête dès le départ. La notice officielle du fabricant décrit un ordre de vérification précis, sans outil ni démontage.

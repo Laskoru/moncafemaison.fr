@@ -6,7 +6,7 @@ updatedDate: 2026-12-29
 author: "Hugo B."
 keywords: ["voyant détartrage delonghi ne s'éteint pas", "delonghi voyant calc reste allumé", "delonghi détartrage pas enregistré", "réinitialiser alerte détartrage delonghi"]
 category: "machines"
-draft: true
+draft: false
 faq:
   - question: "Pourquoi le voyant détartrage reste-t-il allumé alors que j'ai bien détartré ma De'Longhi ?"
     answer: "De'Longhi explique que la machine n'enregistre le détartrage comme terminé que si le cycle complet a été respecté. Un cycle interrompu, trop rapide, ou un réservoir pas assez rempli pendant les rinçages finaux fait que l'alerte reste affichée même si du détartrant est bien passé dans le circuit."
