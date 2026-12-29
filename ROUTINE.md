@@ -60,7 +60,7 @@ Boost des clics.
 
 Recherche avec `mcp__Unsplash__search_photos`, requête EN anglais et précise. NE télécharge RIEN (réseau bloqué).
 
-- a) LIS la description et l'alt_description de chaque résultat : garde une photo qui MONTRE le sujet de l'article ; sinon une photo large honnête du thème (le prompt du site indique lequel) ; sinon `draft: true`.
+- a) LIS la description et l'alt_description de chaque résultat : garde une photo qui MONTRE le sujet de l'article ; sinon une photo large honnête du thème (le prompt du site indique lequel) ; sinon pas de `coverImage` : l'article reste publié (`draft: false`), les sites affichent proprement un article sans couverture. Même règle si Unsplash ne répond pas (erreur 503, outil introuvable) : publie sans couverture, ne mets jamais `draft: true` pour une couverture manquante, et termine ton récapitulatif par « Couverture à ajouter : <slug> ».
 - b) ANTI-DOUBLON : l'identifiant d'image est la partie `photo-XXXXXXXX` de `urls.regular`. Il ne doit figurer ni dans `public/covers/sources.txt` ni dans le `coverImage` d'un autre article (`grep -r`) ; sinon prends-en une autre.
 - c) Mets `urls.regular` dans `coverImage:` et ajoute à `public/covers/sources.txt` (crée-le s'il manque) la ligne `<slug> <photo-XXXXXXXX> <urls.regular>`.
 - d) `coverAlt` = ce que la PHOTO montre, d'après sa description Unsplash traduite (80 à 125 caractères) : jamais un objet, un lieu ou une espèce qui n'y figure pas.
@@ -84,3 +84,5 @@ Choisis UN article publié de la même catégorie au sujet proche. S'il a une se
 - relis chaque chiffre de l'article et vérifie qu'il figure dans une de ces pages.
 
 Corrige, puis relance le build si tu as modifié quelque chose.
+
+Avant de pousser, lance aussi `npm run check-links` si ce script existe dans `package.json` : c'est lui que GitHub lance après le push, et un lien vers une page absente ou en brouillon fait échouer le build du site.
