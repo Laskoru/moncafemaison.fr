@@ -23,7 +23,7 @@ Les pages qui tiennent après la mise à jour Google de novembre sont les pannes
 - [ ] Dolce Gusto qui ne coule plus et clignote rouge : causes et gestes ; requête « dolce gusto ne coule plus clignote rouge » ; catégorie : machines (conseil)
 - [ ] Senseo qui ne chauffe plus : ce qu'on vérifie soi-même avant le SAV ; requête « senseo ne chauffe plus » ; catégorie : machines (conseil)
 - [x] Nespresso Vertuo qui ne reconnaît pas la capsule : code-barres, tête, nettoyage ; requête « vertuo ne reconnait pas la capsule » ; catégorie : machines (conseil)
-- [ ] De'Longhi : voyant détartrage qui reste allumé : réinitialiser l'alerte ; requête « voyant détartrage delonghi ne s'éteint pas » ; catégorie : machines (conseil)
+- [x] De'Longhi : voyant détartrage qui reste allumé : réinitialiser l'alerte ; requête « voyant détartrage delonghi ne s'éteint pas » ; catégorie : machines (conseil)
 - [ ] De'Longhi Magnifica S ne fait plus de mousse : nettoyer la buse et le cappuccinatore ; requête « magnifica s ne fait plus de mousse » ; catégorie : machines (conseil)
 - [ ] Philips 2200 voyant qui clignote : signification des voyants ; requête « philips 2200 voyant clignote » ; catégorie : machines (conseil)
 - [ ] Philips LatteGo ne mousse plus : nettoyage et montage ; requête « lattego ne mousse plus » ; catégorie : machines (conseil)
