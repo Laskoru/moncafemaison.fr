@@ -21,7 +21,7 @@ Les pages qui tiennent après la mise à jour Google de novembre sont les pannes
 - [x] De'Longhi Magnifica S : triangle rouge qui clignote, que faire : bac à marc, groupe infuseur, réservoir ; requête « delonghi magnifica s triangle rouge » ; catégorie : machines (conseil)
 - [x] Nespresso qui clignote après un détartrage : sortir du mode détartrage ; requête « nespresso clignote après détartrage » ; catégorie : machines (conseil)
 - [ ] Dolce Gusto qui ne coule plus et clignote rouge : causes et gestes ; requête « dolce gusto ne coule plus clignote rouge » ; catégorie : machines (conseil)
-- [ ] Senseo qui ne chauffe plus : ce qu'on vérifie soi-même avant le SAV ; requête « senseo ne chauffe plus » ; catégorie : machines (conseil)
+- [x] Senseo qui ne chauffe plus : ce qu'on vérifie soi-même avant le SAV ; requête « senseo ne chauffe plus » ; catégorie : machines (conseil)
 - [x] Nespresso Vertuo qui ne reconnaît pas la capsule : code-barres, tête, nettoyage ; requête « vertuo ne reconnait pas la capsule » ; catégorie : machines (conseil)
 - [x] De'Longhi : voyant détartrage qui reste allumé : réinitialiser l'alerte ; requête « voyant détartrage delonghi ne s'éteint pas » ; catégorie : machines (conseil)
 - [ ] De'Longhi Magnifica S ne fait plus de mousse : nettoyer la buse et le cappuccinatore ; requête « magnifica s ne fait plus de mousse » ; catégorie : machines (conseil)

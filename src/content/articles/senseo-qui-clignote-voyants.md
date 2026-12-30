@@ -88,3 +88,4 @@ Si la machine ne coule plus du tout une fois le détartrage fait, la suite se tr
 - [Cafetière Nespresso qui clignote : les voyants expliqués](/articles/cafetiere-nespresso-qui-clignote/)
 - [Meilleur détartrant pour machine à café](/articles/meilleur-detartrant-machine-a-cafe/)
 - [Cafetière à dosettes souples (ESE) : laquelle choisir ?](/articles/cafetiere-dosette-souple-ese/)
+- [Senseo ne chauffe plus : ce qu'il faut vérifier avant le SAV](/articles/senseo-ne-chauffe-plus/)
