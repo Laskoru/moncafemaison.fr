@@ -32,6 +32,8 @@ faq:
     answer: "Un foyer à induction ne détecte que les récipients compatibles et assez larges : une petite moka peut ne pas être reconnue. Utilise le plus petit foyer de la plaque (la notice indique le diamètre minimal) ou pose la cafetière sur un disque adaptateur pour induction ; avec une moka en aluminium, ce disque est de toute façon indispensable."
 ---
 
+> Cette page détaille les **gestes** pour un café moka sans amertume. Pour **choisir** la cafetière elle-même (taille, aluminium ou inox), voir [quelle cafetière italienne choisir](/articles/cafetiere-italienne-moka/).
+
 ## Le classique increvable, souvent maltraité
 
 La cafetière italienne (la fameuse **moka**, inventée par Bialetti en 1933) donne un café **corsé et généreux** pour un investissement minime, sans électricité. Le problème, c'est qu'on l'utilise presque toujours mal : feu trop fort, café tassé, cafetière oubliée sur la plaque… et on obtient un breuvage amer et brûlé qu'on croit « normal ». Il ne l'est pas. Avec trois bons gestes, la même cafetière sort un café rond et parfumé.

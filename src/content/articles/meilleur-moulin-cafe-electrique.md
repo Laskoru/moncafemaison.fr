@@ -1,5 +1,6 @@
 ---
 title: "Bien choisir son moulin à café électrique"
+seoTitle: "Moulin à café électrique : meules, mouture et usage"
 description: "Quel moulin à café électrique choisir pour une mouture fraîche et régulière ? Meules vs lames, nos critères et notre sélection."
 pubDate: 2026-08-16
 updatedDate: 2026-10-07

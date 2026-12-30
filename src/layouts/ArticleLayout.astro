@@ -14,6 +14,7 @@ import SelectionMethod from '../components/SelectionMethod.astro';
 import Icon from '../components/Icon.astro';
 import { siteConfig } from '../siteConfig';
 import { categories, type CategorySlug } from '../categories';
+import { guides } from '../guides';
 import { isAvailable, searchUrl } from '../lib/availability';
 
 interface Heading { depth: number; slug: string; text: string }
@@ -64,6 +65,8 @@ const {
   topPick,
   hasAmazonLinks = false,
 } = Astro.props;
+// Guides thématiques qui regroupent cet article : lien retour vers le hub.
+const memberGuides = guides.filter((g) => g.articles.includes(slug));
 const hasProducts = siteConfig.amazon.enabled && products.length > 0;
 // Mention « liens affiliés » : obligatoire dès qu'il y a un lien Amazon dans la
 // page, qu'il vienne d'une carte produit, du « Notre choix » ou du corps du texte.
@@ -315,6 +318,7 @@ const jsonLdArticle = [articleSchema, ...(faqSchema ? [faqSchema] : [])];
       <aside class="art-tools" aria-label="Outils et guides pratiques">
         <h2>Outils et guides pratiques</h2>
         <ul class="art-tools__list">
+          {memberGuides.map((g) => <li><a href={`/guides/${g.slug}/`}><Icon name={g.icon} size={18} /> {g.title}</a></li>)}
           <li><a href="/methodes-cafe/"><Icon name="compass" size={18} /> Quelle méthode de café ?</a></li>
           <li><a href="/calculateur-dosage-cafe/"><Icon name="calculator" size={18} /> Calculateur de dosage</a></li>
           <li><a href="/lexique/"><Icon name="book" size={18} /> Lexique du café</a></li>

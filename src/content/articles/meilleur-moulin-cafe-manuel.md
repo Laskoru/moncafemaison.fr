@@ -1,5 +1,6 @@
 ---
 title: "Moulin à café manuel : lequel choisir ?"
+seoTitle: "Moulin à café manuel : lequel choisir, maison ou voyage ?"
 description: "Précis, silencieux et sans fil : notre guide pour choisir un moulin à café manuel adapté à ton usage quotidien ou en voyage."
 pubDate: 2026-08-16
 updatedDate: 2026-12-29

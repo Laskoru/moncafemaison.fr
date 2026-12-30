@@ -43,6 +43,8 @@ faq:
     answer: "C'est presque toujours une question de feu trop fort ou de mouture trop fine. Utilise un feu doux à moyen, retire la cafetière du feu dès que le café commence à glouglouter fort, et choisis une mouture moyenne à moyennement fine, plus grossière que pour l'espresso."
 ---
 
+> Cette page aide à **choisir** une cafetière italienne (taille, aluminium ou inox, induction). Pour la **préparer** sans amertume, la méthode pas à pas est dans [réussir son café à la cafetière italienne](/articles/reussir-cafetiere-italienne-moka/).
+
 ## Pourquoi la moka reste un classique indétrônable
 
 Inventée en 1933, la cafetière italienne, qu'on appelle aussi machine italienne ou moka, équipe encore aujourd'hui des millions de cuisines en Europe. Pas de moulin obligatoire, pas de filtre en papier à racheter, pas d'électronique qui tombe en panne : juste de l'eau, du café moulu et une plaque de cuisson. C'est cette simplicité mécanique qui explique pourquoi le design d'origine de Bialetti n'a presque pas changé en presque un siècle.

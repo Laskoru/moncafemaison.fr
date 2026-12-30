@@ -59,7 +59,7 @@ export const guides: Guide[] = [
     intro: [
       "L'espresso maison est exigeant : c'est la préparation qui pardonne le moins les erreurs de mouture et de dosage. Mais avec le bon duo machine + moulin, on obtient des résultats bluffants pour une fraction du prix des cafés de comptoir.",
       "On réunit ici les comparatifs utiles pour se lancer dans l'espresso : la machine, le moulin capable de descendre assez fin, et les petits accessoires (tamper, balance, pichet à lait) qui font la régularité.",
-      "Commence par lire <a href=\"/articles/reussir-espresso-maison/\">les 4 réglages à maîtriser</a> : comprendre la mouture, la dose, le tassage et le temps d'extraction évite d'acheter du matériel pour corriger une erreur de geste.",
+      "Commence par lire <a href=\"/articles/reussir-espresso-maison/\">les 4 réglages à maîtriser</a> : comprendre la mouture, la dose, le tassage et le temps d'extraction évite d'acheter du matériel pour corriger une erreur de geste. Pour les grammes de café et d'eau, le <a href=\"/calculateur-dosage-cafe/\">calculateur de dosage</a> fait le calcul.",
     ],
     essentials: {
       title: 'Que faut-il pour un bon espresso ?',
@@ -112,6 +112,67 @@ export const guides: Guide[] = [
       'bouilloire-col-de-cygne',
       'filtres-reutilisables-cafe',
       'reussir-cold-brew-maison',
+    ],
+  },
+  {
+    slug: 'pannes-voyants-machine-cafe',
+    icon: 'wrench',
+    title: 'Pannes et voyants des machines à café',
+    seoTitle: 'Machine à café en panne ou qui clignote : le guide',
+    description:
+      "Nespresso, Senseo, De'Longhi, Dolce Gusto : ce que veut dire chaque voyant qui clignote et quoi vérifier quand la machine ne coule ou ne chauffe plus.",
+    intro: [
+      "Une machine à café qui clignote ou qui ne coule plus n'est pas forcément en panne. Dans la plupart des cas, c'est une alerte prévue par le fabricant : détartrage à faire, réservoir vide, bac plein, pièce mal remise en place.",
+      "Ce guide rassemble nos fiches par marque et par symptôme. Chacune s'appuie sur les notices et les pages d'aide officielles, et dit à quel moment il vaut mieux appeler le service client plutôt que démonter la machine.",
+    ],
+    essentials: {
+      title: 'Les trois vérifications avant toute chose',
+      items: [
+        'Regarder quel voyant clignote et à quel rythme : chaque marque a son code, détaillé dans la fiche de ta machine.',
+        'Vérifier le réservoir, le bac à capsules ou à marc et la bonne mise en place des pièces amovibles.',
+        'Penser au détartrage : beaucoup d’alertes et de cafés qui coulent mal viennent du calcaire.',
+      ],
+    },
+    articles: [
+      'cafetiere-nespresso-qui-clignote',
+      'nespresso-clignote-apres-detartrage',
+      'nespresso-vertuo-capsule-non-reconnue',
+      'senseo-qui-clignote-voyants',
+      'senseo-ne-chauffe-plus',
+      'senseo-ne-coule-plus-apres-detartrage',
+      'delonghi-magnifica-s-triangle-rouge-clignote',
+      'delonghi-magnifica-s-cafe-trop-clair-amer',
+      'delonghi-voyant-detartrage-ne-seteint-pas',
+      'machine-delonghi-ne-coule-plus',
+      'dolce-gusto-ne-coule-plus-clignote-rouge',
+      'meilleur-detartrant-machine-a-cafe',
+    ],
+  },
+  {
+    slug: 'quelle-capsule-quelle-machine',
+    icon: 'box',
+    title: 'Quelle capsule pour quelle machine ?',
+    seoTitle: 'Quelle capsule pour ma machine à café ? Le guide',
+    description:
+      'Krups, Nespresso Original ou Vertuo, Dolce Gusto, dosette souple ou ESE : comment savoir quelles capsules ou dosettes acheter pour ta machine.',
+    intro: [
+      "Les capsules ne sont pas interchangeables d'un système à l'autre. Une même marque de machine, comme Krups, peut fabriquer des modèles Nespresso Original, Nespresso Vertuo ou Dolce Gusto, chacun avec ses propres capsules.",
+      "Ce guide réunit nos fiches pour identifier ton système, comprendre les différences de format et choisir entre capsules, dosettes et café en grains.",
+    ],
+    essentials: {
+      title: 'Pour savoir quelles capsules acheter',
+      items: [
+        'Lire la référence sur l’étiquette sous la machine ou sous l’égouttoir.',
+        'Repérer le système (Nespresso Original, Vertuo, Dolce Gusto, dosette souple, ESE) avant de regarder les marques de café.',
+        'Aucune machine ne prend toutes les capsules : les modèles multi-capsules passent par des adaptateurs.',
+      ],
+    },
+    articles: [
+      'quelles-capsules-machine-krups',
+      'machine-cafe-toutes-les-capsules',
+      'nespresso-vertuo-capsule-non-reconnue',
+      'cafetiere-dosette-souple-ese',
+      'machine-capsules-vs-machine-grains',
     ],
   },
 ];

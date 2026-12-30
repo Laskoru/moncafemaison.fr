@@ -28,6 +28,15 @@ draft: false
 
 Latte ou latte macchiato, la différence tient à l'ordre et au mélange. Dans un **café latte**, on ajoute du lait chaud à l'espresso pour obtenir une boisson homogène. Dans un **latte macchiato**, c'est l'inverse : le lait chaud d'abord, la mousse par-dessus, et l'espresso versé en dernier, qui forme une couche bien visible dans un grand verre. Le cappuccino et le flat white jouent, eux, sur l'épaisseur de la mousse et la quantité de lait.
 
+**En une phrase par boisson :**
+
+- **Café latte** : un espresso allongé de lait chaud, avec une mousse douce, le tout mélangé en grand format.
+- **Latte macchiato** : du lait chaud, une couche de mousse ferme, puis l'espresso versé en dernier, en trois couches dans un grand verre.
+- **Cappuccino** : un tiers d'espresso, un tiers de lait, un tiers de mousse aérienne, dans une tasse bol.
+- **Flat white** : un double espresso et 120 à 150 ml de lait en micro-mousse fine, dans une petite tasse.
+
+Le [tableau récapitulatif](#le-tableau-récapitulatif) plus bas compare les quatre d'un coup d'œil.
+
 ## Latte ou latte macchiato : l'ordre fait la boisson
 
 Siemens décrit le latte macchiato comme trois couches distinctes en proportions égales : **1/3 de lait chaud, 1/3 de mousse de lait, 1/3 d'expresso**. On commence par verser le lait chaud dans le verre pour former la base, puis la mousse, et on verse l'espresso lentement au centre. Il se glisse entre les deux et marque la boisson d'une bande brune. C'est d'ailleurs le sens de « macchiato » : du lait « taché » de café.
