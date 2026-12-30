@@ -75,3 +75,6 @@ Pour les dosettes et les capsules, la logique est identique : le procédé figur
 ## Préparer un bon décaféiné
 
 Un décaféiné se prépare exactement comme un café classique : même mouture, même dosage, même eau. Comme ses arômes sont un peu plus fragiles, la fraîcheur compte encore davantage : achète-le en grains et mouds-le au dernier moment si tu peux. Notre [calculateur de dosage](/calculateur-dosage-cafe/) donne les grammes par méthode, et nos guides pour [réussir un espresso](/articles/reussir-espresso-maison/) ou un [café filtre au V60](/articles/reussir-cafe-filtre-v60/) s'appliquent tels quels. Et si tu hésites sur l'outil pour moudre, notre comparatif des [moulins à meules ou à lames](/articles/moulin-cafe-meules-ou-lames/) explique pourquoi la régularité de la mouture se sent en tasse.
+
+
+Pour situer ce reste de caféine dans une journée, la [dose de caféine à ne pas dépasser par jour](/articles/dose-cafeine-par-jour/) donne les repères de l'EFSA selon le profil.

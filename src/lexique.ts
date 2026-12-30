@@ -395,6 +395,14 @@ export const lexique: LexiqueEntry[] = [
     related: ["cafetiere-italienne-moka", "reussir-cafetiere-italienne-moka"],
   },
   {
+    term: "Dosette souple / dosette ESE",
+    question: "Quelle différence entre une dosette souple et une dosette ESE ?",
+    answer:
+      "La dosette souple est une galette de café moulu dans du papier filtre, au format des machines Senseo, qui donnent un café filtre sous faible pression. La dosette ESE est une galette compacte de 44 mm contenant 7 g de café, faite pour les machines expresso compatibles. Les deux formats ne sont pas interchangeables.",
+    group: "Méthodes douces",
+    related: ["cafetiere-dosette-souple-ese", "senseo-qui-clignote-voyants"],
+  },
+  {
     term: "Cafetière à piston (French press)",
     question: "Comment fonctionne une cafetière à piston ?",
     answer:

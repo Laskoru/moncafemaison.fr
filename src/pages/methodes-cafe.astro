@@ -16,6 +16,7 @@ interface Method {
   difficulte: number; // 1-5
   budget: string;
   temps: string;
+  mouture: string;
   ideal: string;
   desc: string;
   links: { label: string; href: string }[];
@@ -24,7 +25,7 @@ interface Method {
 const methods: Method[] = [
   {
     slug: 'espresso', name: 'Espresso', icon: 'espresso-machine',
-    tasse: 'Court, intense, crema', corps: 5, difficulte: 4, budget: '€€€–€€€€', temps: '≈ 1 min',
+    tasse: 'Court, intense, crema', corps: 5, difficulte: 4, budget: '€€€–€€€€', temps: '≈ 1 min', mouture: 'Fine',
     ideal: "tu aimes l'intensité, le latte et le cappuccino",
     desc: "La méthode reine : de l'eau chaude sous pression traverse une mouture fine et tassée. Résultat concentré, corsé, surmonté d'une crema. Demande une machine, un bon moulin et un peu de pratique (mouture, tassage).",
     links: [
@@ -34,28 +35,28 @@ const methods: Method[] = [
   },
   {
     slug: 'grain', name: 'Machine à grain', icon: 'bean',
-    tasse: 'Espresso & café long automatiques', corps: 4, difficulte: 1, budget: '€€€–€€€€', temps: '≈ 40 s',
+    tasse: 'Espresso & café long automatiques', corps: 4, difficulte: 1, budget: '€€€–€€€€', temps: '≈ 40 s', mouture: 'Réglée par la machine',
     ideal: 'tu veux le café fraîchement moulu, sans effort',
     desc: "La machine moud le grain juste avant l'extraction, à la demande. Café frais et régulier d'un bouton, souvent avec mousse de lait. Investissement de départ, mais coût à la tasse très bas.",
     links: [{ label: 'Comparatif machines à grain', href: '/articles/meilleure-cafetiere-grains/' }],
   },
   {
     slug: 'moka', name: 'Cafetière italienne (moka)', icon: 'moka',
-    tasse: 'Corsé, « espresso-like »', corps: 4, difficulte: 2, budget: '€', temps: '≈ 5 min',
+    tasse: 'Corsé, « espresso-like »', corps: 4, difficulte: 2, budget: '€', temps: '≈ 5 min', mouture: 'Fine à moyenne',
     ideal: 'tu veux un café corsé, pour pas cher, sur le feu',
     desc: "Le classique inventé par Bialetti en 1933 : la vapeur pousse l'eau à travers la mouture. Café puissant sans machine coûteuse. Increvable, mais demande le bon réglage de feu et de mouture.",
     links: [{ label: 'Bien choisir sa cafetière italienne', href: '/articles/cafetiere-italienne-moka/' }],
   },
   {
     slug: 'piston', name: 'Piston (French press)', icon: 'press',
-    tasse: 'Rond, corsé, huileux', corps: 4, difficulte: 1, budget: '€', temps: '≈ 4-5 min',
+    tasse: 'Rond, corsé, huileux', corps: 4, difficulte: 1, budget: '€', temps: '≈ 4-5 min', mouture: 'Grossière',
     ideal: 'tu cherches la simplicité et une grande tasse',
     desc: "Infusion libre : la mouture trempe dans l'eau chaude, puis un piston à filtre métallique sépare le marc. Sans filtre papier, les huiles restent : tasse ronde et corsée. Simple, sans électricité.",
     links: [{ label: 'Comparatif cafetières à piston', href: '/articles/meilleure-cafetiere-piston-french-press/' }],
   },
   {
     slug: 'filtre', name: 'Filtre / V60 (pour-over)', icon: 'dripper',
-    tasse: 'Clair, aromatique, net', corps: 2, difficulte: 3, budget: '€–€€', temps: '≈ 3-4 min',
+    tasse: 'Clair, aromatique, net', corps: 2, difficulte: 3, budget: '€–€€', temps: '≈ 3-4 min', mouture: 'Moyenne',
     ideal: "tu veux révéler les arômes d'un café de spécialité",
     desc: "L'eau s'écoule à travers un filtre papier : tasse propre et parfumée, qui met en valeur les cafés de spécialité. En cafetière filtre c'est automatique et facile ; en V60 manuel, c'est plus technique (versement, mouture).",
     links: [
@@ -65,14 +66,14 @@ const methods: Method[] = [
   },
   {
     slug: 'dosette', name: 'Dosette / capsule', icon: 'box',
-    tasse: 'Régulier, pratique', corps: 3, difficulte: 1, budget: '€ (machine)', temps: '≈ 30 s',
+    tasse: 'Régulier, pratique', corps: 3, difficulte: 1, budget: '€ (machine)', temps: '≈ 30 s', mouture: 'Déjà moulue',
     ideal: 'tu veux zéro effort et zéro entretien de mouture',
     desc: "Une dose pré-emballée, un bouton : rapide, régulier, aucune mouture à gérer. Le revers : le coût à la tasse est le plus élevé, et le choix de cafés plus limité.",
     links: [{ label: 'Cafetières à dosette souple (ESE)', href: '/articles/cafetiere-dosette-souple-ese/' }],
   },
   {
     slug: 'coldbrew', name: 'Cold brew', icon: 'snowflake',
-    tasse: 'Doux, peu acide, froid', corps: 3, difficulte: 1, budget: '€', temps: '12-24 h',
+    tasse: 'Doux, peu acide, froid', corps: 3, difficulte: 1, budget: '€', temps: '12-24 h', mouture: 'Grossière',
     ideal: "tu aimes le café froid, doux et désaltérant l'été",
     desc: "Extraction à froid : la mouture infuse 12 à 24 h au réfrigérateur. Résultat naturellement doux et peu acide, à servir sur glace. Aucun matériel spécifique, juste de la patience.",
     links: [{ label: 'Réussir son cold brew maison', href: '/articles/reussir-cold-brew-maison/' }],
@@ -112,7 +113,7 @@ const jsonLd = [
       <table class="table table--stack">
         <thead>
           <tr>
-            <th scope="col">Méthode</th><th scope="col">Résultat en tasse</th><th scope="col">Corps</th><th scope="col">Facilité</th><th scope="col">Budget</th><th scope="col">Temps</th>
+            <th scope="col">Méthode</th><th scope="col">Résultat en tasse</th><th scope="col">Corps</th><th scope="col">Facilité</th><th scope="col">Mouture</th><th scope="col">Budget</th><th scope="col">Temps</th>
           </tr>
         </thead>
         <tbody>
@@ -122,6 +123,7 @@ const jsonLd = [
               <td data-label="Résultat en tasse">{m.tasse}</td>
               <td data-label="Corps"><span class="dots" role="img" aria-label={`Corps ${m.corps} sur 5`}>{[1, 2, 3, 4, 5].map((n) => <i class:list={{ 'is-on': n <= m.corps }}></i>)}</span></td>
               <td data-label="Facilité"><span class="dots" role="img" aria-label={`Facilité ${6 - m.difficulte} sur 5`}>{[1, 2, 3, 4, 5].map((n) => <i class:list={{ 'is-on': n <= 6 - m.difficulte }}></i>)}</span></td>
+              <td data-label="Mouture">{m.mouture}</td>
               <td data-label="Budget">{m.budget}</td>
               <td data-label="Temps">{m.temps}</td>
             </tr>

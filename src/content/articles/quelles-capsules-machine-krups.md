@@ -1,6 +1,7 @@
 ---
 title: "Quelles capsules pour une machine à café Krups ?"
-description: "Quelles capsules pour machine à café Krups : Nespresso Original, Vertuo ou Dolce Gusto selon le modèle. Comment identifier ton système avec la référence."
+seoTitle: "Capsules Krups : Nespresso, Vertuo ou Dolce Gusto ?"
+description: "Ta Krups prend des capsules Nespresso Original, Vertuo ou Dolce Gusto selon le modèle. La référence sous la machine dit lesquelles acheter."
 pubDate: 2026-10-15
 updatedDate: 2026-12-28
 author: "Hugo B."

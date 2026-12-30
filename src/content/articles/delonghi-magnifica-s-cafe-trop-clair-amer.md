@@ -1,5 +1,6 @@
 ---
 title: "Café trop clair DeLonghi Magnifica S : le bon réglage"
+seoTitle: "DeLonghi Magnifica S : café trop clair ou pas assez fort"
 description: "Café trop clair sur une DeLonghi Magnifica S : diagnostic pas à pas de la mouture, la dose, le groupe café et le détartrage pour un espresso réussi."
 pubDate: 2026-09-28
 updatedDate: 2026-10-27
@@ -32,7 +33,7 @@ draft: false
 
 Un café trop clair sur une DeLonghi Magnifica S vient presque toujours d'une mouture trop grossière, d'une dose de café insuffisante ou d'une intensité réglée trop bas. À l'inverse, un café trop amer signale généralement l'excès inverse : mouture trop fine, dose trop généreuse ou groupe café encrassé. Les sections suivantes reprennent ces réglages un par un, molette par molette, pour trouver la cause exacte.
 
-## Café trop clair sur une DeLonghi Magnifica S
+## Pourquoi ma DeLonghi Magnifica S fait un café trop clair ou pas assez fort
 
 Trois réglages expliquent la grande majorité des cafés trop clairs. D'abord la **mouture** : si elle est trop grossière, l'eau traverse la poudre trop vite et n'extrait pas assez d'arômes, le café ressort pâle et aqueux. Ensuite la **quantité d'eau** : De'Longhi précise qu'un espresso standard correspond à environ 30 à 40 ml de liquide, un volume souvent dépassé sans qu'on s'en rende compte si la tasse choisie est grande. Enfin l'**intensité du café**, réglable dans le menu de la machine, qui contrôle la quantité de mouture utilisée par tasse : une intensité basse donne mécaniquement un café plus léger.
 
@@ -50,7 +51,7 @@ Cette alerte (un voyant qui clignote sur la Magnifica S, un message en toutes le
 
 Si l'alerte persiste, De'Longhi conseille de tourner la manette vapeur sur la position I et de faire couler un peu d'eau par la buse : quand le filtre adoucisseur est installé, une bulle d'air peut s'être logée dans le circuit et bloquer l'écoulement. Le mode d'emploi demande aussi de contrôler environ une fois par mois que l'entonnoir du café prémoulu n'est pas bouché.
 
-## Régler la mouture, étape par étape
+## Réglage de la DeLonghi Magnifica S : mouture puis intensité
 
 1. Assure-toi que la trémie contient des grains et lance une distribution de café.
 2. Pendant que le **broyeur tourne**, tourne la molette d'**un seul cran**, jamais plus à la fois.

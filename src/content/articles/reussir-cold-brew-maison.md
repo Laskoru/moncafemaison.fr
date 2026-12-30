@@ -102,3 +102,4 @@ Aucun équipement n'est indispensable : un bocal et une passoire doublée d'un f
 - [Calculateur de dosage café](/calculateur-dosage-cafe/)
 - [Bien choisir son moulin](/articles/meilleur-moulin-cafe-electrique/)
 - [Le lexique du café](/lexique/)
+- [Combien de caféine par jour, au maximum ?](/articles/dose-cafeine-par-jour/)

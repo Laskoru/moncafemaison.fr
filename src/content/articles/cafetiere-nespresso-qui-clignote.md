@@ -1,6 +1,7 @@
 ---
 title: "Cafetière Nespresso qui clignote : les voyants expliqués"
-description: "Pourquoi une cafetière Nespresso clignote : voyant détartrage, réservoir vide ou bac plein. Les causes selon le modèle et la solution à chaque fois."
+seoTitle: "Nespresso qui clignote : détartrage, réservoir ou bac plein"
+description: "Ta Nespresso clignote : alerte détartrage, réservoir vide ou bac à capsules plein. Les voyants selon le modèle, de la U à la Vertuo Next, et la solution."
 pubDate: 2026-10-12
 updatedDate: 2026-10-27
 author: "Hugo B."

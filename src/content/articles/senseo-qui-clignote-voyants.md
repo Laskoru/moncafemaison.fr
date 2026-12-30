@@ -1,6 +1,7 @@
 ---
 title: "Senseo qui clignote : pourquoi les deux boutons clignotent"
-description: "Senseo : pourquoi les deux boutons clignotent, voyant rapide, lent ou CALC allumé. Ce que signale chaque voyant selon Philips et comment le faire cesser."
+seoTitle: "Senseo qui clignote : ce que disent les deux boutons"
+description: "Les deux boutons de ta Senseo clignotent vite, lentement, ou le voyant CALC s'allume ? Ce que signale chaque voyant selon Philips et comment l'arrêter."
 pubDate: 2026-10-15
 updatedDate: 2026-10-27
 author: "Hugo B."

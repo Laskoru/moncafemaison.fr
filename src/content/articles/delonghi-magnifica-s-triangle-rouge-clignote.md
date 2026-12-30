@@ -1,6 +1,6 @@
 ---
 title: "DeLonghi Magnifica S triangle rouge qui clignote : que faire"
-description: "DeLonghi Magnifica S triangle rouge qui clignote : ce que signale chaque icône associée (réservoir, bac à marc, infuseur) et le geste qui l'arrête."
+description: "Triangle rouge sur ta DeLonghi Magnifica S : réservoir vide, bac à marc plein ou infuseur mal placé. L'icône voisine dit lequel, et le geste qui l'arrête."
 pubDate: 2026-12-07
 updatedDate: 2026-12-07
 author: "Hugo B."

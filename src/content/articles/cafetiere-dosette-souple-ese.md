@@ -1,5 +1,5 @@
 ---
-title: "Cafetière à dosettes souples (ESE) : laquelle choisir ?"
+title: "Machine à café à dosette souple (ESE) : laquelle choisir ?"
 seoTitle: "Machine à café à dosette souple : laquelle choisir ?"
 description: "Machine à café à dosette souple ou ESE : quelle différence de café, de pression et de format, et laquelle choisir pour un café simple au quotidien."
 pubDate: 2026-08-23

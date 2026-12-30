@@ -109,6 +109,34 @@ const tools = [
     </section>
   )}
 
+  <section class="wide section home-intro" aria-labelledby="intro-title">
+    <div class="home-intro__text">
+      <h2 id="intro-title">Mon Café Maison, c'est quoi ?</h2>
+      <p>
+        Un site pour faire un bon café chez soi sans se perdre dans le matériel. On part de la méthode
+        (espresso, moka, piston, filtre, dosette, cold brew), puis on regarde le matériel qui va avec, le réglage
+        et l'entretien. Une bonne part des visites vient aussi de machines qui clignotent, coulent mal ou font un
+        café trop clair : chaque panne courante a sa fiche, voyant par voyant.
+      </p>
+      <p>
+        Rien n'est inventé ici. Les fiches croisent les notices et les pages d'aide des fabricants (Nespresso,
+        Philips Senseo, De'Longhi, Krups) avec des sources reconnues, citées en bas de chaque article. Les liens
+        vers Amazon sont affiliés et ne changent pas le prix ; les recettes et les techniques n'en ont pas.
+      </p>
+    </div>
+    <div class="home-intro__top">
+      <h3>Les questions les plus posées</h3>
+      <ul>
+        <li><a href="/articles/quelles-capsules-machine-krups/">Quelles capsules pour une machine Krups ?</a></li>
+        <li><a href="/articles/cafetiere-nespresso-qui-clignote/">Nespresso qui clignote : les voyants expliqués</a></li>
+        <li><a href="/articles/senseo-qui-clignote-voyants/">Senseo : pourquoi les deux boutons clignotent</a></li>
+        <li><a href="/articles/delonghi-magnifica-s-cafe-trop-clair-amer/">DeLonghi Magnifica S : café trop clair</a></li>
+        <li><a href="/articles/cafetiere-dosette-souple-ese/">Quelle machine à dosette souple choisir ?</a></li>
+        <li><a href="/lexique/">Le lexique du café : crema, mouture, extraction</a></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="wide section" aria-labelledby="start-title">
     <div class="section-head">
       <h2 id="start-title">Par où commencer</h2>
@@ -153,6 +181,15 @@ const tools = [
 </BaseLayout>
 
 <style>
+  /* ---- Présentation du site + pages les plus consultées ---- */
+  .home-intro { display: grid; gap: 1.5rem 2.5rem; }
+  .home-intro h2 { font-size: 1.55rem; margin: 0 0 0.75rem; }
+  .home-intro p { max-width: 65ch; }
+  .home-intro__top h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+  .home-intro__top ul { list-style: none; margin: 0; padding: 0; }
+  .home-intro__top li { border-top: 1px solid var(--color-border); }
+  .home-intro__top a { display: flex; align-items: center; min-height: 44px; padding: 0.4rem 0; }
+  @media (min-width: 860px) { .home-intro { grid-template-columns: 3fr 2fr; } }
   /* ---- La « une » : couverture du comparatif du moment + décision en une ligne ---- */
   .une { padding: 2rem 0 2.5rem; }
   .une__grid {
