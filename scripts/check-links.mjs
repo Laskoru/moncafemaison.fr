@@ -43,6 +43,7 @@ for (const file of htmlFiles) {
   for (const raw of urls) {
     const url = raw.replace(/&amp;/g, '&');
     if (!url.startsWith('/') || url.startsWith('//')) continue;
+    if (url.startsWith('/_vercel/')) continue; // servi par Vercel en ligne, absent de dist/
     checked++;
     if (!exists(url)) broken.push(`${path.relative(DIST, file)} → ${url}`);
   }
