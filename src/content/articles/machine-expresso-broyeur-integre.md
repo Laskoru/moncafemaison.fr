@@ -39,6 +39,17 @@ faq:
     answer: "Il y a deux circuits à surveiller : le groupe expresso (rinçage, détartrage) et le broyeur (nettoyage régulier des résidus de café gras qui s'accumulent dans la trémie et les meules). Ce n'est pas compliqué, mais c'est un entretien double par rapport à une machine à porte-filtre seule."
 ---
 
+Une machine expresso à broyeur intégré réunit un broyeur à meules réglable et un vrai porte-filtre dans un seul appareil : tu gardes la main sur la mouture, le dosage et le tassage, sans moulin séparé sur le plan de travail. Elle vaut le coup si tu veux apprendre l'espresso et que tu n'as pas déjà un bon moulin. Si tu veux un café en un geste, sans réglage, une machine automatique à grains te conviendra mieux.
+
+| | Porte-filtre + moulin séparé | Broyeur intégré | Machine automatique à grains |
+|---|---|---|---|
+| Contrôle sur l'extraction | Total | Mouture, dose, tassage | Faible |
+| Appareils sur le plan de travail | Deux | Un | Un |
+| Régularité de la mouture | La meilleure à budget égal | Correcte, selon le broyeur | Gérée par la machine |
+| Apprentissage | Réel | Réel | Aucun |
+| Entretien | Machine + moulin | Groupe + broyeur, dans le même boîtier | Programmes guidés |
+| Pour qui | Amateur exigeant, déjà équipé d'un moulin | Débutant motivé qui part de zéro | Qui veut la simplicité |
+
 ## Pourquoi opter pour une machine expresso avec broyeur intégré
 
 Entre la machine à porte-filtre qui exige un moulin séparé et la machine à grains automatique qui fait tout à ta place sans que tu puisses intervenir, il existe une troisième voie : la machine expresso à broyeur intégré. Elle combine un broyeur à meules réglable et un vrai porte-filtre, dans un seul appareil. Tu gardes la main sur la mouture, le dosage et le tassage, comme sur une machine [expresso classique](/articles/meilleure-machine-expresso/), mais sans avoir à gérer un moulin à côté.

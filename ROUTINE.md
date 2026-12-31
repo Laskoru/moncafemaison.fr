@@ -10,7 +10,7 @@ Si un article de `src/content/articles/` porte déjà `pubDate` = la date du jou
 
 Frontmatter complet, sur le modèle des articles publiés :
 
-- `title` de 60 caractères MAXIMUM (accrocheur mais court). Si tu gardes malgré tout un title plus long, ajoute OBLIGATOIREMENT le champ `seoTitle` (60 caractères max, mot-clé principal en premier, sans nom de site) : il remplace le title dans la balise `<title>` et l'`og:title`, le H1 garde le title complet. Pas d'année dans le title.
+- `title` de 60 caractères MAXIMUM (accrocheur mais court). Si tu gardes malgré tout un title plus long, ajoute OBLIGATOIREMENT le champ `seoTitle` (60 caractères max, mot-clé principal en premier, sans nom de site) : il remplace le title dans la balise `<title>` et l'`og:title`, le H1 garde le title complet. Pas d'année dans le title. Quand la requête est une question (« combien », « faut-il », « peut-on », « à quel âge »…), le title ou le `seoTitle` donne la réponse ou son repère principal, pas seulement la question : « Biberon peut rester combien de temps ? 1 h ou 30 min », « Chaussure de randonnée : prendre une demi-pointure au-dessus ».
 - `description` de 120 à 155 caractères.
 - `pubDate` via `date +%F`, `updatedDate` idem.
 - `author` "Hugo B.".

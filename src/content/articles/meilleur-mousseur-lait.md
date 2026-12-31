@@ -40,6 +40,17 @@ faq:
     answer: "Difficilement : le latte art demande une mousse très fine (microfoam) obtenue à la buse vapeur d'une machine espresso. Un mousseur automatique donne une belle mousse pour cappuccino et latte « maison », mais pas la texture idéale pour dessiner. Pour le latte art, il faut un pichet et une buse vapeur : voir notre guide pour [bien choisir un pichet à lait pour latte art](/articles/pichet-lait-latte-art/)."
 ---
 
+Quel mousseur à lait choisir ? Pour un cappuccino ou un latte tous les jours, un pichet chauffant tout-en-un : tu verses le lait froid, il chauffe et mousse seul, à chaud comme à froid. Pour un usage occasionnel, un fouet portable suffit, sur un lait déjà tiède. Dans les deux cas, le lait entier ou « barista » donne la mousse la plus tenue.
+
+| | Pichet chauffant | Fouet portable | Buse vapeur de la machine |
+|---|---|---|---|
+| Chauffe le lait | Oui | Non, lait déjà chaud | Oui |
+| Mousse froide | Oui, sur la plupart des modèles | Oui | Non |
+| Texture | Mousse aérée, régulière | Mousse correcte, plus légère | Micro-mousse fine, pour le latte art |
+| Apprentissage | Aucun | Un peu de geste | Réel, avec de la pratique |
+| Entretien | Rinçage de la cuve, base jamais mouillée | Rinçage de la tige | Purge et essuyage après chaque usage |
+| Pour qui | Usage quotidien | Usage occasionnel, petit budget | Amateur qui veut progresser |
+
 ## Pourquoi un mousseur change tes boissons
 
 Si tu aimes les cappuccinos, lattes et autres boissons lactées, le mousseur à lait est l'accessoire qui fait passer ton café « noir » à un vrai bar à la maison. Il transforme un simple lait en mousse onctueuse qui adoucit l'amertume du café et rend la boisson plus gourmande, le tout en quelques secondes.

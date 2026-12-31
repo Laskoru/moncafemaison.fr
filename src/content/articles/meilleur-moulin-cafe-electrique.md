@@ -41,6 +41,15 @@ faq:
     answer: "Oui, c'est essentiel : l'espresso demande une mouture fine, la cafetière filtre une mouture moyenne, et la French press une mouture grossière. Un bon moulin doit couvrir cette plage, d'où l'intérêt des modèles offrant de nombreux crans de réglage."
 ---
 
+Quel moulin à café électrique choisir ? Un moulin à meules, coniques de préférence pour un premier achat : il donne une mouture régulière et réglable, ce qu'un moulin à lames ne sait pas faire. Pour le filtre et la French press, vise une large plage de réglages ; pour l'espresso, un modèle réputé régulier en mouture fine.
+
+| | Moulin à lames | Meules coniques | Meules plates |
+|---|---|---|---|
+| Régularité | Faible, mouture inégale | Bonne sur toute la plage | Très bonne |
+| Réglage de la finesse | Au temps de broyage | Par crans | Par crans |
+| Bruit et chauffe | Bruyant | Tourne lentement, chauffe peu | Tourne plus vite |
+| Pour quoi | Dépannage | Usage polyvalent, premier moulin | Filtre exigeant |
+
 ## Pourquoi le moulin compte souvent plus que la machine
 
 On sous-estime souvent le rôle du moulin. Pourtant, entre deux cafés préparés avec la même machine et les mêmes grains, c'est la mouture qui fait la plus grande différence de goût. Un café moulu à l'avance perd sa fraîcheur plus vite que le grain entier ; moudre juste avant l'extraction, c'est capturer le meilleur du grain au moment où il compte.
