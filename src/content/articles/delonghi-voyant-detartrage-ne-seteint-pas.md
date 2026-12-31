@@ -35,7 +35,7 @@ Ces deux mécanismes expliquent une confusion fréquente : tu détartres bien la
 
 1. **Relance un cycle de détartrage complet**, à l'eau uniquement cette fois, en suivant chaque étape affichée sans en sauter aucune.
 2. **Remplis le réservoir jusqu'au niveau MAX** pour les deux derniers rinçages du cycle. C'est précisément ce remplissage complet qui permet à la machine d'effacer l'alerte à l'écran, selon De'Longhi.
-3. **Vérifie le réglage de dureté de l'eau** sur la machine, et ajuste-le pour qu'il corresponde à l'eau que tu utilises réellement chez toi.
+3. **Vérifie le réglage de dureté de l'eau** sur la machine, et ajuste-le pour qu'il corresponde à l'eau que tu utilises réellement chez toi. Pour connaître la dureté de l'eau de ta commune, utilise notre [outil dureté de l'eau](/durete-eau-cafe/).
 
 Si tu as utilisé un détartrant inadapté ou périmé lors du cycle précédent, De'Longhi prévient que cela peut aussi causer des dysfonctionnements qui ne seraient pas couverts par la garantie fabricant : repars avec un détartrant conçu pour les machines à café, en respectant le dosage indiqué sur l'emballage.
 

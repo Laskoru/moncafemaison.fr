@@ -33,6 +33,15 @@ Les pages qui tiennent après la mise à jour Google de novembre sont les pannes
 - [ ] Café filtre : combien de cuillères par tasse ; requête « café filtre dose » ; catégorie : preparer (conseil)
 - [ ] Joint de groupe infuseur De'Longhi : quand et comment le changer ; requête « joint groupe infuseur delonghi » ; catégorie : accessoires
 
+## Audit SEO : détartrage par marque et lait (31/12/2026)
+
+Questions relevées dans les suggestions Google, absentes du site et de cette liste.
+
+- [ ] Détartrer une Tassimo Bosch, avec ou sans disque de détartrage : le programme selon le modèle, ancien modèle sans disque, voyant qui reste allumé ; requêtes « détartrage tassimo », « détartrage tassimo bosch sans disque », « détartrage tassimo bosch ancien modèle » ; lier meilleur-detartrant-machine-a-cafe et /durete-eau-cafe/ ; slug : detartrage-tassimo-bosch ; catégorie : machines (notices Bosch)
+- [ ] Détartrer une Dolce Gusto Krups, même sans bouton dédié : programme automatique ou manuel selon le modèle ; requêtes « détartrage dolce gusto krups sans bouton », « détartrage dolce gusto automatique » ; lier dolce-gusto-ne-coule-plus-clignote-rouge et /durete-eau-cafe/ ; slug : detartrage-dolce-gusto-krups ; catégorie : machines (notices Krups et Nescafé Dolce Gusto)
+- [ ] Faire une mousse de lait sans mousseur : bocal secoué, fouet, piston de French press, et les limites de chaque méthode ; requêtes « mousse de lait sans mousseur », « faire mousse de lait sans mousseur » ; lier meilleur-mousseur-lait ; slug : mousse-de-lait-sans-mousseur ; catégorie : preparer (sans produit)
+- [ ] Quel lait végétal mousse le mieux pour un cappuccino : avoine, soja, amande, versions barista, température ; requêtes « lait végétal qui mousse le mieux », « faire mousser lait avoine », « faire mousser lait d'amande » ; lier meilleur-mousseur-lait ; slug : lait-vegetal-qui-mousse-le-mieux ; catégorie : preparer (sans produit)
+
 ## Requêtes Google peu couvertes (21/10)
 
 
@@ -64,29 +73,49 @@ Requêtes réelles tirées des suggestions Google, avec peu de pages qui y répo
 
 - [x] Boîte à café hermétique : garder les grains frais plus longtemps ; catégorie : accessoires
 - [x] Pichet à lait (pitcher) pour latte art ; catégorie : accessoires
-- [-] Tasses et verres à café : le bon format selon la boisson ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Kit de nettoyage machine espresso : pastilles, brosses, chiffons ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Adoucisseur / filtre à eau pour cafetière : l'eau, clé du goût ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Thermomètre / accessoires latte art pour débuter ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Tasses et verres à café : le bon format selon la boisson ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Kit de nettoyage machine espresso : pastilles, brosses, chiffons ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Adoucisseur / filtre à eau pour cafetière : l'eau, clé du goût ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Thermomètre / accessoires latte art pour débuter ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## Ajouts (réserve)
 
-- [-] Cafetière cold brew : le café infusé à froid ; catégorie : machines <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Cafetière turque (ibrik) : le café à l'orientale ; catégorie : machines <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Machine à café encastrable : pour cuisine équipée ; catégorie : machines <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Cafetière à capsules rechargeables : réduire les déchets ; catégorie : machines <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Percolateur à café pour recevoir (grandes quantités) ; catégorie : machines <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Moulin à café pour French press : la mouture grossière idéale ; catégorie : moulins <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Moulin à café silencieux : moudre sans réveiller la maison ; catégorie : moulins <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Entretenir et nettoyer son moulin à café ; catégorie : moulins <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Bouilloire électrique à température réglable ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Mug isotherme à café : garder son café chaud ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Distributeur de mouture (WDT) pour espresso ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Tapis de tassage (tamping mat) pour espresso ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Filtre à eau / carafe filtrante pour le café ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Conservation des grains : boîte hermétique sous vide ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Kit latte art pour débuter ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
-- [-] Tasses et mugs à espresso : quel format choisir ; catégorie : accessoires <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Cafetière cold brew : le café infusé à froid ; catégorie : machines
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Cafetière turque (ibrik) : le café à l'orientale ; catégorie : machines
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Machine à café encastrable : pour cuisine équipée ; catégorie : machines
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Cafetière à capsules rechargeables : réduire les déchets ; catégorie : machines
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Percolateur à café pour recevoir (grandes quantités) ; catégorie : machines
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Moulin à café pour French press : la mouture grossière idéale ; catégorie : moulins
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Moulin à café silencieux : moudre sans réveiller la maison ; catégorie : moulins
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Entretenir et nettoyer son moulin à café ; catégorie : moulins
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Bouilloire électrique à température réglable ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Mug isotherme à café : garder son café chaud ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Distributeur de mouture (WDT) pour espresso ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Tapis de tassage (tamping mat) pour espresso ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Filtre à eau / carafe filtrante pour le café ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Conservation des grains : boîte hermétique sous vide ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Kit latte art pour débuter ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
+- [-] Tasses et mugs à espresso : quel format choisir ; catégorie : accessoires
+ <!-- gelé 01/12 : guide d’achat générique, priorité au dépannage -->
 
 ## 🔎 Longue traîne (audit SEO du 22/09/2026)
 
