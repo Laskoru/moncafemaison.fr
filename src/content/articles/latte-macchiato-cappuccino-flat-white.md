@@ -26,7 +26,7 @@ faq:
 draft: false
 ---
 
-Latte ou latte macchiato, la différence tient à l'ordre et au mélange. Dans un **café latte**, on ajoute du lait chaud à l'espresso pour obtenir une boisson homogène. Dans un **latte macchiato**, c'est l'inverse : le lait chaud d'abord, la mousse par-dessus, et l'espresso versé en dernier, qui forme une couche bien visible dans un grand verre. Le cappuccino et le flat white jouent, eux, sur l'épaisseur de la mousse et la quantité de lait.
+Latte ou latte macchiato, la différence tient à l'ordre et au mélange. Dans un **café latte**, on ajoute du lait chaud à l'espresso pour obtenir une boisson homogène. Dans un latte macchiato, c'est l'inverse : le lait chaud d'abord, la mousse par-dessus, et l'espresso versé en dernier, qui forme une couche bien visible dans un grand verre. Le cappuccino et le flat white jouent, eux, sur l'épaisseur de la mousse et la quantité de lait.
 
 **En une phrase par boisson :**
 
@@ -64,7 +64,7 @@ Avec le latte macchiato, la première gorgée passe par la mousse et le lait cha
 
 ## Latte ou flat white : moins de lait, plus de café
 
-Le flat white est le plus serré de la famille. De'Longhi le décrit comme une boisson à base d'un **double espresso** (ou de 1 à 2 espressos selon le goût) et d'environ **120 à 150 ml de lait chaud**, servie dans une tasse en céramique plus petite qu'un verre à latte. Le lait est chauffé à la vapeur jusqu'à environ 55 à 60 °C et forme une **micro-mousse fine et discrète**, pas une couche épaisse.
+Le flat white est le plus serré de la famille. De'Longhi le décrit comme une boisson à base d'un **double espresso** (ou de 1 à 2 espressos selon le goût) et d'environ 120 à 150 ml de lait chaud, servie dans une tasse en céramique plus petite qu'un verre à latte. Le lait est chauffé à la vapeur jusqu'à environ 55 à 60 °C et forme une micro-mousse fine et discrète, pas une couche épaisse.
 
 Par rapport au café latte, le flat white contient moins de lait, ce qui laisse plus de place au goût de l'espresso. Par rapport au cappuccino, sa mousse est plus dense et plus lisse, moins aérienne. L'origine reste disputée entre l'Australie, Sydney dans les années 1980 selon certains, et la Nouvelle-Zélande.
 

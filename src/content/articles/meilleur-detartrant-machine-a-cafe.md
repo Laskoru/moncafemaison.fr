@@ -79,7 +79,7 @@ Utiliser une eau filtrée ou une carafe filtrante réduit sensiblement la format
 
 Cette logique de prévention rejoint celle déjà évoquée pour la [bouilloire à col de cygne](/articles/bouilloire-col-de-cygne/), où le bec fin est justement le premier endroit où le tartre perturbe la régularité du débit. Le principe reste le même sur toute machine à café : plus l'eau utilisée est douce, moins l'entretien demande de fréquence et d'efforts.
 
-## Les erreurs à éviter
+## Les gestes qui abîment la machine au détartrage
 
 **Doubler la dose pour « aller plus vite ».** Une concentration trop forte n'accélère pas vraiment la dissolution du calcaire, mais augmente le risque de résidu chimique perceptible dans les premières tasses si le rinçage qui suit n'est pas renforcé en conséquence.
 

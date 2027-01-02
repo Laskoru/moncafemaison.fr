@@ -26,17 +26,17 @@ faq:
 
 ## Pourquoi la question du prix se pose autant
 
-Un moulin à café change radicalement le résultat en tasse, mais son prix affiché ne dit pas tout sur sa qualité réelle. Sur le marché, on trouve aussi bien des moulins à lames à quelques euros que des moulins à meules premium à plusieurs centaines d'euros, avec un monde d'écart entre les deux. Pourtant, un moulin **pas cher peut tout à fait valoir le coup**, à condition de comprendre ce qui compte vraiment et de ne pas se laisser piéger par un prix bas qui cache une technologie dépassée.
+Un moulin à café change radicalement le résultat en tasse, mais son prix affiché ne dit pas tout sur sa qualité réelle. Sur le marché, on trouve aussi bien des moulins à lames à quelques euros que des moulins à meules premium à plusieurs centaines d'euros, avec un monde d'écart entre les deux. Pourtant, un moulin **pas cher peut tout à fait valoir le coup**, à condition de comprendre ce qui compte et de ne pas se laisser piéger par un prix bas qui cache une technologie dépassée.
 
 ## Le premier critère d'un moulin à café pas cher : meules ou lames
 
-C'est la première question à trancher, et elle pèse plus lourd que le prix lui-même. Un **moulin à lames** hache les grains au hasard, comme un petit mixeur : le résultat mélange poussière fine et gros morceaux, ce qui donne une extraction irrégulière et un café souvent amer ou fade selon les zones de la mouture. Un **moulin à meules**, même d'entrée de gamme, écrase les grains entre deux surfaces à un écartement réglable, ce qui produit une mouture bien plus homogène.
+C'est la première question à trancher, et elle pèse plus lourd que le prix lui-même. Un **moulin à lames** hache les grains au hasard, comme un petit mixeur : le résultat mélange poussière fine et gros morceaux, ce qui donne une extraction irrégulière et un café souvent amer ou fade selon les zones de la mouture. Un moulin à meules, même d'entrée de gamme, écrase les grains entre deux surfaces à un écartement réglable, ce qui produit une mouture bien plus homogène.
 
 Notre comparatif [moulin à meules ou à lames](/articles/moulin-cafe-meules-ou-lames/) détaille cette différence en profondeur, mais retiens l'essentiel : **à budget égal, un petit moulin à meules bat toujours un moulin à lames**, même si celui-ci affiche un moteur plus puissant ou un boîtier plus soigné. Ne transige jamais sur ce point, quel que soit ton budget.
 
 ## Ce qu'un moulin pas cher peut raisonnablement offrir
 
-Un moulin économique à meules bien choisi couvre très correctement le **café filtre** et la **cafetière à piston**, les usages les moins exigeants en précision de mouture. Tu dois pouvoir attendre :
+Un moulin économique à meules bien choisi couvre très correctement le **café filtre** et la cafetière à piston, les usages les moins exigeants en précision de mouture. Tu dois pouvoir attendre :
 
 - un nombre de crans de réglage suffisant (une dizaine au minimum) pour ajuster grossier, moyen et fin ;
 - une trémie et un réceptacle amovibles, faciles à vider et à nettoyer ;
@@ -60,9 +60,9 @@ En revanche, n'attends pas d'un modèle premier prix la même régularité de mo
 
 ## Comment faire le bon choix selon ton usage
 
-Si tu bois surtout du **café filtre** ou utilises une **cafetière à piston**, un moulin à meules économique suffit largement : c'est exactement le terrain où il performe le mieux, comme détaillé dans notre guide du [meilleur moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/).
+Si tu bois surtout du **café filtre** ou utilises une cafetière à piston, un moulin à meules économique suffit largement : c'est exactement le terrain où il performe le mieux, comme détaillé dans notre guide du [meilleur moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/).
 
-Si tu vises principalement l'**espresso**, mieux vaut orienter ton budget vers un modèle un cran au-dessus, capable de descendre assez fin et de rester régulier à ce niveau ; consulte notre guide dédié au [meilleur moulin pour espresso](/articles/meilleur-moulin-pour-espresso/) pour comprendre ce qui différencie vraiment les modèles à ce niveau d'exigence.
+Si tu vises principalement l'**espresso**, mieux vaut orienter ton budget vers un modèle un cran au-dessus, capable de descendre assez fin et de rester régulier à ce niveau ; consulte notre guide dédié au [meilleur moulin pour espresso](/articles/meilleur-moulin-pour-espresso/) pour comprendre ce qui différencie les modèles à ce niveau d'exigence.
 
 Si tu consommes peu de tasses par jour ou voyages souvent, un [moulin à café manuel](/articles/meilleur-moulin-cafe-manuel/) économique à meules peut aussi représenter un excellent rapport qualité-prix, avec en prime un encombrement minimal.
 

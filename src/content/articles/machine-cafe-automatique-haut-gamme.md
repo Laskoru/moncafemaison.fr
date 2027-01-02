@@ -35,7 +35,7 @@ faq:
   - question: "Faut-il se méfier des fonctions connectées (appli, Wi-Fi) ?"
     answer: "Ce ne sont pas des gadgets inutiles : elles permettent souvent de lancer une recette à distance, de suivre l'entretien ou de recevoir une alerte détartrage. Mais elles ne doivent jamais être le critère décisif : une machine excellente sans appli reste préférable à une machine médiocre avec appli."
   - question: "Ces machines demandent-elles plus d'entretien qu'un modèle simple ?"
-    answer: "L'entretien de base (rinçage, bac à marc, détartrage) est identique, souvent facilité par des rappels automatiques. La vraie différence vient du circuit à lait : une carafe automatique se démonte et se lave plus souvent qu'une simple buse vapeur, sous peine de résidus de lait qui altèrent le goût."
+    answer: "L'entretien de base (rinçage, bac à marc, détartrage) est identique, souvent facilité par des rappels automatiques. La différence vient du circuit à lait : une carafe automatique se démonte et se lave plus souvent qu'une simple buse vapeur, sous peine de résidus de lait qui altèrent le goût."
 ---
 
 ## Pourquoi une machine à café automatique haut de gamme va plus loin
@@ -44,23 +44,23 @@ Une machine à café automatique haut de gamme part du même principe qu'un mod�
 
 D'abord la régularité : un broyeur haut de gamme offre davantage de crans de réglage et une meilleure constance d'une tasse à l'autre, ce qui compte particulièrement si plusieurs personnes du foyer boivent des cafés différents dans la même journée. Ensuite la gestion du lait : là où l'entrée de gamme se limite souvent à une simple buse vapeur, le haut de gamme intègre une carafe à lait automatique capable de texturer une mousse constante, sans geste à apprendre. Enfin la personnalisation : profils utilisateurs multiples, dizaines de recettes préprogrammées, réglages fins de température et de longueur en tasse, parfois pilotables depuis une appli.
 
-Ce format s'adresse à un usage précis : un foyer qui consomme beaucoup de café, avec des goûts différents selon les personnes, et qui veut la qualité d'un café de spécialité sans jamais avoir à régler quoi que ce soit au quotidien. Ce n'est pas un choix par défaut. Si tu veux garder la main sur la mouture et le tassage pour progresser dans l'espresso « à la main », une [machine expresso avec broyeur intégré](/articles/machine-expresso-broyeur-integre/) et son vrai porte-filtre te conviendra bien mieux : elle coûte souvent moins cher et te laisse un contrôle que le tout-automatique t'enlève par définition.
+Ce format s'adresse à un usage précis : un foyer qui consomme beaucoup de café, avec des goûts différents selon les personnes, et qui veut la qualité d'un café de spécialité sans jamais avoir à régler quoi que ce soit. Ce n'est pas un choix par défaut. Si tu veux garder la main sur la mouture et le tassage pour progresser dans l'espresso « à la main », une [machine expresso avec broyeur intégré](/articles/machine-expresso-broyeur-integre/) et son vrai porte-filtre te conviendra bien mieux : elle coûte souvent moins cher et te laisse un contrôle que le tout-automatique t'enlève par définition.
 
-## Les critères qui comptent vraiment
+## Ce qui justifie le prix d'une machine haut de gamme
 
 - **Le broyeur et son nombre de réglages** : plus il y a de crans, plus tu peux affiner la mouture selon la recette (espresso serré, lungo, boisson lactée). Un broyeur conique en céramique ou en acier trempé tient aussi mieux la distance sur plusieurs années d'usage intensif.
-- **Le système à lait** : une carafe automatique avec plusieurs textures de mousse (pour cappuccino, pour latte macchiato) change vraiment le quotidien par rapport à une buse manuelle. Vérifie surtout qu'elle se démonte entièrement pour le lavage : un circuit à lait mal nettoyé est la première source de mauvais goût sur ce type de machine.
+- **Le système à lait** : une carafe automatique avec plusieurs textures de mousse (pour cappuccino, pour latte macchiato) change le quotidien par rapport à une buse manuelle. Vérifie surtout qu'elle se démonte entièrement pour le lavage : un circuit à lait mal nettoyé est la première source de mauvais goût sur ce type de machine.
 - **Le nombre et la pertinence des recettes préprogrammées** : mieux vaut dix recettes bien calibrées que trente dont la moitié ne sert jamais. Regarde si les réglages (intensité, température, volume) restent ajustables recette par recette, pas seulement en préréglage figé.
 - **Les profils utilisateurs** : indispensables dans un foyer de plusieurs buveurs de café aux goûts différents ; chacun retrouve ses réglages sans devoir tout reprogrammer à chaque tasse.
 - **La facilité d'entretien malgré la complexité** : plus la machine a de circuits (broyeur, groupe, lait), plus il faut que chacun soit démontable et lavable simplement. Des rappels automatiques de détartrage et de nettoyage aident à ne rien oublier.
 - **Le niveau sonore et l'encombrement** : un broyeur puissant est souvent plus bruyant, et ces machines sont hautes et profondes ; vérifie la place sous les meubles et la proximité d'une chambre si tu prépares un café tôt le matin.
 - **Le circuit d'eau** : un réservoir amovible de bonne capacité et, idéalement, un filtre à eau intégré limitent le tartre et espacent les détartrages, un vrai plus sur une machine à ce niveau de prix.
 
-## Comment choisir selon ton usage
+## Boissons lactées, espresso pur ou toute la famille
 
 Si tu **reçois souvent** ou que le foyer compte plusieurs buveurs de café aux goûts variés (un espresso serré pour l'un, un cappuccino pour l'autre), vise en priorité les profils utilisateurs et un système à lait rapide qui enchaîne les tasses sans temps mort. C'est là que le haut de gamme prend tout son sens face à un modèle d'entrée de gamme qui te fera attendre entre chaque boisson lactée.
 
-Si tu es **seul ou en couple** et que tu bois surtout le même type de café chaque jour, le haut de gamme apporte moins de valeur : une [machine à café à grains](/articles/meilleure-cafetiere-grains/) plus simple couvrira l'essentiel, pour un budget bien inférieur. Garde le haut de gamme pour un usage qui justifie vraiment la complexité en plus.
+Si tu es **seul ou en couple** et que tu bois surtout le même type de café chaque jour, le haut de gamme apporte moins de valeur : une [machine à café à grains](/articles/meilleure-cafetiere-grains/) plus simple couvrira l'essentiel, pour un budget bien inférieur. Garde le haut de gamme pour un usage qui justifie la complexité en plus.
 
 Si ton **budget est ta priorité mais que la mousse de lait compte** énormément, une alternative existe : garder une machine à grains simple et ajouter un [mousseur à lait](/articles/meilleur-mousseur-lait/) dédié. Le résultat n'est pas parfaitement identique à une carafe automatique intégrée, mais il s'en approche pour une fraction du prix, et le mousseur peut aussi servir en dehors du café.
 
@@ -68,13 +68,13 @@ Si tu cherches avant tout la **régularité en tasse**, sans forcément vouloir 
 
 ## L'entretien : le vrai test du haut de gamme
 
-Sur ce type de machine, l'entretien de base (rinçage, bac à marc, détartrage) reste comparable à celui d'un modèle d'entrée de gamme, souvent facilité par des rappels automatiques à l'écran. La vraie différence se joue sur le circuit à lait : une carafe automatique accumule des résidus si elle n'est pas rincée après chaque utilisation, et la plupart des modèles proposent un cycle de nettoyage automatique qu'il faut prendre l'habitude de lancer régulièrement, pas seulement quand le goût se dégrade.
+Sur ce type de machine, l'entretien de base (rinçage, bac à marc, détartrage) reste comparable à celui d'un modèle d'entrée de gamme, souvent facilité par des rappels automatiques à l'écran. La différence se joue sur le circuit à lait : une carafe automatique accumule des résidus si elle n'est pas rincée après chaque utilisation, et la plupart des modèles proposent un cycle de nettoyage automatique qu'il faut prendre l'habitude de lancer régulièrement, pas seulement quand le goût se dégrade.
 
 Vérifie aussi l'accessibilité du broyeur pour un nettoyage en profondeur de temps en temps : les huiles du café laissent des résidus qui, sur la durée, affectent le goût même d'un broyeur haut de gamme. Une machine qui facilite ce démontage tiendra ses promesses bien plus longtemps qu'une machine techniquement supérieure sur le papier mais pénible à entretenir au quotidien.
 
 ## Trois questions à te poser avant d'acheter
 
-Une machine à café automatique haut de gamme est un vrai investissement, justifié seulement si ton usage le demande : plusieurs buveurs de café aux goûts différents, des boissons lactées fréquentes, et l'envie de ne jamais avoir à régler quoi que ce soit une fois la machine configurée. Le bon modèle n'est pas celui qui affiche le plus de recettes ou l'écran le plus impressionnant, mais celui dont le broyeur est le plus régulier et dont l'entretien, malgré la complexité de l'appareil, reste simple au quotidien.
+Une machine à café automatique haut de gamme est un vrai investissement, justifié seulement si ton usage le demande : plusieurs buveurs de café aux goûts différents, des boissons lactées fréquentes, et l'envie de ne jamais avoir à régler quoi que ce soit une fois la machine configurée. Le bon modèle n'est pas celui qui affiche le plus de recettes ou l'écran le plus impressionnant, mais celui dont le broyeur est le plus régulier et dont l'entretien, malgré la complexité de l'appareil, reste simple.
 
 - **Le broyeur** offre-t-il assez de réglages pour couvrir tes recettes préférées ?
 - **Le circuit à lait** se démonte-t-il facilement pour un lavage complet ?

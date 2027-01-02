@@ -40,7 +40,7 @@ faq:
   - question: "Le café en dosette est-il aussi bon qu'un café en grains fraîchement moulu ?"
     answer: "Non, et c'est un compromis assumé. La dosette est moulue et conditionnée à l'avance, parfois plusieurs mois avant l'achat, ce qui limite la fraîcheur des arômes par rapport à un grain moulu à la minute. En contrepartie, elle offre une régularité et une simplicité qu'aucune machine à grains ne peut égaler : pas de réglage, pas d'entretien de broyeur, un café identique à chaque fois."
   - question: "Quelle machine à café pour dosette souple choisir pour un usage quotidien ?"
-    answer: "Pour un usage quotidien simple, le repère reste une machine au format Senseo : réservoir amovible, préparation d'une ou deux tasses par cycle, et arrêt automatique pour limiter la consommation. La Senseo Original+ ajoute une glissière d'intensité (classique ou intense), sans complexifier l'usage au quotidien."
+    answer: "Pour un usage quotidien simple, le repère reste une machine au format Senseo : réservoir amovible, préparation d'une ou deux tasses par cycle, et arrêt automatique pour limiter la consommation. La Senseo Original+ ajoute une glissière d'intensité (classique ou intense), sans complexifier l'usage."
 ---
 
 **Une machine à café à dosette souple (type Senseo) fait un café long et doux, proche du filtre, pas un espresso : sa pompe travaille à faible pression, 1 bar pour la Senseo Original+. Pour un café court avec de la crema, il faut une machine à dosettes ESE, des galettes compactes de 44 mm qui contiennent 7 g de café.** Les deux formats ne sont pas interchangeables.
@@ -73,7 +73,7 @@ La **dosette ESE** (Easy Serving Espresso), elle, contient une mouture plus fine
 
 Retiens l'essentiel : une dosette souple ne fonctionnera pas dans une machine conçue pour l'ESE, et inversement. Le choix de la machine détermine donc directement le format de dosette que tu achèteras ensuite, semaine après semaine.
 
-## Les critères qui comptent vraiment
+## Réservoir, tasses par cycle, arrêt automatique
 
 - **Le format supporté** : vérifie avant tout si la machine accepte les dosettes souples, les dosettes ESE, ou parfois les deux (certains modèles à porte-filtre acceptent aussi le café moulu en vrac en plus de l'ESE, comme les machines détaillées dans notre guide de la [meilleure machine expresso pour débuter](/articles/meilleure-machine-expresso/)).
 - **La pression, pour l'ESE uniquement** : il faut une vraie machine à pompe, qui extrait autour de 9 bars (les « 15 bars » affichés correspondent à la pression maximale de la pompe), pour obtenir une crema avec une dosette ESE ; ce critère n'a pas d'importance pour la dosette souple, qui infuse sans grande pression.
@@ -82,7 +82,7 @@ Retiens l'essentiel : une dosette souple ne fonctionnera pas dans une machine co
 - **L'entretien** : les machines à dosette n'ont pas de broyeur à nettoyer, mais elles demandent un détartrage régulier, dont la fréquence dépend directement de la dureté de l'eau de ton robinet.
 - **La disponibilité des dosettes** : privilégie un format largement distribué en grande surface plutôt qu'une référence de niche, pour ne jamais te retrouver à court le jour où tu en as besoin.
 
-## Comment choisir selon ton usage
+## Dosette souple ou ESE selon la tasse que tu bois
 
 Si tu cherches **un café simple et généreux, façon filtre**, sans te soucier de pression ni de crema, la dosette souple est le choix le plus confortable : les machines sont peu chères, rapides, et le format est disponible partout, y compris en marque distributeur à petit prix.
 
@@ -94,13 +94,13 @@ Enfin, si le goût prime avant tout sur la commodité et que tu es prêt à inve
 
 ## Quelle machine à café pour dosette souple choisir
 
-Pour une machine à café pour dosette souple, les critères se résument à peu de choses : un réservoir amovible facile à remplir, la possibilité de préparer une ou deux tasses en un seul cycle si vous êtes plusieurs à boire du café au même moment, et un arrêt automatique pour ne pas laisser la machine allumée en continu. La Senseo Original+ coche ces cases avec en plus une glissière d'intensité (classique ou intense), sans rendre l'usage plus complexe au quotidien. Le format de dosette (toujours Senseo, voir le tableau plus haut) compte davantage que la marque de la machine elle-même : la plupart des torréfacteurs vendent des dosettes compatibles.
+Pour une machine à café pour dosette souple, les critères se résument à peu de choses : un réservoir amovible facile à remplir, la possibilité de préparer une ou deux tasses en un seul cycle si vous êtes plusieurs à boire du café au même moment, et un arrêt automatique pour ne pas laisser la machine allumée en continu. La Senseo Original+ coche ces cases avec en plus une glissière d'intensité (classique ou intense), sans rendre l'usage plus complexe. Le format de dosette (toujours Senseo, voir le tableau plus haut) compte davantage que la marque de la machine elle-même : la plupart des torréfacteurs vendent des dosettes compatibles.
 
-## Les idées reçues à écarter
+## Trois préjugés sur les dosettes
 
 « Toutes les dosettes se ressemblent » : faux, la mouture, le tassage et même le grammage varient d'une marque à l'autre, ce qui influence directement l'intensité et l'équilibre du café obtenu. Mieux vaut tester plusieurs marques avant de se fixer sur une seule.
 
-« Une machine à dosette ne convient qu'à un usage basique » : c'est de moins en moins vrai. La Senseo Original+, par exemple, propose une glissière d'intensité (classique ou intense) et un arrêt automatique pour économiser l'énergie, sans complexifier l'usage au quotidien.
+« Une machine à dosette ne convient qu'à un usage basique » : c'est de moins en moins vrai. La Senseo Original+, par exemple, propose une glissière d'intensité (classique ou intense) et un arrêt automatique pour économiser l'énergie, sans complexifier l'usage.
 
 « C'est un format has-been face aux capsules » : la dosette a au moins un avantage pratique, son enveloppe est en papier filtre et ne contient ni aluminium ni plastique, là où beaucoup de capsules demandent une filière de recyclage dédiée.
 
@@ -114,4 +114,4 @@ Enfin, si la machine reste inutilisée plusieurs semaines (départ en vacances, 
 
 ## Quelle dosette pour quel café
 
-La cafetière à dosette (souple ou ESE) reste l'un des moyens les plus simples de préparer un café correct sans investir dans une machine à grains ni s'enfermer dans un système de capsules propriétaire. Le choix entre les deux formats dépend avant tout du café que tu préfères : plus long et doux avec la dosette souple, plus court et corsé avec l'ESE. Dans les deux cas, la disponibilité et le prix des dosettes au quotidien doivent peser autant dans la décision que la machine elle-même.
+La cafetière à dosette (souple ou ESE) reste l'un des moyens les plus simples de préparer un café correct sans investir dans une machine à grains ni s'enfermer dans un système de capsules propriétaire. Le choix entre les deux formats dépend avant tout du café que tu préfères : plus long et doux avec la dosette souple, plus court et corsé avec l'ESE. Dans les deux cas, la disponibilité et le prix des dosettes doivent peser autant dans la décision que la machine elle-même.

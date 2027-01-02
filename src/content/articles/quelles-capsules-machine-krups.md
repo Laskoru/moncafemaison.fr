@@ -31,7 +31,7 @@ faq:
 draft: false
 ---
 
-Quelles capsules pour machine à café Krups ? Tout dépend du système : Krups fabrique des machines **Nespresso Original**, des machines **Nespresso Vertuo** et des machines **Nescafé Dolce Gusto**, et aucune capsule ne passe de l'un à l'autre. Krups fait aussi des machines à grain, qui ne prennent pas de capsules du tout. Pour savoir laquelle tu as, commence par le nom de la gamme imprimé sur la machine ; la référence sous l'appareil lève les doutes restants.
+Quelles capsules pour machine à café Krups ? Tout dépend du système : Krups fabrique des machines **Nespresso Original**, des machines Nespresso Vertuo et des machines Nescafé Dolce Gusto, et aucune capsule ne passe de l'un à l'autre. Krups fait aussi des machines à grain, qui ne prennent pas de capsules du tout. Pour savoir laquelle tu as, commence par le nom de la gamme imprimé sur la machine ; la référence sous l'appareil lève les doutes restants.
 
 ## Quelles capsules pour Krups : les trois familles
 
@@ -65,7 +65,7 @@ Trois indices pour trancher sans notice :
 Sous la machine ou sous l'égouttoir, une étiquette donne la référence. Sur le site français de Krups, une même machine porte souvent **deux codes**, ce qui trompe beaucoup de monde :
 
 - un code technique, qui renseigne sur le système : la Genio S Plus Dolce Gusto est par exemple la **KP340B10** ;
-- un code commercial en **YY** suivi de chiffres et de « FD », celui qu’affichent les fiches françaises. Exemple : la même Genio S Plus est aussi vendue comme **YY4972FD**, et la Pixie Redesign Nespresso Original porte la référence **YY5290FD**.
+- un code commercial en **YY** suivi de chiffres et de « FD », celui qu’affichent les fiches françaises. Exemple : la même Genio S Plus est aussi vendue comme YY4972FD, et la Pixie Redesign Nespresso Original porte la référence YY5290FD.
 
 Le préfixe YY ne dit donc rien du type de capsule : il se retrouve aussi bien sur une Nespresso que sur une Dolce Gusto. Le préfixe KP, lui, correspond aux Dolce Gusto. En cas de doute, tape la référence complète dans le moteur de recherche du site Krups : la fiche indique en toutes lettres « Nespresso », « Vertuo » ou « Dolce Gusto ».
 

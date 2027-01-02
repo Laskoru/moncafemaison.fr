@@ -26,7 +26,7 @@ faq:
 draft: false
 ---
 
-Sur une DeLonghi Magnifica S, le triangle rouge qui clignote ne signale jamais une seule panne : il s'allume toujours avec une autre icône, et c'est elle qui donne la vraie cause. Les trois plus fréquentes sont le réservoir d'eau, le tiroir à marc et l'infuseur. La notice officielle de la gamme Magnifica S (ECAM20.11X, 21.11X, 22.11X) décrit un geste précis pour chacune, sans outil ni démontage.
+Sur une DeLonghi Magnifica S, le triangle rouge qui clignote ne signale jamais une seule panne : il s'allume toujours avec une autre icône, et c'est elle qui donne la cause. Les trois plus fréquentes sont le réservoir d'eau, le tiroir à marc et l'infuseur. La notice officielle de la gamme Magnifica S (ECAM20.11X, 21.11X, 22.11X) décrit un geste précis pour chacune, sans outil ni démontage.
 
 ## DeLonghi Magnifica S triangle rouge qui clignote : à quoi correspond chaque icône
 

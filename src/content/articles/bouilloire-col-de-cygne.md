@@ -18,7 +18,7 @@ sources:
     url: "https://chemexcoffeemaker.com/products/six-cup-classic-chemex"
 faq:
   - question: "Une bouilloire à col de cygne est-elle vraiment indispensable ?"
-    answer: "Indispensable, non : on peut préparer un café filtre avec n'importe quelle bouilloire. Mais dès que la méthode repose sur un versement précis (V60, Chemex, Kalita), le col de cygne devient le seul moyen de contrôler vraiment où et à quelle vitesse l'eau tombe sur la mouture. C'est l'accessoire qui transforme un versement approximatif en un versement maîtrisé, reproductible d'une tasse à l'autre."
+    answer: "Indispensable, non : on peut préparer un café filtre avec n'importe quelle bouilloire. Mais dès que la méthode repose sur un versement précis (V60, Chemex, Kalita), le col de cygne devient le seul moyen de contrôler où et à quelle vitesse l'eau tombe sur la mouture. C'est l'accessoire qui transforme un versement approximatif en un versement maîtrisé, reproductible d'une tasse à l'autre."
   - question: "Bouilloire électrique ou bouilloire à poser sur le feu : laquelle choisir ?"
     answer: "La bouilloire électrique à col de cygne, souvent avec réglage de température, convainc pour un usage quotidien : elle chauffe vite et permet de viser directement la bonne température sans thermomètre. La version à poser sur une source de chaleur (gaz, induction) coûte généralement moins cher et ne dépend d'aucune électronique, mais impose de surveiller la chauffe et, si besoin, de mesurer la température à part. Le choix dépend surtout du budget et de l'envie ou non de gérer la température au degré près."
   - question: "Quelle température viser avec une bouilloire à col de cygne ?"
@@ -68,7 +68,7 @@ Aucune des deux options n'est objectivement meilleure : le choix dépend surtout
 
 ## Comment l'utiliser pour un versement maîtrisé
 
-Une fois la bonne bouilloire en main, le geste se travaille : commence par un **pré-mouillage** (bloom) : verse environ deux fois le poids du café en eau, juste de quoi humidifier toute la mouture, et attends 30 à 45 secondes qu'elle cesse de buller. Poursuis ensuite en **spirale**, du centre vers les bords sans toucher le filtre, en maintenant un filet lent et continu.
+Une fois la bonne bouilloire en main, le geste se travaille : commence par un **pré-mouillage** (bloom) : verse environ deux fois le poids du café en eau, juste de quoi humidifier toute la mouture, et attends 30 à 45 secondes qu'elle cesse de buller. Poursuis ensuite en spirale, du centre vers les bords sans toucher le filtre, en maintenant un filet lent et continu.
 
 C'est exactement la méthode détaillée dans notre guide pour [réussir son café filtre V60](/articles/reussir-cafe-filtre-v60/), où le col de cygne joue un rôle central du début à la fin de l'extraction. La technique s'applique tout aussi bien à la [Chemex](/articles/chemex-cafetiere-filtre-design/), avec un versement en spirale légèrement plus généreux compte tenu du lit de café plus large.
 
@@ -85,7 +85,7 @@ Comme toute bouilloire, un modèle à col de cygne accumule du tartre avec le te
 
 Sur les modèles électriques, vérifie aussi que la résistance reste accessible au nettoyage : certains boîtiers fermés compliquent l'opération et favorisent l'entartrage invisible du fond, qui finit par allonger le temps de chauffe sans que l'utilisateur comprenne pourquoi.
 
-## Notre avis
+## Pour qui elle vaut l'achat
 
 La bouilloire à col de cygne n'a rien d'un gadget : c'est l'outil qui rend le versement du pour-over réellement pilotable, là où une bouilloire classique impose un jet large et imprécis. Pour du V60, une Chemex ou tout café filtre où le geste compte, elle change concrètement le résultat en tasse, et reste, comme la balance, un investissement modeste au regard du gain de régularité qu'elle apporte.
 

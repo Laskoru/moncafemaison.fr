@@ -52,11 +52,11 @@ faq:
 
 ## Deux logiques opposées pour faire son café
 
-La machine à capsules et la machine à grains répondent à deux besoins différents, presque à deux philosophies. La première mise sur la simplicité absolue : une capsule, un bouton, un café prêt en quelques secondes, toujours identique. La seconde mise sur la qualité et l'économie sur la durée : elle moud le grain juste avant l'extraction, ce qui change vraiment ce qu'il y a dans la tasse.
+La machine à capsules et la machine à grains répondent à deux besoins différents, presque à deux philosophies. La première mise sur la simplicité absolue : une capsule, un bouton, un café prêt en quelques secondes, toujours identique. La seconde mise sur la qualité et l'économie sur la durée : elle moud le grain juste avant l'extraction, ce qui change ce qu'il y a dans la tasse.
 
-Aucune des deux n'est « meilleure » dans l'absolu. Tout dépend de ce que tu cherches : la régularité sans réfléchir, ou le meilleur café possible au quotidien pour moins cher au kilo.
+Aucune des deux n'est « meilleure » dans l'absolu. Tout dépend de ce que tu cherches : la régularité sans réfléchir, ou le meilleur café possible pour moins cher au kilo.
 
-## Ce que change vraiment le broyeur
+## Ce que change le broyeur
 
 Une fois moulu, le café perd ses arômes plus vite qu'en grains : à température ambiante, la National Coffee Association compte 1 à 2 semaines de fraîcheur pour du café moulu, contre 1 à 3 semaines pour le grain, et conseille de moudre juste avant l'extraction. Une capsule, aussi bien conçue soit-elle, est moulue puis conditionnée bien avant d'arriver dans ta cuisine, même si son emballage scellé freine la perte d'arômes. Une machine à grains, elle, moud la dose juste avant l'extraction : les arômes sont là au moment où l'eau chaude les libère.
 
@@ -101,7 +101,7 @@ Le café en grains produit un déchet organique, le marc, que l'ADEME classe par
 
 ## Et les boissons au lait ?
 
-Si tu bois surtout des cappuccinos ou des lattes, regarde de près la façon dont chaque machine gère le lait : c'est souvent là que se joue le confort au quotidien.
+Si tu bois surtout des cappuccinos ou des lattes, regarde de près la façon dont chaque machine gère le lait : c'est souvent là que se joue le confort.
 
 Côté capsules, trois cas de figure coexistent : les machines vendues avec un mousseur séparé, celles qui intègrent un petit système à lait, et les systèmes qui misent sur des capsules de lait en poudre. Ces dernières sont les plus simples à utiliser, mais le résultat reste un lait reconstitué, loin de la texture d'un lait frais moussé.
 
@@ -113,7 +113,7 @@ C'est un critère auquel on pense rarement avant l'achat. Avec des capsules, cha
 
 La plupart des machines à grains, elles, n'ont qu'une trémie, donc un seul café à la fois. Pour en changer, il faut la vider, et les premières tasses mélangent encore l'ancien café resté dans le broyeur. Beaucoup de modèles prévoient une parade : un compartiment pour **café déjà moulu**, qui contourne le broyeur le temps d'une tasse (c'est le cas de la Magnifica S, avec son entonnoir pour café prémoulu). C'est la solution idéale pour un déca occasionnel ; vérifie sa présence dans la fiche technique si tu comptes alterner. Pour le reste, garde un seul café du quotidien dans la trémie, et ne la remplis que pour deux ou trois jours afin qu'il reste frais.
 
-## Les idées reçues à écarter
+## Capsules et grains : ce qu'on entend à tort
 
 « Les machines à capsules premium valent une machine à grains » : pas vraiment. Même les capsules haut de gamme restent moulues et conditionnées bien avant l'achat, ce qui limite mécaniquement la fraîcheur atteignable. Elles peuvent surpasser une machine à grains bas de gamme mal réglée, mais pas un broyeur correctement entretenu avec un grain frais.
 

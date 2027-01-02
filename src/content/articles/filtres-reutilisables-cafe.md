@@ -69,7 +69,7 @@ Le filtre en coton se situe entre les deux : il retient une partie des huiles co
 3. **Nettoie immédiatement après usage**, pendant que le marc est encore humide : il se détache bien plus facilement qu'une fois sec et collé aux mailles.
 4. **Laisse sécher complètement** entre deux utilisations, surtout pour un filtre en coton, afin d'éviter tout développement de moisissures.
 
-## Les erreurs à éviter
+## Ce qui bouche ou encrasse un filtre réutilisable
 
 **Ne jamais rincer entre deux utilisations.** Les huiles de café qui s'accumulent dans les mailles finissent par rancir et donnent un goût amer, même avec un café frais et une bonne mouture.
 

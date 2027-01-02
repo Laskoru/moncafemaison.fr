@@ -38,11 +38,11 @@ faq:
 
 ## Le kit minimal pour débuter le V60
 
-Pour commencer le café filtre en V60, il faut cinq éléments : un **dripper V60** (le cône avec ses rainures en spirale), des **filtres papier** de la bonne taille, une **carafe ou une tasse assez haute** pour le poser dessus, une **bouilloire**, et du **café fraîchement moulu**, à la mouture moyenne. Tout le reste (bouilloire à col de cygne, balance, moulin dédié) améliore la régularité du résultat mais n'est pas indispensable pour la première tasse.
+Pour commencer le café filtre en V60, il faut cinq éléments : un **dripper V60** (le cône avec ses rainures en spirale), des filtres papier de la bonne taille, une carafe ou une tasse assez haute pour le poser dessus, une bouilloire, et du café fraîchement moulu, à la mouture moyenne. Tout le reste (bouilloire à col de cygne, balance, moulin dédié) améliore la régularité du résultat mais n'est pas indispensable pour la première tasse.
 
 ## Le dripper V60 : quelle taille choisir
 
-Le V60 existe en trois tailles chez Hario, le fabricant à l'origine de ce dripper : la **01** prépare 1 à 2 tasses, la **02** de 1 à 4 tasses, et la **03** de 1 à 6 tasses. Pour un usage quotidien seul ou à deux, la taille 02 reste le choix le plus logique : elle couvre la majorité des usages sans jamais être trop petite si quelqu'un se joint à toi le matin.
+Le V60 existe en trois tailles chez Hario, le fabricant à l'origine de ce dripper : la **01** prépare 1 à 2 tasses, la 02 de 1 à 4 tasses, et la 03 de 1 à 6 tasses. Pour un usage quotidien seul ou à deux, la taille 02 reste le choix le plus logique : elle couvre la majorité des usages sans jamais être trop petite si quelqu'un se joint à toi le matin.
 
 Les rainures en spirale à l'intérieur du cône ne sont pas décoratives. D'après Hario, elles empêchent le filtre papier de coller à la paroi une fois humidifié, ce qui laisse l'air circuler et permet au café de gonfler correctement pendant le bloom, pour une extraction plus régulière qu'avec un cône lisse.
 
@@ -81,7 +81,7 @@ Si le budget est limité, voici l'ordre qui a le plus d'impact sur la tasse :
 3. **Une balance**, pour fixer le ratio café/eau une fois pour toutes.
 4. **Un moulin**, quand tu veux moudre juste avant de verser plutôt que d'acheter du café déjà moulu.
 
-Une fois ces quatre éléments réunis, la méthode elle-même (mouture, bloom, versement en spirale) fait la différence entre une tasse correcte et une tasse vraiment réussie : le détail complet est dans notre [méthode du café filtre et V60](/articles/reussir-cafe-filtre-v60/).
+Une fois ces quatre éléments réunis, la méthode elle-même (mouture, bloom, versement en spirale) fait la différence entre une tasse correcte et une tasse réussie : le détail complet est dans notre [méthode du café filtre et V60](/articles/reussir-cafe-filtre-v60/).
 
 ## Pour aller plus loin
 

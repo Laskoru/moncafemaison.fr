@@ -43,11 +43,11 @@ comparison:
 
 **En bref :** en 2026, le Black Friday tombe le vendredi 27 novembre. Les machines expresso, les machines à grains et les moulins électriques sont les achats qui valent le plus la peine d'attendre. Sur les modèles d'entrée de gamme (cafetière filtre simple, petite moka) et les petits accessoires, les remises restent en général minimes. Dans tous les cas, compare le prix barré au prix le plus bas des 30 derniers jours.
 
-Le Black Friday tombe à un bon moment pour qui pense à s'équiper en café à la maison : juste avant les fêtes, juste avant l'hiver où on boit plus de café chaud, et sur une période où les enseignes veulent vraiment vendre. Mais c'est aussi la période de l'année où les fausses bonnes affaires sont les plus nombreuses : prix barrés gonflés artificiellement, « stock limité » qui dure trois semaines, ou promotions sur des modèles déjà anciens.
+Le Black Friday tombe à un bon moment pour qui pense à s'équiper en café à la maison : juste avant les fêtes, juste avant l'hiver où on boit plus de café chaud, et sur une période où les enseignes veulent vendre. Mais c'est aussi la période de l'année où les fausses bonnes affaires sont les plus nombreuses : prix barrés gonflés artificiellement, « stock limité » qui dure trois semaines, ou promotions sur des modèles déjà anciens.
 
-La bonne approche n'est pas d'acheter tout ce qui est étiqueté « - 30 % », mais de savoir à l'avance quel type de matériel a vraiment des chances de baisser sérieusement, et lequel n'en vaut pas la peine. C'est ce qui permet d'arriver sur cette période avec une idée claire plutôt que de céder à la première étiquette rouge venue.
+La bonne approche n'est pas d'acheter tout ce qui est étiqueté « - 30 % », mais de savoir à l'avance quel type de matériel a des chances de baisser sérieusement, et lequel n'en vaut pas la peine. C'est ce qui permet d'arriver sur cette période avec une idée claire plutôt que de céder à la première étiquette rouge venue.
 
-## Ce qui vaut vraiment le coup d'attendre
+## Ce qui vaut le coup d'attendre
 
 ### Les machines à café haut de gamme
 
@@ -84,11 +84,11 @@ S'il ne fallait surveiller qu'une seule catégorie ce Black Friday, ce serait ce
 
 ## Nos conseils pratiques avant de cliquer « acheter »
 
-**Fixe-toi une liste avant la période, pas pendant.** Note les un ou deux appareils qui t'intéressent vraiment à l'avance : tu évites d'acheter sur un coup de tête un modèle que tu ne recherchais pas au départ, simplement parce qu'il affichait un gros pourcentage de réduction.
+**Fixe-toi une liste avant la période, pas pendant.** Note les un ou deux appareils qui t'intéressent à l'avance : tu évites d'acheter sur un coup de tête un modèle que tu ne recherchais pas au départ, simplement parce qu'il affichait un gros pourcentage de réduction.
 
 **Compare plusieurs enseignes, pas une seule offre.** Un même modèle peut afficher des remises différentes selon le vendeur : prendre deux minutes pour comparer évite de rater une meilleure offre sur un produit identique.
 
-**Vérifie que le modèle est bien celui que tu voulais, pas une variante.** Certaines références très proches (numéro de série, coloris, génération précédente) sont parfois mises en avant à prix cassé parce qu'elles sont en fin de vie. Ce n'est pas forcément un problème si le prix est vraiment intéressant, mais mieux vaut le savoir avant d'acheter plutôt qu'après.
+**Vérifie que le modèle est bien celui que tu voulais, pas une variante.** Certaines références très proches (numéro de série, coloris, génération précédente) sont parfois mises en avant à prix cassé parce qu'elles sont en fin de vie. Ce n'est pas forcément un problème si le prix est intéressant, mais mieux vaut le savoir avant d'acheter plutôt qu'après.
 
 **Garde en tête le coût d'usage, pas seulement le prix d'achat.** Une machine moins chère à l'achat mais plus gourmande en entretien (détartrage fréquent, pièces d'usure) peut coûter plus cher sur la durée qu'un modèle légèrement plus onéreux au départ.
 

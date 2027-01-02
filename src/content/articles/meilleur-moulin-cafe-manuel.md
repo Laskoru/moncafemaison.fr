@@ -53,7 +53,7 @@ Comme pour un moulin électrique, la présence de **meules** (et non de lames) e
 
 Les lames, elles, hachent les grains de façon aléatoire : certains morceaux restent gros, d'autres se transforment en poussière, et l'extraction devient forcément inégale. Heureusement, la quasi-totalité des moulins manuels vendus aujourd'hui utilisent déjà des meules coniques, en acier ou en céramique.
 
-## Les critères qui comptent vraiment
+## Meules, réglage et prise en main
 
 - **Le matériau des meules** : acier pour la précision et la résistance aux chocs, céramique pour un prix plus doux, un tranchant qui dure et une bonne résistance à la chaleur de friction
 - **La plage de réglage** : vérifie que le moulin descend assez fin pour l'espresso si c'est ton usage, ou reste large pour couvrir filtre et French press
@@ -61,7 +61,7 @@ Les lames, elles, hachent les grains de façon aléatoire : certains morceaux re
 - **La poignée et la prise en main** : une poignée pliable facilite le rangement et le transport, un corps antidérapant évite que le moulin bouge pendant l'effort
 - **Le bruit** : un moulin manuel reste nettement plus silencieux qu'un moulin électrique, un vrai argument pour les lève-tôt
 
-## Comment choisir selon ton usage
+## Moulin manuel à la maison ou en voyage
 
 Si tu veux un moulin capable de **couvrir l'espresso** avec une mouture fine et régulière, privilégie un modèle à meules en acier avec un réglage interne précis, cranté par petits incréments. C'est un investissement un peu plus élevé, mais la régularité se ressent directement dans la crema et l'équilibre du café en tasse.
 

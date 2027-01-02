@@ -26,7 +26,7 @@ faq:
     answer: "C'est le signe d'une mouture pas assez affinée pour le temps réduit : l'eau traverse une galette encore trop ouverte et sur-extrait les composés amers avant même d'avoir eu le temps de bien dissoudre les sucres. Resserre la mouture d'un cran, sans changer la dose, et goûte à nouveau."
 ---
 
-Pour un ristretto, la quantité d'eau tourne autour de 15 à 20 ml en tasse, pour la même dose de café qu'un espresso classique, soit un ratio café/eau d'environ 1:1 à 1:1,5 au poids. Concrètement, avec 18 g de café moulu, cela donne 18 à 27 g de liquide extrait, contre 36 g pour un espresso au ratio 1:2 habituel. C'est tout l'écart : même café, deux fois moins d'eau qui coule.
+Pour un ristretto, la quantité d'eau tourne autour de 15 à 20 ml en tasse, pour la même dose de café qu'un espresso classique, soit un ratio café/eau d'environ 1:1 à 1:1,5 au poids. Avec 18 g de café moulu, cela donne 18 à 27 g de liquide extrait, contre 36 g pour un espresso au ratio 1:2 habituel. C'est tout l'écart : même café, deux fois moins d'eau qui coule.
 
 ## Le ratio du ristretto, en chiffres
 

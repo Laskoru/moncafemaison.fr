@@ -35,13 +35,13 @@ Un café trop clair sur une DeLonghi Magnifica S vient presque toujours d'une mo
 
 ## Pourquoi ma DeLonghi Magnifica S fait un café trop clair ou pas assez fort
 
-Trois réglages expliquent la grande majorité des cafés trop clairs. D'abord la **mouture** : si elle est trop grossière, l'eau traverse la poudre trop vite et n'extrait pas assez d'arômes, le café ressort pâle et aqueux. Ensuite la **quantité d'eau** : De'Longhi précise qu'un espresso standard correspond à environ 30 à 40 ml de liquide, un volume souvent dépassé sans qu'on s'en rende compte si la tasse choisie est grande. Enfin l'**intensité du café**, réglable dans le menu de la machine, qui contrôle la quantité de mouture utilisée par tasse : une intensité basse donne mécaniquement un café plus léger.
+Trois réglages expliquent la grande majorité des cafés trop clairs. D'abord la **mouture** : si elle est trop grossière, l'eau traverse la poudre trop vite et n'extrait pas assez d'arômes, le café ressort pâle et aqueux. Ensuite la quantité d'eau : De'Longhi précise qu'un espresso standard correspond à environ 30 à 40 ml de liquide, un volume souvent dépassé sans qu'on s'en rende compte si la tasse choisie est grande. Enfin l'intensité du café, réglable dans le menu de la machine, qui contrôle la quantité de mouture utilisée par tasse : une intensité basse donne mécaniquement un café plus léger.
 
 Le type de grain compte aussi. Un mélange très arabica ou une torréfaction claire donnent naturellement un café moins corsé qu'un mélange robusta ou une torréfaction plus poussée, même avec un réglage identique. Avant de tout réattribuer à la machine, vérifie donc le paquet de grains utilisé.
 
 ## Café trop amer ou trop fort sur une DeLonghi Magnifica S
 
-Le scénario inverse suit la même logique, en sens contraire. Une **mouture trop fine** ralentit le passage de l'eau et sur-extrait la mouture, ce qui donne un goût amer, parfois âcre. Une **dose trop importante** ou une **intensité réglée trop haute** produisent le même effet en poussant trop de café dans le même volume d'eau. La correction est simple sur le papier : passer à une mouture plus grossière, un cran à la fois, et redescendre l'intensité si le goût reste trop marqué après ce réglage.
+Le scénario inverse suit la même logique, en sens contraire. Une **mouture trop fine** ralentit le passage de l'eau et sur-extrait la mouture, ce qui donne un goût amer, parfois âcre. Une dose trop importante ou une intensité réglée trop haute produisent le même effet en poussant trop de café dans le même volume d'eau. La correction est simple sur le papier : passer à une mouture plus grossière, un cran à la fois, et redescendre l'intensité si le goût reste trop marqué après ce réglage.
 
 Un groupe café qui n'a pas été nettoyé depuis longtemps garde des résidus de café qui peuvent ajouter une amertume parasite, indépendante du réglage. C'est un point à vérifier avant de multiplier les crans de mouture dans le vide.
 
@@ -54,7 +54,7 @@ Si l'alerte persiste, De'Longhi conseille de tourner la manette vapeur sur la po
 ## Réglage de la DeLonghi Magnifica S : mouture puis intensité
 
 1. Assure-toi que la trémie contient des grains et lance une distribution de café.
-2. Pendant que le **broyeur tourne**, tourne la molette d'**un seul cran**, jamais plus à la fois.
+2. Pendant que le **broyeur tourne**, tourne la molette d'un seul cran, jamais plus à la fois.
 3. Laisse la machine préparer **deux à trois cafés** avant de juger le résultat : l'effet du réglage n'est pas immédiat.
 4. Si le café reste trop clair, tourne d'un cran supplémentaire vers une mouture plus fine ; s'il reste trop amer ou que la machine peine à distribuer, tourne vers une mouture plus grossière.
 5. Ajuste ensuite l'**intensité** dans les réglages de la machine si le résultat en tasse n'est toujours pas satisfaisant après la correction de mouture.
@@ -69,7 +69,7 @@ Le mode d'emploi met aussi en garde contre les grains caramélisés ou confits, 
 
 ## Nettoyer le groupe café, la première cause oubliée
 
-Le groupe café (l'infuseur) se retire machine éteinte, réservoir d'eau enlevé : ouvre le volet sur le côté droit, appuie sur les deux touches rouges et tire l'infuseur vers toi. Le mode d'emploi demande de le nettoyer **au moins une fois par mois**, **sans aucun détergent** qui pourrait l'abîmer : laisse-le environ 5 minutes dans l'eau, rince-le sous le robinet et retire les résidus de café sur son support avant de le remettre en place (appuie sur PUSH jusqu'au clic, les deux touches rouges doivent ressortir).
+Le groupe café (l'infuseur) se retire machine éteinte, réservoir d'eau enlevé : ouvre le volet sur le côté droit, appuie sur les deux touches rouges et tire l'infuseur vers toi. Le mode d'emploi demande de le nettoyer **au moins une fois par mois**, sans aucun détergent qui pourrait l'abîmer : laisse-le environ 5 minutes dans l'eau, rince-le sous le robinet et retire les résidus de café sur son support avant de le remettre en place (appuie sur PUSH jusqu'au clic, les deux touches rouges doivent ressortir).
 
 Un groupe encrassé ne provoque pas systématiquement un message d'erreur, mais il modifie la texture et le goût du café bien avant que le problème ne devienne visible autrement.
 
@@ -79,7 +79,7 @@ Le calcaire qui s'accumule dans les circuits ralentit progressivement le débit 
 
 Le détartrage compte aussi pour la garantie : les conditions de garantie 2025 de De'Longhi excluent les pannes liées à l'entartrage et l'usage d'un détartrant non autorisé (vinaigre, pastille, poudre), comme les dommages dus à un corps étranger dans l'appareil. Le plus simple pour rester dans les clous est d'utiliser le détartrant de la marque, le [De'Longhi EcoDecalk](https://www.amazon.fr/s?k=delonghi+ecodecalk+detartrant&tag=moncafemaison04-21). Le détail est sur la page consacrée à la [garantie de ta machine De'Longhi](https://www.quellegarantie.fr/articles/garantie-machine-a-cafe-delonghi-nespresso/), sur notre site Quelle Garantie.
 
-## Ce qu'il faut retenir
+## Dans quel ordre régler la machine
 
 - **Café trop clair** : mouture trop grossière, trop d'eau dans la tasse (un espresso, c'est environ 30 à 40 ml selon De'Longhi) ou intensité trop basse.
 - **Café trop amer** : mouture trop fine, dose trop importante ou groupe café encrassé.

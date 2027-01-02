@@ -53,11 +53,11 @@ Ensuite, **on ne règle pas la finesse** : on joue seulement sur la durée. Plus
 
 Le moulin à meules écrase le grain entre deux meules (coniques ou plates) dont on ajuste l'écartement. Le résultat est tout autre : **chaque particule passe par le même espace, donc la mouture est calibrée et régulière.** C'est exactement ce que réclame une bonne extraction.
 
-Deux avantages concrets en découlent. Le premier, c'est **le réglage précis** : on choisit une mouture grossière pour un piston, moyenne pour un filtre, fine pour un espresso, et on la retrouve à l'identique la fois suivante. Le second, c'est **la régularité dans le temps** : une fois le bon cran trouvé pour ton café, tu le reproduis sans tâtonner.
+Deux avantages concrets en découlent. Le premier, c'est **le réglage précis** : on choisit une mouture grossière pour un piston, moyenne pour un filtre, fine pour un espresso, et on la retrouve à l'identique la fois suivante. Le second, c'est la régularité dans le temps : une fois le bon cran trouvé pour ton café, tu le reproduis sans tâtonner.
 
 Meules coniques ou meules plates ? Pour un usage domestique, la différence est mineure : les deux surclassent largement une lame. Les meules coniques, courantes sur les modèles accessibles, chauffent peu et conviennent très bien du filtre à l'espresso. Le détail des deux options est dans notre comparatif [meule plate ou conique, laquelle choisir](/articles/moulin-cafe-meule-plate-ou-conique/).
 
-## Les critères qui comptent vraiment
+## Régularité, chauffe et réglage
 
 - **Le type de meule** : c'est LE point décisif. Un moulin annoncé « à meules » (coniques ou plates) est dans une autre ligue qu'un « à lames », quel que soit le reste.
 - **Le nombre et la finesse des réglages** : plus il y a de crans, plus tu affines selon la méthode. Pour rester polyvalent du piston à l'espresso, vise plusieurs dizaines de positions.

@@ -108,7 +108,7 @@ Le plus fiable reste de mesurer directement le panier avec un pied à coulisse o
 
 ## Le diamètre d'abord, le confort ensuite
 
-Le tamper n'a rien d'un simple accessoire décoratif : c'est le geste qui transforme une mouture en un puck homogène, condition de base de toute extraction régulière. Le critère qui prime avant tout autre est le diamètre exact du panier ; ensuite, base plate ou convexe, poids et matière relèvent surtout du confort personnel, tandis qu'un modèle calibré à ressort reste le choix le plus sûr pour qui veut éliminer la variable du geste au quotidien.
+Le tamper n'a rien d'un simple accessoire décoratif : c'est le geste qui transforme une mouture en un puck homogène, condition de base de toute extraction régulière. Le critère qui prime avant tout autre est le diamètre exact du panier ; ensuite, base plate ou convexe, poids et matière relèvent surtout du confort personnel, tandis qu'un modèle calibré à ressort reste le choix le plus sûr pour qui veut éliminer la variable du geste.
 
 ## Pour aller plus loin
 

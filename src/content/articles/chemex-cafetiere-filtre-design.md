@@ -47,7 +47,7 @@ La Chemex n'est pas qu'un objet design posé sur un plan de travail : c'est une 
 
 C'est aussi un objet de cuisine présent dans les collections permanentes de plusieurs grands musées. Le verre en sablier et le col en bois maintenu par un lacet en cuir n'ont quasiment pas changé depuis leur création. Pour qui aime préparer son café comme un petit rituel plutôt qu'un geste automatique, la Chemex a un vrai argument en plus du goût : elle se prépare devant soi, lentement, et se pose directement sur la table pour servir.
 
-## Les critères qui comptent vraiment
+## Taille, filtres et verre : les points à regarder
 
 - **La taille** : la Chemex existe de 3 à 13 tasses selon les gammes (3, 5, 6, 8, 10 et 13). Le modèle 6 tasses (30 onces, soit un peu moins de 900 ml) est le format le plus polyvalent : assez grand pour 2-3 personnes, assez compact pour ne pas encombrer un plan de travail réduit.
 - **Les filtres dédiés** : la Chemex utilise ses propres filtres épais (ronds, pliés en carré), incompatibles avec les filtres coniques classiques type V60. Prévoir un paquet de filtres officiels ou compatibles dès l'achat : c'est une dépense récurrente à anticiper.
@@ -70,7 +70,7 @@ Rincer le filtre à l'eau chaude avant utilisation élimine le léger goût de p
 
 La Chemex se prépare comme un V60, avec quelques particularités liées à son filtre épais. Pour un modèle 6 tasses et deux bons mugs :
 
-1. **Place le filtre** en cône, le côté à **trois épaisseurs contre le bec verseur**. C'est un détail capital : le bec sert de canal d'air, et un filtre mal orienté le bouche, ce qui ralentit ou bloque l'écoulement.
+1. **Place le filtre** en cône, le côté à trois épaisseurs contre le bec verseur. C'est un détail capital : le bec sert de canal d'air, et un filtre mal orienté le bouche, ce qui ralentit ou bloque l'écoulement.
 2. **Rince** le filtre à l'eau chaude, puis vide la carafe sans retirer le filtre. Le papier Chemex, plus épais, a besoin d'un rinçage généreux.
 3. **Dose 32 g** de café en mouture moyenne-grossière (un cran plus grossier que pour un V60) et creuse un petit puits au centre.
 4. **Bloom** : verse environ 65 ml d'eau à 93 °C environ (90 à 96 °C), soit deux fois le poids du café, et attends 30 à 45 secondes que le café cesse de buller.
@@ -91,7 +91,7 @@ Si l'écoulement s'éternise et que le café est amer, grossis la mouture ; s'il
 
 Le verre borosilicate ne garde ni odeur ni goût, mais les huiles du café finissent par déposer un film brun au fond de la carafe, surtout dans la partie basse difficile à atteindre. Une fois par semaine, remplis-la d'eau très chaude avec une cuillère à soupe de bicarbonate, laisse agir une heure et rince ; une brosse à goulot longue vient à bout du reste. Jamais d'éponge abrasive, qui raye le verre et retient ensuite les résidus. Le col en bois se retire (dénoue le lacet, fais glisser le bois) pour passer la carafe au lave-vaisselle, mais le bois et le cuir, eux, ne doivent jamais tremper : un coup de chiffon suffit.
 
-## Notre choix
+## Laquelle prendre pour commencer
 
 Le modèle Chemex 6 tasses original reste la référence : verre borosilicate qui ne retient ni odeur ni résidu contrairement à certaines cafetières en plastique, col en bois amovible pratique pour le lavage, et un format qui convient aussi bien à un usage solo qu'à deux ou trois personnes. C'est le produit qui a défini la catégorie, et il n'a pas pris une ride.
 

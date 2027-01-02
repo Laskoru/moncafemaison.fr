@@ -26,7 +26,7 @@ faq:
 
 ## La méthode la plus simple… si on connaît les gestes
 
-La cafetière à piston (French press) est sans doute la **façon la plus accessible** de faire un bon café : pas d'électricité, pas de filtre papier à racheter, un rendu **rond et corsé** qui préserve les huiles du café. Son unique défaut (le fameux **dépôt** au fond de la tasse) disparaît presque entièrement avec trois bons réflexes. C'est une **infusion libre** : la mouture trempe dans l'eau chaude, puis un filtre métallique sépare le marc.
+La cafetière à piston (French press) est sans doute la **façon la plus accessible** de faire un bon café : pas d'électricité, pas de filtre papier à racheter, un rendu rond et corsé qui préserve les huiles du café. Son unique défaut (le fameux dépôt au fond de la tasse) disparaît presque entièrement avec trois bons réflexes. C'est une infusion libre : la mouture trempe dans l'eau chaude, puis un filtre métallique sépare le marc.
 
 ## 1. Une mouture grossière
 
@@ -34,13 +34,13 @@ C'est ce qui décide du confort en bouche. La French press demande une mouture *
 
 ## 2. Le bon ratio, pesé
 
-Vise environ **60 à 70 g de café par litre** d'eau. Concrètement, pour une tasse de 250 ml, compte autour de 15-17 g de café. Comme partout, **pèse** plutôt que d'estimer : c'est ce qui rend ton café reproductible d'un jour à l'autre. Notre [calculateur de dosage](/calculateur-dosage-cafe/) te donne les quantités exactes selon le volume.
+Vise environ **60 à 70 g de café par litre** d'eau. Pour une tasse de 250 ml, compte autour de 15-17 g de café. Comme partout, pèse plutôt que d'estimer : c'est ce qui rend ton café reproductible d'un jour à l'autre. Notre [calculateur de dosage](/calculateur-dosage-cafe/) te donne les quantités exactes selon le volume.
 
 ## 3. Eau chaude (pas bouillante) et 4 minutes
 
 L'eau idéale est **frémissante, pas bouillante** : autour de 92-94 °C. Une eau à gros bouillons « brûle » le café et accentue l'amertume. Si tu n'as pas de thermomètre, porte l'eau à ébullition puis attends une trentaine de secondes avant de verser, comme le conseille la National Coffee Association.
 
-Verse l'eau sur la mouture, **remue** pour bien humidifier tout le café, pose le couvercle (piston relevé) et lance le chrono : **4 minutes**.
+Verse l'eau sur la mouture, **remue** pour bien humidifier tout le café, pose le couvercle (piston relevé) et lance le chrono : 4 minutes.
 
 ## 4. Le geste anti-dépôt
 
@@ -48,7 +48,7 @@ C'est là que tout se joue pour une tasse propre. À la fin des 4 minutes :
 
 1. **Casse la croûte** de mouture formée en surface avec une cuillère, en remuant.
 2. **Écume** la mousse et les particules qui flottent, et retire-les.
-3. **Presse le piston lentement**, sans forcer, et **pas jusqu'au fond** : arrête-toi juste au-dessus du marc.
+3. **Presse le piston lentement**, sans forcer, et pas jusqu'au fond : arrête-toi juste au-dessus du marc.
 4. **Transvase** aussitôt le café dans une autre carafe ou directement dans les tasses.
 
 Ce dernier point est capital : laissé dans la cafetière, le café **continue d'infuser** au contact du marc et devient vite amer.
@@ -58,7 +58,7 @@ Ce dernier point est capital : laissé dans la cafetière, le café **continue d
 1. Fais chauffer l'eau (92-94 °C) et **pèse** ta mouture grossière (~60-70 g/L).
 2. Verse l'eau, **remue** pour tout humidifier, couvre.
 3. Laisse infuser **4 minutes**.
-4. Casse la croûte, **écume**, puis **presse doucement** sans aller au fond.
+4. Casse la croûte, **écume**, puis presse doucement sans aller au fond.
 5. **Transvase** immédiatement et sers.
 
 ## Entretien et matériel
@@ -69,8 +69,8 @@ La French press se nettoie facilement : démonte le filtre métallique réguliè
 
 Les repères ci-dessus donnent une tasse équilibrée. Une fois qu'ils sont acquis, tu peux jouer sur deux leviers :
 
-- **Le ratio.** Autour de 1:15 (65 g/L), c'est le classique. Descends vers **1:12** pour un café plus dense et corsé, monte vers **1:16** pour une tasse plus légère à boire tout au long de la matinée. Change le ratio plutôt que le temps : c'est le levier le plus prévisible.
-- **La méthode « longue ».** Une variante appréciée des amateurs : verse l'eau, ne remue pas, attends 4 minutes, casse la croûte et écume, puis **laisse reposer encore plusieurs minutes** sans presser. Les particules tombent au fond d'elles-mêmes ; il ne reste qu'à descendre le piston juste sous la surface et à verser doucement. Le café est plus tiède, mais remarquablement **propre en bouche**, sans le moindre dépôt. À tester si le côté « boueux » te dérange.
+- **Le ratio.** Autour de 1:15 (65 g/L), c'est le classique. Descends vers 1:12 pour un café plus dense et corsé, monte vers 1:16 pour une tasse plus légère à boire tout au long de la matinée. Change le ratio plutôt que le temps : c'est le levier le plus prévisible.
+- **La méthode « longue ».** Une variante appréciée des amateurs : verse l'eau, ne remue pas, attends 4 minutes, casse la croûte et écume, puis laisse reposer encore plusieurs minutes sans presser. Les particules tombent au fond d'elles-mêmes ; il ne reste qu'à descendre le piston juste sous la surface et à verser doucement. Le café est plus tiède, mais remarquablement propre en bouche, sans le moindre dépôt. À tester si le côté « boueux » te dérange.
 
 ## Quelle taille de cafetière ?
 
@@ -84,7 +84,7 @@ Choisis la taille pour ton usage réel : une grande cafetière remplie au tiers 
 
 ## Le café qui va bien avec la French press
 
-Comme le filtre métallique laisse passer les huiles, la French press met en valeur le **corps** et la rondeur. Ces huiles apportent aussi des diterpènes, qui peuvent faire monter le « mauvais » cholestérol (LDL) : si le tien est surveillé, alterne avec un café filtré au papier. Les torréfactions moyennes, aux notes de chocolat, de fruits secs ou de caramel, sont les plus flatteuses. Les cafés très clairs et acidulés, faits pour le filtre papier, peuvent paraître déséquilibrés. Un café **fraîchement torréfié** (deux à quatre semaines) dégaze davantage : la croûte est plus épaisse, le café plus vivant, mais laisse-lui les 4 minutes complètes.
+Comme le filtre métallique laisse passer les huiles, la French press met en valeur le **corps** et la rondeur. Ces huiles apportent aussi des diterpènes, qui peuvent faire monter le « mauvais » cholestérol (LDL) : si le tien est surveillé, alterne avec un café filtré au papier. Les torréfactions moyennes, aux notes de chocolat, de fruits secs ou de caramel, sont les plus flatteuses. Les cafés très clairs et acidulés, faits pour le filtre papier, peuvent paraître déséquilibrés. Un café fraîchement torréfié (deux à quatre semaines) dégaze davantage : la croûte est plus épaisse, le café plus vivant, mais laisse-lui les 4 minutes complètes.
 
 Pense aussi à **préchauffer les tasses** : un café versé dans une tasse froide perd plusieurs degrés instantanément.
 
@@ -100,7 +100,7 @@ Pense aussi à **préchauffer les tasses** : un café versé dans une tasse froi
 | Goût rance | Filtre encrassé | Démonter et brosser le tamis régulièrement |
 
 > **L'essentiel à retenir**
-> La French press réussie tient à quatre choses : une mouture **grossière**, un ratio **pesé** (~60-70 g/L), une eau **frémissante** et **4 minutes** d'infusion. Contre le dépôt : casser la croûte, **écumer**, presser **lentement sans aller au fond**, et **transvaser aussitôt**. Simple, mais chaque geste compte.
+> La French press réussie tient à quatre choses : une mouture grossière, un ratio pesé (~60-70 g/L), une eau frémissante et 4 minutes d'infusion. Contre le dépôt : casser la croûte, écumer, presser lentement sans aller au fond, et transvaser aussitôt. Simple, mais chaque geste compte.
 
 ## Pour aller plus loin
 

@@ -34,7 +34,7 @@ sources:
     url: "https://www.aboutcoffee.org/brewing/cold-brew-coffee/"
 faq:
   - question: "Moulin à meules ou à lames : quelle différence ?"
-    answer: "Un moulin à lames hache les grains de façon irrégulière : la mouture mélange poussière et gros morceaux, ce qui déséquilibre l'extraction. Un moulin à meules écrase les grains à une finesse réglable et régulière : c'est ce qui fait vraiment la différence en tasse. Pour du bon café, un moulin à meules est fortement recommandé."
+    answer: "Un moulin à lames hache les grains de façon irrégulière : la mouture mélange poussière et gros morceaux, ce qui déséquilibre l'extraction. Un moulin à meules écrase les grains à une finesse réglable et régulière : c'est ce qui fait la différence en tasse. Pour du bon café, un moulin à meules est fortement recommandé."
   - question: "Un moulin séparé est-il utile si j'ai déjà une machine à grains ?"
     answer: "Pas forcément : une machine à grains intègre déjà son broyeur. Le moulin séparé devient intéressant si tu utilises une cafetière filtre, une French press ou une machine expresso à porte-filtre, qui n'ont pas de broyeur intégré, ou si tu veux une mouture plus précise que celle de ta machine."
   - question: "Faut-il un réglage de mouture différent selon la méthode ?"
@@ -71,9 +71,9 @@ Si tu ne devais retenir qu'une chose : **privilégie un moulin à meules**. C'es
 - **Le bruit et la vitesse** : un moulin bruyant tôt le matin dans un logement ouvert devient vite pénible, et un moulin rapide fait gagner quelques secondes par tasse
 - **La capacité de la trémie** : suffisante pour ton rythme, sans stocker trop de grains à l'air libre
 
-## Comment choisir selon ton usage
+## Quel moulin pour quelle méthode
 
-Pour un usage **polyvalent** (filtre, French press, et parfois espresso), un moulin à meules avec une large plage de réglages couvre tous les cas sans se ruiner. Pour un usage **orienté espresso**, oriente-toi vers un modèle réputé régulier dans les moutures fines, quitte à avoir un peu moins de crans mais mieux maîtrisés.
+Pour un usage **polyvalent** (filtre, French press, et parfois espresso), un moulin à meules avec une large plage de réglages couvre tous les cas sans se ruiner. Pour un usage orienté espresso, oriente-toi vers un modèle réputé régulier dans les moutures fines, quitte à avoir un peu moins de crans mais mieux maîtrisés.
 
 Inutile de viser un moulin professionnel hors de prix pour débuter : un bon moulin à meules d'entrée/milieu de gamme apporte déjà l'essentiel du bénéfice. Si ton budget est serré, notre sélection de [moulins pas chers qui valent le coup](/articles/moulin-cafe-pas-cher-qui-vaut-le-coup/) montre ce qu'on peut attendre en entrée de gamme.
 
@@ -81,7 +81,7 @@ Inutile de viser un moulin professionnel hors de prix pour débuter : un bon mou
 
 Une fois acquis le principe des meules, deux choix secondaires reviennent dans les fiches produit.
 
-**Coniques ou plates.** Les meules **coniques** tournent lentement, chauffent peu, font moins de bruit et gardent une bonne régularité sur toute la plage : c'est la géométrie la plus répandue sur les moulins domestiques, et la plus polyvalente. Les meules **plates** donnent une mouture très homogène, prisée pour le filtre haut de gamme, mais elles tournent plus vite et retiennent parfois davantage de mouture entre deux utilisations. Pour un premier moulin, les coniques sont le choix sans regret.
+**Coniques ou plates.** Les meules coniques tournent lentement, chauffent peu, font moins de bruit et gardent une bonne régularité sur toute la plage : c'est la géométrie la plus répandue sur les moulins domestiques, et la plus polyvalente. Les meules plates donnent une mouture très homogène, prisée pour le filtre haut de gamme, mais elles tournent plus vite et retiennent parfois davantage de mouture entre deux utilisations. Pour un premier moulin, les coniques sont le choix sans regret.
 
 **Acier ou céramique.** L'acier coupe plus net, moud plus vite et encaisse mieux les chocs ; la céramique s'émousse moins vite et ne craint pas la corrosion, mais peut s'ébrécher sur un petit caillou. Dans les deux cas, les meules tiennent longtemps en usage domestique : ce n'est pas un critère décisif pour un premier moulin.
 
@@ -102,7 +102,7 @@ Sur un moulin polyvalent, note le cran qui te convient pour chaque méthode : tu
 
 ## La rétention, ou pourquoi ton premier café du matin est moins bon
 
-La plupart des moulins gardent quelques grammes de mouture dans le mécanisme après usage. Cette mouture s'oxyde et se retrouve dans ta dose suivante, d'où un premier café du matin parfois plat. Deux parades : **purger** deux ou trois grammes avant de moudre la vraie dose si le moulin n'a pas servi depuis la veille, ou passer au **single dosing** (peser les grains à chaque tasse au lieu de remplir la trémie). C'est un peu plus long, mais les grains restent dans leur paquet à l'abri de l'air, et la mouture est toujours fraîche. Les moulins « à faible rétention » vantés dans les fiches produit visent précisément ce problème.
+La plupart des moulins gardent quelques grammes de mouture dans le mécanisme après usage. Cette mouture s'oxyde et se retrouve dans ta dose suivante, d'où un premier café du matin parfois plat. Deux parades : **purger** deux ou trois grammes avant de moudre la vraie dose si le moulin n'a pas servi depuis la veille, ou passer au single dosing (peser les grains à chaque tasse au lieu de remplir la trémie). C'est un peu plus long, mais les grains restent dans leur paquet à l'abri de l'air, et la mouture est toujours fraîche. Les moulins « à faible rétention » vantés dans les fiches produit visent précisément ce problème.
 
 ## Entretien : dix minutes par mois
 

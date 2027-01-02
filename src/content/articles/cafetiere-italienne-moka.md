@@ -43,7 +43,7 @@ faq:
     answer: "C'est presque toujours une question de feu trop fort ou de mouture trop fine. Utilise un feu doux à moyen, retire la cafetière du feu dès que le café commence à glouglouter fort, et choisis une mouture moyenne à moyennement fine, plus grossière que pour l'espresso."
 ---
 
-> Cette page aide à **choisir** une cafetière italienne (taille, aluminium ou inox, induction). Pour la **préparer** sans amertume, la méthode pas à pas est dans [réussir son café à la cafetière italienne](/articles/reussir-cafetiere-italienne-moka/).
+> Cette page aide à **choisir** une cafetière italienne (taille, aluminium ou inox, induction). Pour la préparer sans amertume, la méthode pas à pas est dans [réussir son café à la cafetière italienne](/articles/reussir-cafetiere-italienne-moka/).
 
 ## Pourquoi la moka reste un classique indétrônable
 
@@ -57,7 +57,7 @@ Le principe est purement physique. On remplit le réservoir inférieur d'eau jus
 
 Ce fonctionnement simple a une conséquence directe. La qualité du résultat dépend presque entièrement de trois choses que tu contrôles toi-même : la mouture, l'intensité du feu, et le moment où tu retires la cafetière.
 
-## Les critères qui comptent vraiment
+## Taille, matériau, compatibilité induction
 
 - **Le matériau** : l'aluminium classique chauffe vite et coûte peu cher, mais n'est pas compatible induction sans adaptateur ; l'inox est plus lourd, plus durable et souvent compatible induction nativement, pour un prix plus élevé.
 - **La compatibilité avec ta plaque de cuisson** : vérifie en particulier l'induction, qui exclut d'office l'aluminium pur sans fond spécial.
@@ -78,11 +78,11 @@ La taille d'une moka s'exprime en « tasses » italiennes, c'est-à-dire en peti
 
 Si tu hésites entre deux tailles, prends la plus petite : refaire une moka prend quelques minutes, alors qu'une grande moka utilisée pour une seule tasse oblige à jeter le reste ou à le réchauffer.
 
-## Comment choisir selon ton usage
+## Seul, à deux ou pour une tablée
 
 Si tu vis **seul et sur une plaque gaz ou électrique classique**, une moka aluminium 3 tasses reste le choix le plus simple et le plus économique : elle chauffe vite, coûte peu, et suffit largement pour un café le matin.
 
-Si ta cuisine est équipée d'une **plaque à induction** ou que tu sers régulièrement **plusieurs personnes**, oriente-toi vers un modèle plus grand avec un fond compatible induction. Le surcoût se justifie par la polyvalence : tu peux l'utiliser sur n'importe quelle plaque, aujourd'hui comme après un déménagement.
+Si ta cuisine est équipée d'une **plaque à induction** ou que tu sers régulièrement plusieurs personnes, oriente-toi vers un modèle plus grand avec un fond compatible induction. Le surcoût se justifie par la polyvalence : tu peux l'utiliser sur n'importe quelle plaque, aujourd'hui comme après un déménagement.
 
 Dans les deux cas, évite les très grandes tailles (9-12 tasses) si tu bois du café seul ou à deux : une moka mal remplie extrait mal, et le café ressort souvent fade ou déséquilibré.
 
@@ -92,7 +92,7 @@ Quelques réflexes simples évitent la plupart des ratés : remplis la base d'ea
 
 ## Aluminium ou inox : le vrai match
 
-Les deux matériaux donnent un bon café, mais pas la même expérience au quotidien.
+Les deux matériaux donnent un bon café, mais pas la même expérience.
 
 | | Aluminium | Inox |
 |---|---|---|

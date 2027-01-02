@@ -72,7 +72,7 @@ Un pichet trop petit pour la quantité de lait nécessaire oblige à remplir plu
 >
 > *En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.*
 
-## Inox ou revêtement antiadhésif : ce qui compte vraiment
+## Inox ou revêtement antiadhésif : ce qui compte
 
 L'acier inoxydable reste le matériau de référence, celui que l'on retrouve sur les pichets De'Longhi comme sur les modèles Sage. Il ne retient aucune odeur, résiste aux chocs du quotidien sur le plan de travail et se nettoie à l'éponge sans précaution particulière.
 
@@ -98,7 +98,7 @@ La hauteur du pichet par rapport à la tasse change aussi le résultat : versé 
 
 Un petit pichet, autour de 350 ml, demande moins de lait pour chaque essai et se manie avec moins d'inertie : le poignet corrige plus vite une trajectoire qui part de travers. C'est un bon format pour s'entraîner régulièrement sans gâcher un litre de lait à chaque séance.
 
-Une fois le geste acquis, un pichet plus grand devient plus confortable au quotidien, pour un cappuccino généreux ou pour ne pas avoir à remplir deux fois de suite quand plusieurs personnes attendent leur café. Beaucoup de baristas gardent d'ailleurs les deux formats, un petit pour s'exercer et un plus grand pour le service courant.
+Une fois le geste acquis, un pichet plus grand devient plus confortable, pour un cappuccino généreux ou pour ne pas avoir à remplir deux fois de suite quand plusieurs personnes attendent leur café. Beaucoup de baristas gardent d'ailleurs les deux formats, un petit pour s'exercer et un plus grand pour le service courant.
 
 > 🛒 **Pour compléter ton équipement**
 > Voir aussi les pichets gradués avec thermomètre, pratiques pour viser la bonne température sans deviner : [comparer les modèles sur Amazon](https://www.amazon.fr/s?k=pichet+lait+thermometre+inox&tag=moncafemaison04-21).
@@ -111,7 +111,7 @@ Le lait sèche vite et laisse un film qui finit par sentir mauvais s'il reste su
 
 Si ton pichet porte un revêtement antiadhésif, évite le tampon abrasif qui finit par le rayer, et vérifie sa compatibilité lave-vaisselle avant de l'y passer systématiquement : beaucoup de fabricants recommandent un lavage à la main pour préserver la couche intérieure.
 
-## Notre avis
+## Le pichet à prendre pour débuter le latte art
 
 Pour un usage quotidien à la maison, un pichet de 350 à 500 ml en inox avec un bec moyennement pointu couvre la plupart des besoins, qu'il s'agisse d'un cappuccino simple ou d'un essai de rosetta. Le thermomètre intégré est un vrai plus pour qui débute et cherche encore ses repères de température ; il devient moins utile une fois le geste maîtrisé à l'œil et au toucher du pichet.
 
@@ -120,4 +120,4 @@ Pour un usage quotidien à la maison, un pichet de 350 à 500 ml en inox avec un
 - [Mousseur à lait : réussir cappuccino et latte maison](/articles/meilleur-mousseur-lait/)
 - [Meilleure machine expresso](/articles/meilleure-machine-expresso/)
 - [Machine expresso avec broyeur intégré](/articles/machine-expresso-broyeur-integre/)
-- [Latte ou latte macchiato ? Les vraies différences](/articles/latte-macchiato-cappuccino-flat-white/)
+- [Latte ou latte macchiato ? Les différences](/articles/latte-macchiato-cappuccino-flat-white/)

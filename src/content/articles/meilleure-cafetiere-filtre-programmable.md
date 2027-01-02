@@ -47,7 +47,7 @@ Malgré la vogue des machines à capsules et à grains, la cafetière filtre gar
 
 C'est aussi le système le plus économique par tasse : pas de capsule à racheter, un filtre en papier ou réutilisable, et une consommation électrique modeste comparée à une machine à grains qui chauffe et moud à chaque utilisation.
 
-## Les critères qui comptent vraiment
+## Programmation, verseuse et température
 
 - **La programmation** : vérifie la plage horaire réglable (certaines machines se limitent à quelques heures à l'avance, d'autres vont jusqu'à 24h) et la simplicité de l'interface. Un écran clair évite les erreurs de réglage au réveil.
 - **Le type de carafe** : verre avec plaque chauffante (moins cher, mais le café continue de cuire et s'amertume) ou carafe isotherme en inox (garde la chaleur sans recuire le café, jusqu'à 4 heures sur la Subito de Moulinex).
@@ -61,13 +61,13 @@ C'est la décision la plus structurante. La plaque chauffante est plus répandue
 
 Pour un usage familial où le café reste dans la carafe un moment avant d'être entièrement bu, l'isotherme est presque toujours le choix le plus satisfaisant, malgré un tarif généralement un peu plus élevé.
 
-## Comment choisir selon ton usage
+## Une tasse le matin ou la cafetière pleine
 
 Si tu vis **seul ou à deux** et que tu bois le café rapidement après la préparation, une cafetière filtre simple avec plaque chauffante et petite capacité (6-8 tasses) suffit largement, pour un budget réduit.
 
 Si tu n'es **pas seul à la maison**, que le café reste dans la carafe une partie de la matinée, ou que tu veux profiter à fond de la fonction programmable pour te réveiller avec du café déjà prêt, privilégie une carafe isotherme et une capacité de 10-12 tasses minimum.
 
-Pour les **matins vraiment pressés**, la programmation 24h à l'avance est la fonction la plus utile : tu prépares tout la veille au soir en quelques minutes, et le café t'attend au réveil sans aucune manipulation.
+Pour les **matins pressés**, la programmation 24h à l'avance est la fonction la plus utile : tu prépares tout la veille au soir en quelques minutes, et le café t'attend au réveil sans aucune manipulation.
 
 ## Filtre papier ou filtre réutilisable
 

@@ -76,22 +76,22 @@ Presque jamais. Les moulins manuels utilisent très largement des meules conique
 
 Si tu veux un moulin pour un usage quotidien polyvalent, du filtre à l'espresso, sans viser la précision de compétition, un **moulin à meules coniques** coche toutes les cases : plus silencieux, moins de rétention à nettoyer, et un très large choix de modèles à tous les budgets. C'est le choix que nous recommandons par défaut pour la maison, détaillé dans notre guide du [meilleur moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/).
 
-Si tu bois presque exclusivement du **café filtre** et cherches la régularité la plus fine possible pour faire ressortir des arômes subtils sur des cafés de spécialité, un **moulin à meules plates** comme le Fellow Ode se justifie, au prix d'un entretien un peu plus attentif et d'un investissement généralement supérieur.
+Si tu bois presque exclusivement du **café filtre** et cherches la régularité la plus fine possible pour faire ressortir des arômes subtils sur des cafés de spécialité, un moulin à meules plates comme le Fellow Ode se justifie, au prix d'un entretien un peu plus attentif et d'un investissement généralement supérieur.
 
-Si l'espresso est ta priorité, les deux géométries fonctionnent, à condition que le moulin descende suffisamment fin et reste stable à ce réglage : notre guide du [meilleur moulin pour espresso](/articles/meilleur-moulin-pour-espresso/) détaille les critères qui comptent vraiment pour cet usage, indépendamment de la forme des meules.
+Si l'espresso est ta priorité, les deux géométries fonctionnent, à condition que le moulin descende suffisamment fin et reste stable à ce réglage : notre guide du [meilleur moulin pour espresso](/articles/meilleur-moulin-pour-espresso/) détaille les critères qui comptent pour cet usage, indépendamment de la forme des meules.
 
 > 🛒 **Pour une régularité maximale en café filtre**
 > Comparer les moulins électriques à meules plates, pensés pour le café filtre de spécialité : [voir les moulins à café à meules plates sur Amazon](https://www.amazon.fr/s?k=moulin+a+cafe+electrique+meules+plates&tag=moncafemaison04-21).
 >
 > *En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.*
 
-## Notre avis
+## Plate ou conique : notre verdict selon ta tasse
 
-À budget et usage domestique égal, les meules coniques restent le choix le plus sûr pour la grande majorité des foyers : elles couvrent le filtre comme l'espresso, chauffent moins et se nettoient plus facilement. Les meules plates valent leur prix pour qui concentre sa pratique sur le café filtre et veut en tirer le maximum de clarté aromatique, mais elles n'apportent pas un avantage décisif sur un usage mixte quotidien. Le vrai point à ne jamais transiger, quelle que soit la géométrie retenue, reste la présence de meules plutôt que de lames.
+À budget et usage domestique égal, les meules coniques restent le choix le plus sûr pour la grande majorité des foyers : elles couvrent le filtre comme l'espresso, chauffent moins et se nettoient plus facilement. Les meules plates valent leur prix pour qui concentre sa pratique sur le café filtre et veut en tirer le maximum de clarté aromatique, mais elles n'apportent pas un avantage décisif sur un usage mixte quotidien. Le point à ne jamais transiger, quelle que soit la géométrie retenue, reste la présence de meules plutôt que de lames.
 
 ## Pour aller plus loin
 
-- [Moulin à meules ou à lames : la vraie différence](/articles/moulin-cafe-meules-ou-lames/)
+- [Moulin à meules ou à lames : la différence](/articles/moulin-cafe-meules-ou-lames/)
 - [Bien choisir son moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/)
 - [Moulin à café manuel : lequel choisir ?](/articles/meilleur-moulin-cafe-manuel/)
 - [Moulin pour espresso : le guide pour bien choisir](/articles/meilleur-moulin-pour-espresso/)

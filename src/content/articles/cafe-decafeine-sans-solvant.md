@@ -40,7 +40,7 @@ Les procédés se distinguent donc surtout par le liquide utilisé et par ce qu'
 
 ### Avec solvant : acétate d'éthyle ou dichlorométhane
 
-La directive européenne sur les solvants d'extraction fixe ce qui est permis. L'**acétate d'éthyle** et le **dioxyde de carbone** figurent dans la liste des solvants utilisables selon les bonnes pratiques de fabrication, sans limite spécifique au café. Pour décaféiner le café et le thé, le texte autorise aussi, avec des limites de résidus :
+La directive européenne sur les solvants d'extraction fixe ce qui est permis. L'**acétate d'éthyle** et le dioxyde de carbone figurent dans la liste des solvants utilisables selon les bonnes pratiques de fabrication, sans limite spécifique au café. Pour décaféiner le café et le thé, le texte autorise aussi, avec des limites de résidus :
 
 | Solvant | Limite de résidu fixée |
 |---|---|
@@ -60,7 +60,7 @@ Le dioxyde de carbone figure lui-même dans la liste des solvants d'extraction a
 
 ## Ce que dit la loi sur le taux de caféine
 
-L'article 5 du décret n° 91-340 réserve la dénomination « café décaféiné » au produit obtenu en retirant la caféine du café torréfié, ou en torréfiant du café vert décaféiné. Sa teneur en caféine anhydre ne doit pas dépasser **0,1 %** du produit supposé sec. Concrètement, 1 kg de café décaféiné contient au plus 1 g de caféine, mesuré à sec. Ce plafond vaut pour tous les procédés, avec ou sans solvant : à l'étiquette, un décaféiné à l'eau n'est pas « plus décaféiné » qu'un autre.
+L'article 5 du décret n° 91-340 réserve la dénomination « café décaféiné » au produit obtenu en retirant la caféine du café torréfié, ou en torréfiant du café vert décaféiné. Sa teneur en caféine anhydre ne doit pas dépasser **0,1 %** du produit supposé sec. 1 kg de café décaféiné contient au plus 1 g de caféine, mesuré à sec. Ce plafond vaut pour tous les procédés, avec ou sans solvant : à l'étiquette, un décaféiné à l'eau n'est pas « plus décaféiné » qu'un autre.
 
 ## Quelle marque de café décaféiné sans solvant choisir
 

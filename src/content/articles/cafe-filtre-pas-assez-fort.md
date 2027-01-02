@@ -20,7 +20,7 @@ faq:
   - question: "Pourquoi mon café filtre a-t-il un goût d'eau ?"
     answer: "C'est presque toujours un problème de ratio ou d'écoulement : trop d'eau pour la dose de café, une mouture trop grossière qui laisse l'eau filer vite, ou une eau qui n'était pas assez chaude pour bien extraire. Commence par vérifier la dose à la balance, c'est le réglage qui a le plus d'impact."
   - question: "Faut-il mettre plus de café ou moins d'eau pour un café plus fort ?"
-    answer: "Les deux reviennent au même, mais ajuster le café est plus simple à reproduire : garde ta quantité d'eau et augmente la dose de café par paliers de 1 à 2 g, en repesant chaque fois. Change un seul réglage à la fois pour savoir ce qui a vraiment corrigé la tasse."
+    answer: "Les deux reviennent au même, mais ajuster le café est plus simple à reproduire : garde ta quantité d'eau et augmente la dose de café par paliers de 1 à 2 g, en repesant chaque fois. Change un seul réglage à la fois pour savoir ce qui a corrigé la tasse."
   - question: "Une mouture plus fine suffit-elle à corriger un café trop léger ?"
     answer: "Souvent, mais pas toujours. Une mouture plus fine ralentit l'écoulement et augmente l'extraction, ce qui aide si le café est fade. Si la dose est trop faible au départ, affiner la mouture masque un peu le problème sans le résoudre : vérifie d'abord le poids de café avant de toucher au moulin."
 draft: false
@@ -56,7 +56,7 @@ Une cafetière entartrée chauffe moins bien et moins vite : les dépôts de cal
 
 ## La méthode pour corriger, sans tout changer d'un coup
 
-Change **un seul réglage à la fois**, dans cet ordre de priorité : la dose d'abord (c'est le levier le plus puissant), puis la mouture, puis la température ou l'entretien si la machine a plus d'un an sans détartrage. Note ce que tu changes et goûte avant de toucher au réglage suivant : c'est la seule façon de savoir ce qui a vraiment corrigé la tasse, et de retrouver ce repère la prochaine fois.
+Change **un seul réglage à la fois**, dans cet ordre de priorité : la dose d'abord (c'est le levier le plus puissant), puis la mouture, puis la température ou l'entretien si la machine a plus d'un an sans détartrage. Note ce que tu changes et goûte avant de toucher au réglage suivant : c'est la seule façon de savoir ce qui a corrigé la tasse, et de retrouver ce repère la prochaine fois.
 
 ## Pour aller plus loin
 

@@ -156,9 +156,7 @@ faq:
 ## Structure du corps
 
 - **800 mots minimum** de contenu utile.
-- 4 à 6 titres `##`, ex. : `## Pourquoi [le sujet] compte dans la tasse`,
-  `## Les critères qui comptent vraiment`, `## Comment choisir selon ton usage`,
-  puis une fin variée selon le sujet (intertitre propre au sujet comme « Notre choix selon ton budget », checklist, ou paragraphe final sans intertitre) : jamais de `## Conclusion` ni de `## En résumé` systématiques.
+- 4 à 6 titres `##` (h2), formulés naturellement et propres au sujet : jamais le même plan d'un article à l'autre. Exemples : « Réservoir, tasses par cycle, arrêt automatique » plutôt que « Les critères qui comptent », « Seul, en couple ou en famille » plutôt que « Comment choisir selon ton usage ». Fin variée (intertitre lié au sujet, checklist, paragraphe final sans intertitre), jamais de `## Conclusion`, `## En résumé`, `## Ce qu'il faut retenir` ou `## Notre avis` systématiques. Voir « Pas de moule répété » dans ROUTINE.md.
 - Ponctuation : jamais de tiret long (—) ni de demi-cadratin (–) comme ponctuation ; virgule, deux-points ou parenthèses à la place.
 - Ton : tutoiement, direct, honnête, sans jargon marketing. On assume les
   compromis. **Ne jamais inventer** de chiffres précis (prix, notes) invérifiables.
@@ -194,7 +192,7 @@ En dernier recours seulement : `products: []` + une ligne
 - **N'ajoute pas de bloc `comparison`.** Ce format a été abandonné (il
   comparait deux SKU précis, ce qui devenait faux dès que l'un des deux
   changeait de prix ou de stock). Compare des approches en prose dans
-  `## Comment choisir selon ton usage` plutôt que deux produits nommés.
+  une section sur les usages (intertitre propre au sujet) plutôt que deux produits nommés.
 
 ## Règle images (couverture + produits : tout est géré en local)
 

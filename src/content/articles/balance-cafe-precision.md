@@ -46,7 +46,7 @@ On sous-estime la balance parce qu'elle n'a rien de spectaculaire. Pourtant, c'e
 
 Peser le café (et l'eau) permet de fixer un ratio et de le retrouver à chaque fois : par exemple 18 g de café pour environ 36 g d'espresso (ratio 1:2), ou 15 g pour 240 ml en filtre. Une fois le bon ratio trouvé, on le reproduit : fini les cafés parfaits « par hasard » et les ratés inexpliqués.
 
-## Les critères qui comptent
+## Précision, réactivité et minuterie
 
 - **La précision** : 0,1 g pour l'espresso, 1 g suffit pour le filtre ; une 0,1 g reste polyvalente
 - **La minuterie intégrée** : voir masse et temps ensemble simplifie beaucoup les réglages
@@ -54,7 +54,7 @@ Peser le café (et l'eau) permet de fixer un ratio et de le retrouver à chaque 
 - **La taille du plateau** : il doit accueillir une tasse ou une carafe, voire tenir sous un porte-filtre
 - **L'alimentation** : rechargeable (USB) évite les piles ; pratique pour un usage quotidien
 
-## Comment choisir selon ton usage
+## Filtre, espresso ou French press : la balance qu'il te faut
 
 Pour un usage **polyvalent** (filtre, French press, espresso occasionnel), une balance 0,1 g avec minuterie et bon plateau couvre tous les besoins et rend service au-delà du café. C'est aussi un cadeau utile et peu coûteux pour un amateur de café ; d'autres pistes dans nos [idées cadeaux café par budget](/articles/idees-cadeaux-cafe-par-budget/).
 
@@ -76,7 +76,7 @@ Retiens un principe : on pèse **l'eau aussi**, pas seulement le café. 1 ml d'e
 
 ## Utiliser la balance sous une machine expresso
 
-C'est l'usage le plus exigeant. Pose la balance sur le plateau d'égouttage, la tasse dessus, fais la **tare**, puis lance l'extraction et le chrono **en même temps** (les balances avec minuterie automatique démarrent à la première goutte). Arrête l'extraction quand la balance approche du poids cible **moins 2 à 3 grammes** : le café continue de couler une seconde ou deux après l'arrêt de la pompe. Note le trio « dose, poids en tasse, temps » : c'est lui que tu ajustes en changeant la mouture, comme on l'explique dans [réussir son espresso à la maison](/articles/reussir-espresso-maison/). Si la balance ne passe pas sous le porte-filtre, un modèle **fin** (moins de 2 cm) ou une petite balance « de poche » pour bijoutier dépanne très bien, à condition qu'elle réagisse vite. Une fois la dose pesée, le tassage fait le reste : notre guide du [tamper](/articles/tamper-espresso-bien-choisir/) explique comment bien le choisir.
+C'est l'usage le plus exigeant. Pose la balance sur le plateau d'égouttage, la tasse dessus, fais la **tare**, puis lance l'extraction et le chrono en même temps (les balances avec minuterie automatique démarrent à la première goutte). Arrête l'extraction quand la balance approche du poids cible moins 2 à 3 grammes : le café continue de couler une seconde ou deux après l'arrêt de la pompe. Note le trio « dose, poids en tasse, temps » : c'est lui que tu ajustes en changeant la mouture, comme on l'explique dans [réussir son espresso à la maison](/articles/reussir-espresso-maison/). Si la balance ne passe pas sous le porte-filtre, un modèle fin (moins de 2 cm) ou une petite balance « de poche » pour bijoutier dépanne très bien, à condition qu'elle réagisse vite. Une fois la dose pesée, le tassage fait le reste : notre guide du [tamper](/articles/tamper-espresso-bien-choisir/) explique comment bien le choisir.
 
 ## Les erreurs qui faussent la pesée
 
@@ -88,7 +88,7 @@ C'est l'usage le plus exigeant. Pose la balance sur le plateau d'égouttage, la 
 
 ## Balance de cuisine ou balance à café ?
 
-Une bonne balance de cuisine au gramme près, avec tare et plateau assez large, suffit pour le filtre et la French press. Les balances « à café » ajoutent trois choses : une **minuterie** intégrée (souvent automatique), une **réactivité** élevée (l'affichage suit le flux en temps réel, indispensable pour l'espresso), et un **format** adapté aux plateaux de machine. Si tu bois surtout du filtre, la balance de cuisine que tu as déjà fera l'affaire ; si tu tires des espressos chaque jour, la balance dédiée se rentabilise en cafés non gâchés. Pour l'espresso, la précision au **0,1 g** est la seule caractéristique qui ne se négocie pas.
+Une bonne balance de cuisine au gramme près, avec tare et plateau assez large, suffit pour le filtre et la French press. Les balances « à café » ajoutent trois choses : une **minuterie** intégrée (souvent automatique), une réactivité élevée (l'affichage suit le flux en temps réel, indispensable pour l'espresso), et un format adapté aux plateaux de machine. Si tu bois surtout du filtre, la balance de cuisine que tu as déjà fera l'affaire ; si tu tires des espressos chaque jour, la balance dédiée se rentabilise en cafés non gâchés. Pour l'espresso, la précision au 0,1 g est la seule caractéristique qui ne se négocie pas.
 
 ## Peser un café filtre ou une French press, geste par geste
 
@@ -99,7 +99,7 @@ Sans machine expresso, la balance sert à doser la mouture puis à suivre l'eau 
 3. Lance le chrono et verse une trentaine de grammes d'eau, soit environ le double du poids de café, pour la pré-infusion (le « bloom »). Attends 30 à 45 secondes.
 4. Verse le reste en plusieurs fois jusqu'à **240 g**, en visant une fin d'écoulement autour de 3 minutes. Le détail du versement est dans [réussir son café filtre](/articles/reussir-cafe-filtre-v60/), et le reste du matériel à réunir (dripper, filtres, bouilloire) est listé dans notre [kit pour débuter le pour-over](/articles/kit-v60-pour-over-debuter/).
 
-En French press, c'est encore plus simple : tare la carafe, pèse **30 g** de mouture grossière, refais la tare, verse **450 g** d'eau et lance les 4 minutes. La marche à suivre complète est dans [réussir sa French press](/articles/reussir-french-press-piston/).
+En French press, c'est encore plus simple : tare la carafe, pèse **30 g** de mouture grossière, refais la tare, verse 450 g d'eau et lance les 4 minutes. La marche à suivre complète est dans [réussir sa French press](/articles/reussir-french-press-piston/).
 
 Pèse de préférence les **grains avant de moudre** : c'est plus propre qu'une cuillère de mouture qui s'éparpille sur le plateau, et la dose reste juste à condition de récupérer toute la mouture en sortie de moulin.
 

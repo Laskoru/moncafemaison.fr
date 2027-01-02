@@ -35,6 +35,14 @@ Corps en français, titres `##` / `###`, 3 à 4 liens internes `/articles/<slug>
 
 Phrases de longueur variée, dont des courtes. Pas d'énumérations en trois temps à répétition. Pas de question rhétorique suivie de sa réponse. Pas d'introduction qui reformule le titre. Du gras seulement sur l'essentiel. Des exemples précis (situations, mesures, modèles) plutôt que des généralités. Un avis tranché et argumenté quand le sujet s'y prête. Écris comme un rédacteur qui connaît son sujet et parle à son lecteur, pas comme une fiche.
 
+**Pas de moule répété (audit du 02/01/2027)** : un lecteur qui ouvre deux articles du site ne doit pas retrouver le même plan.
+- Intertitres propres au sujet, jamais de gabarit : pas de « Les critères qui comptent (vraiment) », « Comment choisir selon ton usage », « Ce qu'il faut retenir », « Notre avis », « Notre choix », « Les erreurs à éviter », « Les idées reçues », « Avant de signer le devis », « Un exemple daté ». Écris plutôt « Réservoir, tasses par cycle, arrêt automatique », « Pourquoi un œuf poché s'étale », « Une PS5 achetée le 28 novembre : les échéances ».
+- Fin d'article variée : un intertitre lié au sujet, une checklist, un paragraphe de conclusion sans titre, ou rien si tout est dit.
+- Tics à éviter : « vraiment » (deux fois au plus par article, jamais dans un intertitre), « au quotidien », « le vrai problème / la vraie question / le vrai critère », « Concrètement, » en début de phrase, « essentiel ».
+- Gras : un passage au plus par paragraphe ; dans une liste, seul l'intitulé « **X** : » peut être en gras, et pas dans toutes les listes.
+- FAQ seulement quand de vraies questions de recherche la justifient (2 à 4 questions), pas par habitude. Longueur : une question simple se règle en 500 à 800 mots.
+- Ne change pas `updatedDate` pour une retouche de forme : seulement quand le fond change.
+
 ## 5. Sources solides
 
 Directive d'Hugo du 27/09/2026 : des articles solides, avec des sources solides.

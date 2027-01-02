@@ -33,7 +33,7 @@ sources:
     url: "https://www.home-appliances.philips/fr/fr/p/CA6500_60"
 faq:
   - question: "Un mousseur chauffant ou un simple fouet portable ?"
-    answer: "Le pichet chauffant fait tout en une étape (chauffer + mousser) et gère la mousse froide : c'est le plus pratique au quotidien. Le fouet portable est minuscule et bon marché, mais il faut chauffer le lait à part. Choisis selon la place et le budget."
+    answer: "Le pichet chauffant fait tout en une étape (chauffer + mousser) et gère la mousse froide : c'est le plus pratique. Le fouet portable est minuscule et bon marché, mais il faut chauffer le lait à part. Choisis selon la place et le budget."
   - question: "Quel lait mousse le mieux ?"
     answer: "Le lait entier donne la mousse la plus onctueuse grâce à sa teneur en matières grasses et en protéines. Les laits demi-écrémés moussent aussi, un peu moins riche. Côté végétal, les boissons « barista » (avoine, soja) sont formulées pour bien mousser, contrairement aux versions classiques."
   - question: "Peut-on faire du latte art avec un mousseur automatique ?"
@@ -57,7 +57,7 @@ Si tu aimes les cappuccinos, lattes et autres boissons lactées, le mousseur à 
 
 C'est aussi l'un des accessoires les plus abordables : de quelques euros pour un fouet portable à un budget modéré pour un pichet chauffant tout-en-un. Le bon choix dépend surtout de ta place sur le plan de travail et de ta fréquence d'utilisation.
 
-## Les critères qui comptent
+## Texture de mousse, lait chaud ou froid, nettoyage
 
 - **Chauffant ou non** : un pichet chauffant fait tout seul ; un fouet portable suppose un lait déjà chaud
 - **Mousse chaude ET froide** : utile pour les boissons glacées en été
@@ -65,17 +65,17 @@ C'est aussi l'un des accessoires les plus abordables : de quelques euros pour un
 - **La facilité de nettoyage** : un intérieur antiadhésif se rince en un instant
 - **Le bruit et la rapidité** : les bons modèles moussent vite et discrètement
 
-## Comment choisir selon ton usage
+## Électrique, manuel ou buse vapeur ?
 
-Pour un usage **régulier et confortable**, le pichet chauffant tout-en-un est le plus pratique : tu verses le lait, tu appuies, il chauffe et mousse seul, y compris en version froide. C'est le choix qui rend le plus service au quotidien.
+Pour un usage **régulier et confortable**, le pichet chauffant tout-en-un est le plus pratique : tu verses le lait, tu appuies, il chauffe et mousse seul, y compris en version froide. C'est le choix qui rend le plus service.
 
 Pour un usage **occasionnel ou un petit budget**, le fouet portable suffit : il ne chauffe pas, mais fait une mousse correcte sur un lait déjà tiède, et se range dans un tiroir. Idéal pour dépanner ou tester avant d'investir.
 
 ## Quel lait pour une belle mousse ?
 
-Le mousseur ne fait pas tout : la mousse dépend d'abord du lait. Ce sont les **protéines** qui emprisonnent l'air et les **matières grasses** qui donnent l'onctuosité. Le lait entier reste la valeur sûre : mousse dense, brillante, qui tient dans la tasse. Le demi-écrémé mousse davantage mais plus sec, avec de grosses bulles qui retombent vite. Les laits « barista » sont formulés pour mieux mousser : pratique, mais pas indispensable.
+Le mousseur ne fait pas tout : la mousse dépend d'abord du lait. Ce sont les **protéines** qui emprisonnent l'air et les matières grasses qui donnent l'onctuosité. Le lait entier reste la valeur sûre : mousse dense, brillante, qui tient dans la tasse. Le demi-écrémé mousse davantage mais plus sec, avec de grosses bulles qui retombent vite. Les laits « barista » sont formulés pour mieux mousser : pratique, mais pas indispensable.
 
-Côté végétal, tout ne se vaut pas : les boissons à l'**avoine**, au **soja** ou à l'amande moussent correctement en version « barista », alors que les versions classiques donnent souvent une mousse fragile qui retombe vite. Si tu tiens à une alternative végétale, prends la mention « barista » sur l'emballage, et chauffe un peu moins : De'Longhi conseille 55 à 60 °C pour les boissons végétales.
+Côté végétal, tout ne se vaut pas : les boissons à l'**avoine**, au soja ou à l'amande moussent correctement en version « barista », alors que les versions classiques donnent souvent une mousse fragile qui retombe vite. Si tu tiens à une alternative végétale, prends la mention « barista » sur l'emballage, et chauffe un peu moins : De'Longhi conseille 55 à 60 °C pour les boissons végétales.
 
 Dernier point, souvent ignoré : pars toujours d'un **lait bien froid**. Il laisse plus de temps à l'air de s'incorporer avant que la chaleur ne fige les protéines.
 
@@ -89,7 +89,7 @@ Dernier point, souvent ignoré : pars toujours d'un **lait bien froid**. Il lais
 
 ## Mousseur ou buse vapeur ?
 
-Si ta machine possède une buse vapeur, tu peux te demander à quoi sert un mousseur à part. La différence tient à la texture : la buse vapeur, bien maîtrisée, produit une **micro-mousse** soyeuse, celle qui permet le latte art. Mais elle demande de l'apprentissage, du bruit, et un nettoyage immédiat après chaque usage. Le mousseur électrique donne une mousse plus aérée, un peu moins fine, mais **régulière dès le premier essai** et sans technique. Pour un cappuccino du matin, la différence en tasse est minime ; pour dessiner un cœur dans un latte, la buse reste reine.
+Si ta machine possède une buse vapeur, tu peux te demander à quoi sert un mousseur à part. La différence tient à la texture : la buse vapeur, bien maîtrisée, produit une **micro-mousse** soyeuse, celle qui permet le latte art. Mais elle demande de l'apprentissage, du bruit, et un nettoyage immédiat après chaque usage. Le mousseur électrique donne une mousse plus aérée, un peu moins fine, mais régulière dès le premier essai et sans technique. Pour un cappuccino du matin, la différence en tasse est minime ; pour dessiner un cœur dans un latte, la buse reste reine.
 
 ## Entretien : la règle des 30 secondes
 
@@ -117,7 +117,7 @@ Si la mousse ne monte pas ou s'effondre aussitôt alors que le lait n'est pas en
 - **Des piles fatiguées** dans un fouet portable : il tourne moins vite, et la mousse reste molle.
 - **Un pichet qui refuse de redémarrer** juste après un cycle : c'est souvent sa sécurité contre la surchauffe. Laisse-le refroidir quelques minutes avant la tasse suivante.
 
-## Ce qu'il faut retenir
+## Pour une mousse réussie à chaque fois
 
 Le mousseur à lait est l'accessoire simple qui transforme le café du matin en cappuccino ou latte réussi. Pichet chauffant pour la simplicité complète, fouet portable pour le minimalisme : dans les deux cas, pense au lait entier (ou « barista ») pour la meilleure mousse.
 
@@ -127,5 +127,5 @@ Le mousseur à lait est l'accessoire simple qui transforme le café du matin en 
 - [Machine à café automatique haut de gamme](/articles/machine-cafe-automatique-haut-gamme/)
 - [Machine à capsules ou à grains ?](/articles/machine-capsules-vs-machine-grains/)
 - [Idées cadeaux café : notre sélection par budget](/articles/idees-cadeaux-cafe-par-budget/)
-- [Latte ou latte macchiato ? Les vraies différences](/articles/latte-macchiato-cappuccino-flat-white/)
+- [Latte ou latte macchiato ? Les différences](/articles/latte-macchiato-cappuccino-flat-white/)
 - [Pichet à lait pour latte art : comment bien le choisir](/articles/pichet-lait-latte-art/)

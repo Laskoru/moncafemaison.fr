@@ -32,19 +32,19 @@ faq:
     answer: "Un foyer à induction ne détecte que les récipients compatibles et assez larges : une petite moka peut ne pas être reconnue. Utilise le plus petit foyer de la plaque (la notice indique le diamètre minimal) ou pose la cafetière sur un disque adaptateur pour induction ; avec une moka en aluminium, ce disque est de toute façon indispensable."
 ---
 
-> Cette page détaille les **gestes** pour un café moka sans amertume. Pour **choisir** la cafetière elle-même (taille, aluminium ou inox), voir [quelle cafetière italienne choisir](/articles/cafetiere-italienne-moka/).
+> Cette page détaille les **gestes** pour un café moka sans amertume. Pour choisir la cafetière elle-même (taille, aluminium ou inox), voir [quelle cafetière italienne choisir](/articles/cafetiere-italienne-moka/).
 
 ## Le classique increvable, souvent maltraité
 
-La cafetière italienne (la fameuse **moka**, inventée par Bialetti en 1933) donne un café **corsé et généreux** pour un investissement minime, sans électricité. Le problème, c'est qu'on l'utilise presque toujours mal : feu trop fort, café tassé, cafetière oubliée sur la plaque… et on obtient un breuvage amer et brûlé qu'on croit « normal ». Il ne l'est pas. Avec trois bons gestes, la même cafetière sort un café rond et parfumé.
+La cafetière italienne (la fameuse **moka**, inventée par Bialetti en 1933) donne un café corsé et généreux pour un investissement minime, sans électricité. Le problème, c'est qu'on l'utilise presque toujours mal : feu trop fort, café tassé, cafetière oubliée sur la plaque… et on obtient un breuvage amer et brûlé qu'on croit « normal ». Il ne l'est pas. Avec trois bons gestes, la même cafetière sort un café rond et parfumé.
 
-Le principe : la vapeur formée dans la base pousse l'**eau chaude** à travers la mouture, vers le réservoir du haut. Tout se joue sur la **température** et sur le fait de ne pas contrarier ce passage.
+Le principe : la vapeur formée dans la base pousse l'**eau chaude** à travers la mouture, vers le réservoir du haut. Tout se joue sur la température et sur le fait de ne pas contrarier ce passage.
 
 ## 1. La bonne mouture (et surtout pas tassée)
 
-Vise une **mouture moyenne-fine**, entre le sel de table de l'espresso et le gros sel fin (type sel casher) du filtre : un peu plus grossière que l'espresso. Trop fine, elle bouche le filtre, la pression grimpe et le café surchauffe ; trop grossière, la tasse est fade. Comme toujours, une **mouture fraîche et régulière** améliore nettement la tasse (voir [quel moulin pour cafetière italienne](/articles/moulin-cafe-pour-cafetiere-italienne/) ou, plus largement, [comment choisir son moulin](/articles/meilleur-moulin-cafe-electrique/)).
+Vise une **mouture moyenne-fine**, entre le sel de table de l'espresso et le gros sel fin (type sel casher) du filtre : un peu plus grossière que l'espresso. Trop fine, elle bouche le filtre, la pression grimpe et le café surchauffe ; trop grossière, la tasse est fade. Comme toujours, une mouture fraîche et régulière améliore nettement la tasse (voir [quel moulin pour cafetière italienne](/articles/moulin-cafe-pour-cafetiere-italienne/) ou, plus largement, [comment choisir son moulin](/articles/meilleur-moulin-cafe-electrique/)).
 
-Remplis le filtre **en petit dôme** et égalise du doigt, **sans jamais tasser**. Contrairement à l'espresso, ici l'eau doit traverser librement : tasser ne fait qu'augmenter la surchauffe.
+Remplis le filtre **en petit dôme** et égalise du doigt, sans jamais tasser. Contrairement à l'espresso, ici l'eau doit traverser librement : tasser ne fait qu'augmenter la surchauffe.
 
 ## 2. De l'eau déjà chaude dans la base
 
@@ -52,19 +52,19 @@ Bialetti indique de remplir la base d'eau à température ambiante, jusqu'à la 
 
 ## 3. Feu doux, et surveiller la montée
 
-Pose la cafetière sur un **feu doux à modéré**, couvercle fermé comme le demande la notice Bialetti, et reste à côté : la notice demande de surveiller l'appareil pendant qu'il chauffe. Le café monte dans la colonne centrale, d'abord en un filet sombre, puis plus clair et mousseux. **Dès que ça gargouille**, c'est fini : **retire la cafetière du feu** en la tenant par la poignée. Pour stopper net l'extraction, tu peux passer la **base sous un filet d'eau froide** quelques secondes. Remue le café du haut (la première goulée est plus concentrée que la fin) et sers aussitôt.
+Pose la cafetière sur un **feu doux à modéré**, couvercle fermé comme le demande la notice Bialetti, et reste à côté : la notice demande de surveiller l'appareil pendant qu'il chauffe. Le café monte dans la colonne centrale, d'abord en un filet sombre, puis plus clair et mousseux. Dès que ça gargouille, c'est fini : retire la cafetière du feu en la tenant par la poignée. Pour stopper net l'extraction, tu peux passer la base sous un filet d'eau froide quelques secondes. Remue le café du haut (la première goulée est plus concentrée que la fin) et sers aussitôt.
 
 ## La méthode, pas à pas
 
 1. Remplis la **base** d'eau (déjà chaude si tu suis l'astuce ci-dessus) jusqu'à la valve.
-2. Remplis le **filtre** de mouture moyenne, en dôme, **sans tasser**.
+2. Remplis le **filtre** de mouture moyenne, en dôme, sans tasser.
 3. Assemble (avec un torchon, c'est chaud) et pose sur **feu doux**, couvercle fermé.
 4. Reste à côté : **dès le gargouillis**, retire du feu.
 5. Refroidis la base sous l'eau, **remue** le café du haut, sers immédiatement.
 
 ## Induction, entretien : deux points pratiques
 
-Les moka classiques sont en **aluminium** et ne fonctionnent donc **pas sur induction** (sauf modèle inox ou avec un disque adaptateur). Pour l'entretien, on rince à l'eau **claire, sans savon** : le film qui se dépose protège le goût, et le détergent laisse un arrière-goût. On sèche bien toutes les pièces, et on remplace le **joint** quand il durcit (sinon la montée se fait mal). Pour comparer les modèles et les tailles, voir notre guide [bien choisir sa cafetière italienne](/articles/cafetiere-italienne-moka/).
+Les moka classiques sont en **aluminium** et ne fonctionnent donc pas sur induction (sauf modèle inox ou avec un disque adaptateur). Pour l'entretien, on rince à l'eau claire, sans savon : le film qui se dépose protège le goût, et le détergent laisse un arrière-goût. On sèche bien toutes les pièces, et on remplace le joint quand il durcit (sinon la montée se fait mal). Pour comparer les modèles et les tailles, voir notre guide [bien choisir sa cafetière italienne](/articles/cafetiere-italienne-moka/).
 
 ## Les erreurs classiques
 
@@ -75,7 +75,7 @@ Les moka classiques sont en **aluminium** et ne fonctionnent donc **pas sur indu
 
 ## Quelle taille de moka, et pourquoi on ne fait pas « à moitié »
 
-Les tailles sont exprimées en « tasses » italiennes, de petites tasses à café bien plus petites qu'un mug. Le piège, c'est qu'une moka **ne se remplit pas à moitié** : le filtre doit être plein et la base remplie jusqu'à la valve, sinon la pression monte mal et le café est raté. Choisis donc la taille en fonction de ce que tu bois **à chaque fois**, pas de ton maximum occasionnel. Beaucoup de foyers finissent avec deux mokas : une petite pour le café solo, une grande pour le week-end.
+Les tailles sont exprimées en « tasses » italiennes, de petites tasses à café bien plus petites qu'un mug. Le piège, c'est qu'une moka **ne se remplit pas à moitié** : le filtre doit être plein et la base remplie jusqu'à la valve, sinon la pression monte mal et le café est raté. Choisis donc la taille en fonction de ce que tu bois à chaque fois, pas de ton maximum occasionnel. Beaucoup de foyers finissent avec deux mokas : une petite pour le café solo, une grande pour le week-end.
 
 Le dosage, lui, ne demande pas de balance : un filtre rempli à ras, égalisé sans tasser, correspond à la bonne quantité pour sa base.
 
@@ -98,10 +98,10 @@ Une moka neuve sent le métal et donne un premier café désagréable. Avant de 
 | Rien ne monte | Filtre bouché, mouture trop fine ou tassée, ou base remplie au-dessus de la valve | Couper le feu et laisser refroidir complètement avant d'ouvrir, puis brosser le filtre, moudre plus gros, respecter le niveau et vérifier que la valve n'est pas entartrée |
 | Le café est amer même à feu doux | Cafetière laissée sur le feu après la montée | Retirer dès le gargouillis, refroidir la base |
 
-Le **joint en caoutchouc** et la **plaque filtre** du haut sont des pièces d'usure : Bialetti conseille de changer le joint au moins une fois par an. Ils se trouvent facilement pour les marques classiques, un argument de plus pour choisir une moka d'une marque établie plutôt qu'un modèle sans nom.
+Le **joint en caoutchouc** et la plaque filtre du haut sont des pièces d'usure : Bialetti conseille de changer le joint au moins une fois par an. Ils se trouvent facilement pour les marques classiques, un argument de plus pour choisir une moka d'une marque établie plutôt qu'un modèle sans nom.
 
 > **L'essentiel à retenir**
-> Pour une moka réussie : mouture **moyenne non tassée**, **eau** jusqu'à la valve (déjà chaude pour aller plus vite), **feu doux**, et on **retire du feu dès le gargouillis** (base refroidie sous l'eau pour stopper l'extraction). Rinçage à l'eau claire, joint à surveiller. Trois gestes, et le café passe de « brûlé » à « rond et parfumé ».
+> Pour une moka réussie : mouture moyenne non tassée, eau jusqu'à la valve (déjà chaude pour aller plus vite), feu doux, et on retire du feu dès le gargouillis (base refroidie sous l'eau pour stopper l'extraction). Rinçage à l'eau claire, joint à surveiller. Trois gestes, et le café passe de « brûlé » à « rond et parfumé ».
 
 ## Pour aller plus loin
 

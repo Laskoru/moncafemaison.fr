@@ -54,7 +54,7 @@ Ce qui explique son succès : la rapidité (moins de deux minutes du début à l
 
 Les deux méthodes utilisent exactement le même matériel : seul l'enchaînement des étapes change.
 
-## Les critères qui comptent avant d'acheter
+## Filtres, taille et matière de l'AeroPress
 
 - **Filtres papier ou filtres métal réutilisables** : le filtre papier donne une tasse plus propre en bouche, sans sédiment ; le filtre métal (réutilisable, en inox à mailles fines) laisse passer davantage d'huiles et de fines particules, pour un café plus texturé mais un peu plus trouble.
 - **Format classique ou format Go** : le modèle Go intègre un mug de transport qui sert aussi de rangement pour le piston, les filtres et la cuillère doseuse, un vrai avantage pour qui voyage souvent, au prix d'un léger surcoût.

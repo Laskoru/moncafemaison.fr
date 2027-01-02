@@ -92,5 +92,5 @@ Un code-barres sale, une tête mal verrouillée ou un bac à capsules plein expl
 
 - [Cafetière Nespresso qui clignote : les voyants expliqués](/articles/cafetiere-nespresso-qui-clignote/)
 - [Machine à capsules ou machine à grains](/articles/machine-capsules-vs-machine-grains/)
-- [Machine à café qui prend toutes les capsules : ce qui existe vraiment](/articles/machine-cafe-toutes-les-capsules/)
+- [Machine à café qui prend toutes les capsules : ce qui existe](/articles/machine-cafe-toutes-les-capsules/)
 - [Meilleur détartrant pour machine à café](/articles/meilleur-detartrant-machine-a-cafe/)

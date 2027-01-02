@@ -28,13 +28,13 @@ faq:
 draft: false
 ---
 
-Avec un kilo de café, on fait environ **100 expressos simples** à 10 g la dose, ou **55 doubles** à 18 g. En café filtre, le même kilo donne autour de **125 tasses** de 125 ml, et en cafetière à piston une soixantaine de grandes tasses. Le chiffre exact dépend de la dose que tu mets, pas de la machine : c'est pour ça qu'on raisonne en grammes par tasse.
+Avec un kilo de café, on fait environ **100 expressos simples** à 10 g la dose, ou 55 doubles à 18 g. En café filtre, le même kilo donne autour de 125 tasses de 125 ml, et en cafetière à piston une soixantaine de grandes tasses. Le chiffre exact dépend de la dose que tu mets, pas de la machine : c'est pour ça qu'on raisonne en grammes par tasse.
 
 Les doses ci-dessous sont celles de notre [calculateur de dosage](/calculateur-dosage-cafe/), complétées par les repères d'organismes et de fabricants. Ce sont des points de départ : si tu doses plus fort, le nombre de tasses baisse d'autant.
 
 ## Combien d'expresso peut-on faire avec un kilo de café
 
-En expresso, deux repères coexistent. Notre calculateur retient environ **10 g** pour un expresso de 30 ml, au ratio de 1 pour 3. Sage, de son côté, annonce une dose de **18 g** dans le porte-filtre de 54 mm de sa Barista Express, ce qui correspond à un expresso double. La National Coffee Association donne un ratio de **1 pour 2** au poids : 1 g de café sec pour 2 g d'expresso en tasse, extrait en 20 à 30 secondes. Une dose de 18 g donne donc environ 36 g d'expresso.
+En expresso, deux repères coexistent. Notre calculateur retient environ **10 g** pour un expresso de 30 ml, au ratio de 1 pour 3. Sage, de son côté, annonce une dose de 18 g dans le porte-filtre de 54 mm de sa Barista Express, ce qui correspond à un expresso double. La National Coffee Association donne un ratio de 1 pour 2 au poids : 1 g de café sec pour 2 g d'expresso en tasse, extrait en 20 à 30 secondes. Une dose de 18 g donne donc environ 36 g d'expresso.
 
 Le compte pour un kilo :
 

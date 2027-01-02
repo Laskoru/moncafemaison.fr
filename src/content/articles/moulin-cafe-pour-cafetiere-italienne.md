@@ -63,12 +63,12 @@ La moka ne demandant pas la finesse extrême de l'espresso, les deux types de mo
 
 **Le moulin électrique à meules** devient pertinent dès que tu prépares plusieurs cafés par jour ou que ta moka est une grande taille (6 à 9 tasses) : la mouture sort en quelques secondes, sans effort, et le réservoir évite de peser chaque dose à la main. C'est aussi le choix le plus simple si tu alternes moka et café filtre dans la semaine, un moulin électrique polyvalent couvrant les deux sans difficulté (voir notre guide du [meilleur moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/)).
 
-> 🛒 **Pour la moka au quotidien**
+> 🛒 **Pour la moka**
 > Comparer les moulins électriques à meules coniques avec plusieurs réglages, adaptés à la mouture moyenne de la moka : [voir les moulins à café électriques sur Amazon](https://www.amazon.fr/s?k=moulin+a+cafe+electrique+meules&tag=moncafemaison04-21).
 >
 > *En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.*
 
-## Les critères qui comptent pour ce choix précis
+## Mouture moyenne-fine : ce que le moulin doit savoir faire
 
 - **Des meules, coniques ou plates** : le point non négociable, quel que soit le budget.
 - **Une plage de réglage centrée sur le moyen** : inutile de payer pour une plage ultra-fine dédiée à l'espresso si tu ne fais que de la moka ; vérifie plutôt que le moulin couvre confortablement la zone moyenne sans sauter de cran trop large.
@@ -119,4 +119,4 @@ Un moulin électrique avec minuterie ou dosage réglable simplifie cette étape 
 
 - [Réussir sa cafetière italienne sans amertume](/articles/reussir-cafetiere-italienne-moka/)
 - [Cafetière italienne (moka) : laquelle choisir](/articles/cafetiere-italienne-moka/)
-- [Moulin à meules ou à lames : la vraie différence](/articles/moulin-cafe-meules-ou-lames/)
+- [Moulin à meules ou à lames : la différence](/articles/moulin-cafe-meules-ou-lames/)

@@ -60,7 +60,7 @@ C'est un format pensé pour qui veut progresser dans l'espresso « à la main »
 
 Il faut aussi être honnête sur ce que ce format n'est pas. Ce n'est pas un moulin haut de gamme greffé sur une machine pro : à budget comparable, un [moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/) dédié offre souvent une mouture plus régulière et plus de réglages qu'un broyeur intégré, simplement parce qu'il n'a pas à tenir dans le même boîtier que le groupe expresso. Le broyeur intégré est un compromis d'encombrement et de praticité, pas une garantie de performance maximale. Comprendre ça dès le départ évite les déceptions : ce format vise le meilleur rapport praticité/qualité, pas la performance absolue d'une installation « deux appareils séparés, chacun dans sa catégorie ».
 
-## Les critères qui comptent vraiment
+## Broyeur, réglages et buse vapeur
 
 - **La qualité et la réglabilité du broyeur** : un broyeur à meules coniques, avec un nombre suffisant de crans de réglage (16 sur la Barista Express de Sage, par exemple), permet de descendre assez fin pour l'espresso tout en restant régulier. C'est le point le plus important : un broyeur imprécis limite tout ce que la machine peut offrir en tasse.
 - **Le porte-filtre et la pression réelle** : vérifie le diamètre du porte-filtre (54 mm et plus offre plus de marge pour bien doser) et méfie-toi des chiffres de pression marketing ; l'extraction se joue autour de 9 bars, la stabilité compte plus que le nombre affiché.
@@ -69,7 +69,7 @@ Il faut aussi être honnête sur ce que ce format n'est pas. Ce n'est pas un mou
 - **L'encombrement et le poids** : ces machines sont plus hautes et plus lourdes qu'une simple machine à porte-filtre, à cause du broyeur intégré ; vérifie la place disponible avant d'acheter.
 - **La stabilité thermique** : un bon système de chauffe (chaudière ou thermobloc dimensionné) évite les variations de température entre deux extractions, surtout si tu enchaînes plusieurs tasses.
 
-## Comment choisir selon ton usage
+## Débutant, amateur de latte ou puriste de l'espresso
 
 Si tu **débutes en espresso** mais que tu es prêt à apprendre les gestes, une machine à broyeur intégré avec des réglages simples et bien expliqués est un excellent point de départ : tu progresses sur la mouture et le tassage sans avoir en plus à choisir, régler et entretenir un moulin séparé. Vise un modèle avec un broyeur à crans clairement identifiés, pour ne pas naviguer à l'aveugle en cherchant le bon réglage.
 
@@ -77,7 +77,7 @@ Si tu bois **plusieurs cafés par jour**, privilégie un appareil avec une bonne
 
 Si tu es déjà **équipé d'un bon moulin** que tu apprécies, l'intérêt d'un broyeur intégré diminue : autant garder une machine à porte-filtre seule, généralement moins chère et plus simple à entretenir, et conserver ton moulin existant. Le broyeur intégré prend tout son sens quand il remplace un moulin, pas quand il s'ajoute à un moulin déjà performant.
 
-Enfin, si ton objectif est surtout la **simplicité au quotidien**, sans réglages à faire ni geste à apprendre, tourne-toi plutôt vers une machine automatique à grains qui gère mouture et extraction de bout en bout : c'est un compromis différent, moins de contrôle contre beaucoup moins de manipulations.
+Enfin, si ton objectif est surtout la **simplicité**, sans réglages à faire ni geste à apprendre, tourne-toi plutôt vers une machine automatique à grains qui gère mouture et extraction de bout en bout : c'est un compromis différent, moins de contrôle contre beaucoup moins de manipulations.
 
 ## L'entretien : le vrai coût caché de ce format
 
@@ -89,6 +89,6 @@ Rien d'insurmontable, mais compte cet entretien double dans ta décision : un mo
 
 ## Le bon compromis pour garder la main
 
-La machine expresso à broyeur intégré est le bon compromis pour qui veut un vrai contrôle sur l'extraction (mouture, dosage, tassage) sans multiplier les appareils sur le plan de travail. Elle demande un peu plus d'apprentissage et d'entretien qu'une machine tout-automatique, mais récompense largement cet investissement en régularité et en fraîcheur du café. Le bon modèle n'est pas celui qui affiche le plus de chiffres impressionnants, mais celui dont le broyeur est réglable finement et le nettoyage simple : c'est ce qui fera vraiment la différence, tasse après tasse. Si l'achat peut attendre quelques semaines, regarde notre guide du [Black Friday café](/articles/black-friday-cafe-guide-achat/) : sur un appareil de ce prix, une remise même modeste en pourcentage représente une vraie somme.
+La machine expresso à broyeur intégré est le bon compromis pour qui veut un vrai contrôle sur l'extraction (mouture, dosage, tassage) sans multiplier les appareils sur le plan de travail. Elle demande un peu plus d'apprentissage et d'entretien qu'une machine tout-automatique, mais récompense largement cet investissement en régularité et en fraîcheur du café. Le bon modèle n'est pas celui qui affiche le plus de chiffres impressionnants, mais celui dont le broyeur est réglable finement et le nettoyage simple : c'est ce qui fera la différence, tasse après tasse. Si l'achat peut attendre quelques semaines, regarde notre guide du [Black Friday café](/articles/black-friday-cafe-guide-achat/) : sur un appareil de ce prix, une remise même modeste en pourcentage représente une vraie somme.
 
 Avant d'acheter, résume-toi les trois questions qui comptent vraiment : le broyeur descend-il assez fin et de façon régulière pour l'espresso, le nettoyage du groupe et du broyeur est-il accessible sans outil, et la trémie a-t-elle une capacité adaptée à ta consommation réelle ? Si les réponses sont bonnes sur ces trois points, le reste (écran, programmes automatiques, finitions) n'est que du confort en plus, pas un critère décisif.

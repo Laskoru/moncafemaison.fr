@@ -19,7 +19,7 @@ faq:
   - question: "Une boîte à café a-t-elle vraiment besoin d'une valve CO2 ?"
     answer: "Si tu achètes du café fraîchement torréfié, oui, c'est un vrai plus : les grains relâchent du CO2 pendant plusieurs jours après la torréfaction, et une valve unidirectionnelle laisse ce gaz s'échapper sans laisser entrer l'air extérieur. Sans valve, le gaz s'accumule à l'intérieur d'une boîte totalement étanche, ce qui peut gonfler le joint. Pour du café déjà torréfié depuis plusieurs semaines à l'achat, le dégazage est déjà presque terminé, et une boîte hermétique simple suffit."
   - question: "Peut-on mettre sa boîte à café hermétique au réfrigérateur ?"
-    answer: "La National Coffee Association le déconseille pour un usage quotidien : à chaque ouverture, l'air humide du réfrigérateur entre en contact avec les grains et favorise la condensation, ce qui accélère leur dégradation plutôt que de la freiner. Le congélateur, lui, peut prolonger la conservation des grains jusqu'à 3 ou 4 mois selon la NCA, à condition d'utiliser un contenant vraiment étanche et de ne sortir qu'une petite quantité à la fois."
+    answer: "La National Coffee Association le déconseille pour un usage quotidien : à chaque ouverture, l'air humide du réfrigérateur entre en contact avec les grains et favorise la condensation, ce qui accélère leur dégradation plutôt que de la freiner. Le congélateur, lui, peut prolonger la conservation des grains jusqu'à 3 ou 4 mois selon la NCA, à condition d'utiliser un contenant étanche et de ne sortir qu'une petite quantité à la fois."
   - question: "Quelle taille de boîte à café choisir ?"
     answer: "Vise une boîte qui correspond à peu près à la quantité que tu consommes en deux à trois semaines, pas plus : une grande boîte à moitié vide contient davantage d'air au contact des grains restants, ce qui accélère leur oxydation à chaque ouverture. Pour un buveur régulier qui achète 250 g à la fois, une boîte de 350 à 500 ml suffit largement."
 topPick:
@@ -42,13 +42,13 @@ Une **boîte à café hermétique** protège les grains de l'air, de la lumière
 
 Dès que le paquet de café est ouvert, l'oxygène de l'air devient le facteur numéro un de la perte de fraîcheur. Une revue de littérature scientifique publiée par la Specialty Coffee Association (SCA) sur le rassissement du café torréfié rapporte que faire baisser la concentration d'oxygène autour des grains jusqu'à 0,5 % pourrait, en théorie, multiplier par vingt la durée de conservation de l'arôme (Labuza et al., 2001). À l'inverse, chaque remontée d'un point d'oxygène accélère d'environ 10 % la vitesse de dégradation (Cardelli et Labuza, 2001).
 
-Cette même revue cite une étude montrant qu'un café conditionné sous vide vieillit environ cinq fois moins vite qu'un café simplement exposé à l'air (Nicoli et al., 1993). L'écart entre une boîte qui ferme vraiment et un sachet replié n'a donc rien d'anecdotique : c'est l'un des plus gros leviers pour garder un café qui sent encore quelque chose plusieurs semaines après l'achat. Pour les durées précises selon le type de café, notre article sur [combien de temps se conserve le café moulu ouvert](/articles/combien-temps-conserve-cafe-moulu-ouvert/) détaille les repères donnés par la National Coffee Association.
+Cette même revue cite une étude montrant qu'un café conditionné sous vide vieillit environ cinq fois moins vite qu'un café simplement exposé à l'air (Nicoli et al., 1993). L'écart entre une boîte qui ferme et un sachet replié n'a donc rien d'anecdotique : c'est l'un des plus gros leviers pour garder un café qui sent encore quelque chose plusieurs semaines après l'achat. Pour les durées précises selon le type de café, notre article sur [combien de temps se conserve le café moulu ouvert](/articles/combien-temps-conserve-cafe-moulu-ouvert/) détaille les repères donnés par la National Coffee Association.
 
 ## Boîte hermétique simple ou boîte à valve CO2
 
 Les grains de café fraîchement torréfiés continuent à relâcher du CO2 pendant plusieurs jours, un phénomène appelé dégazage. Selon la SCA, les pertes de gaz sont les plus marquées durant les premiers jours de stockage (Nicoli et al., 1993), et le dégazage des grains entiers réagit à la température avec un coefficient Q10 de 1,5 : à chaque hausse de 10 °C, il s'accélère d'environ 50 % (Labuza et al., 2001).
 
-**Une boîte totalement étanche, sans valve**, enferme ce CO2 avec les grains : sur du café très frais, la pression peut s'accumuler et fatiguer le joint à la longue. **Une boîte équipée d'une valve de dégazage unidirectionnelle** laisse sortir le gaz sans laisser entrer d'oxygène, ce qui en fait le choix le plus adapté si tu achètes régulièrement du café chez un torréfacteur local, encore proche de sa date de torréfaction. Pour du café en grande surface, souvent torréfié depuis plusieurs semaines voire plusieurs mois à l'achat, le dégazage est presque terminé : une boîte hermétique classique, sans valve, fait alors aussi bien l'affaire.
+**Une boîte totalement étanche, sans valve**, enferme ce CO2 avec les grains : sur du café très frais, la pression peut s'accumuler et fatiguer le joint à la longue. Une boîte équipée d'une valve de dégazage unidirectionnelle laisse sortir le gaz sans laisser entrer d'oxygène, ce qui en fait le choix le plus adapté si tu achètes régulièrement du café chez un torréfacteur local, encore proche de sa date de torréfaction. Pour du café en grande surface, souvent torréfié depuis plusieurs semaines voire plusieurs mois à l'achat, le dégazage est presque terminé : une boîte hermétique classique, sans valve, fait alors aussi bien l'affaire.
 
 > 🛒 **Notre sélection du moment**
 > Pour comparer les boîtes à café hermétiques disponibles en ce moment (avec ou sans valve CO2) : [voir les boîtes à café sur Amazon](https://www.amazon.fr/s?k=boite+a+cafe+hermetique&tag=moncafemaison04-21).
@@ -98,7 +98,7 @@ Un bon [moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/)
 >
 > *En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.*
 
-## Les erreurs à éviter
+## Ce qui fait vieillir le café plus vite dans sa boîte
 
 **Choisir une boîte en verre transparent posée en plein soleil.** La fraîcheur passe par l'opacité autant que par l'étanchéité : un verre clair laissé en pleine lumière perd une partie de l'intérêt du contenant hermétique.
 
@@ -106,7 +106,7 @@ Un bon [moulin à café électrique](/articles/meilleur-moulin-cafe-electrique/)
 
 **Acheter une très grande boîte « pour ne pas avoir à en racheter ».** Le volume d'air au-dessus des grains restants augmente à mesure que la boîte se vide, ce qui accélère justement la perte d'arôme sur la dernière moitié du paquet.
 
-## Notre avis
+## Valve ou pas valve, selon ton café
 
 Pour un café acheté chez un torréfacteur local et consommé sous deux ou trois semaines, une boîte en inox opaque avec valve de dégazage reste le choix le plus cohérent : elle gère à la fois l'oxygène, la lumière et le CO2 relâché par des grains encore frais. Pour un café de grande surface, déjà torréfié depuis longtemps, une boîte hermétique classique sans valve, en inox ou en verre rangé à l'abri de la lumière, suffit très largement. Dans tous les cas, la taille de la boîte compte presque autant que son étanchéité : mieux vaut un petit contenant souvent rempli qu'une grande boîte qui se vide lentement en laissant de plus en plus d'air au contact des grains.
 

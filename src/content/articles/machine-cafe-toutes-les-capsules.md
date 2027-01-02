@@ -54,7 +54,7 @@ Le même fabricant vend sous la marque Camry un autre modèle, le CR 4414. Sa fi
 
 Lis la liste avant d'acheter : le nombre d'adaptateurs fournis et les formats couverts changent d'un modèle à l'autre, même chez la même marque.
 
-## Pourquoi aucune machine ne prend vraiment toutes les capsules
+## Pourquoi aucune machine ne prend toutes les capsules
 
 Trois raisons, toutes visibles dans les fiches.
 
@@ -87,7 +87,7 @@ Les dosettes souples sont un autre format, détaillé dans [la cafetière à dos
 
 Ce point concerne surtout ceux qui ont déjà une Nespresso. D'après la page de garantie, une machine Nespresso utilisée avec des capsules d'une autre marque reste prise en charge par le SAV, mais la garantie ne s'applique pas pour un problème lié à un défaut d'utilisation ou d'entretien. Si une capsule d'un autre fabricant coince, la discussion avec le SAV peut donc tourner autour de ce dernier point. Un voyant qui clignote après une capsule mal engagée se règle souvent plus simplement : voir [pourquoi une Nespresso clignote](/articles/cafetiere-nespresso-qui-clignote/).
 
-## Notre avis
+## Une machine multi-capsules, pour qui ?
 
 Si tu partages ta cuisine avec quelqu'un qui boit du Dolce Gusto quand tu bois du Nespresso Original, une multi-capsules règle le problème avec un seul appareil. Si tu bois des capsules Vertuo, aucune des fiches lues ne te laisse d'issue : il te faut une Vertuo. Quant au rendu en tasse, ces fiches n'en disent rien et il n'a pas été mesuré ici : compare avant d'acheter.
 
